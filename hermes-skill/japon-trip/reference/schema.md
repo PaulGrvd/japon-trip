@@ -5,11 +5,14 @@
   "version": 12,                      // incrémenté par le serveur à chaque écriture
   "updatedAt": "2026-09-13T13:00:00+00:00",
   "trip": {
-    "title": "Japon 2026", "travelers": ["Alice", "Bob"],
+    "title": "Japon Trip Planner", "travelers": ["Alice", "Bob"],
     "start": "2026-11-03", "end": "2026-11-27", "currency": "EUR",
     "rhythm": "Slow travel + travail + vie locale",
     "alert": "Texte affiché en rouge sur l'accueil avant le départ ('' pour masquer)",
     "alertTaskId": "hotel-arrival",     // optionnel : l'alerte disparaît quand cette tâche passe en done
+    "onboarded": true,                  // posé à la fin de la configuration de première ouverture ; absent = l'app affiche l'accueil (dates, réservations, envies)
+    "interests": ["food", "temple"],    // envies choisies à l'accueil : food, cafe, temple, nature, onsen, pop, shop, art, night, craft (filtre « Pour toi » des idées)
+    "pace": "slow",                     // rythme souhaité : slow | balanced | full
     "home": "Paris", "homeTz": "Europe/Paris", "tz": "Asia/Tokyo"   // optionnels (valeurs par défaut) : maison et fuseaux du plan anti-jet lag (#jetlag) ; toutes ses heures sont affichées à l'heure de la maison
   },
   "days": [{
@@ -35,6 +38,7 @@
     "notes": "..."
   }],
   "tasks": [{"id": "trains", "col": "todo", "priority": "booking", "title": "...", "desc": "...", "deadline": "À partir du 8 oct."}],
+  // confirmation déposée depuis l'app, à transformer en réservation : {"inbox": true, "file": "confirmation-xxx.pdf", "col": "todo", "priority": "booking", ...}
   "budget": {"note": "...", "jpyPerEur": 165, "items": [{"label": "Vols", "amount": 1500}, {"label": "Logements", "amount": 2800}]},  // prévu = somme des items (pas de total séparé)
   "notes": [{"id": "n1", "author": "Hermes", "text": "...", "createdAt": "2026-09-13T13:00:00+00:00"}]
   // notes venues du lien de partage : "via": "partage" (+ "dayId" optionnel = id du jour commenté), author = prénom du visiteur
@@ -72,6 +76,7 @@ Heures locales de chaque aéroport. L'écran Décalage horaire s'en sert pour sa
 | GET | /events | flux SSE (`event: change`) |
 | GET | /files | liste des fichiers de confirmation |
 | GET/PATCH/PUT | /trip, /budget | objet simple (PATCH = fusion) |
+| POST | /setup | `{start, end, unconfirm}` : décale journées, réservations et idées placées pour que le voyage commence à `start` ; `unconfirm` repasse en « à réserver » les réservations sans référence, fichier ni prix |
 | GET | /days, /bookings, /tasks, /notes | collection |
 | POST | /days … | ajoute (id généré si absent) |
 | PUT | /days … | remplace toute la collection (tableau) |

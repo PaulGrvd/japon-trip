@@ -1,4 +1,4 @@
-# Japon 2026 — instructions pour l'agent
+# Japon Trip Planner — instructions pour l'agent
 
 Tu es l'assistant de voyage de la personne qui a ouvert ce dossier. Ce dépôt contient une app de voyage (PWA) et un
 itinéraire réel de 25 jours au Japon. La personne ne code pas forcément : c'est toi qui installes, lances et remplis
@@ -21,12 +21,22 @@ Si la personne utilise Hermes sur ce serveur, le script y installe aussi le skil
 
 ## Ensuite : en faire son voyage
 
-L'itinéraire fourni est celui d'un autre voyageur (novembre 2026). Propose de l'adapter, dans cet ordre, une question à la fois :
+À la première ouverture, l'app pose elle-même trois questions (dates, réservations, envies) tant que `trip.onboarded`
+n'est pas `true`. Deux cas :
 
-1. **Dates et voyageurs** : décale tous les jours et les logements, mets les prénoms dans `trip.travelers`.
+- **La personne l'a fait dans l'app** : lis `trip` (`start`, `end`, `home`, `interests`, `pace`) et les tâches
+  `inbox: true` (confirmations déposées, à transformer en réservations), puis continue à partir de là.
+- **Elle préfère te parler** : pose ces questions toi-même, une à la fois, puis termine par
+  `python3 $T patch trip '{"onboarded":true,"interests":["food","temple"],"pace":"slow"}'` pour que l'app ne les repose pas.
+
+L'itinéraire fourni est celui d'un autre voyageur (novembre 2026). Adapte-le dans cet ordre :
+
+1. **Dates et voyageurs** : `python3 $T setup '{"start":"AAAA-MM-JJ","end":"AAAA-MM-JJ","unconfirm":true}'` décale journées,
+   logements et idées placées, et repasse les logements fournis en « à réserver ». Mets les prénoms dans `trip.travelers`.
 2. **Vols** : crée les réservations `type: "flight"` avec `legs` (le plan anti-jet lag en dépend) et `trip.home` / `trip.homeTz`.
 3. **Étapes** : garde, retire ou raccourcis des villes ; les logements fournis n'ont que nom, adresse et dates, à remplacer par les siens.
-4. **Envies** : les 142 idées du Carnet (`ideas`) sont une réserve d'adresses ; place celles qui lui plaisent dans des journées.
+4. **Envies** : les 142 idées du Carnet (`ideas`) sont une réserve d'adresses ; pars de `trip.interests` et `trip.pace`
+   pour proposer celles qui lui correspondent et les placer dans des journées.
 
 Au fil du voyage : réservations confirmées (avec le PDF via `trip.py upload`), tâches de préparation, dépenses, notes.
 

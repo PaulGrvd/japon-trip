@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CLI minimal pour l'API du carnet de voyage Japon 2026 (stdlib uniquement).
+"""CLI minimal pour l'API du carnet de voyage Japon Trip Planner (stdlib uniquement).
 
 Usage :
   trip.py summary
@@ -10,6 +10,7 @@ Usage :
   trip.py put <coll/id|trip|budget|coll> '<json>'
   trip.py delete <coll/id>
   trip.py notify "Titre" "Corps du message" [/#tasks]     notification push sur les téléphones
+  trip.py setup '{"start":"2027-04-02","end":"2027-04-20","unconfirm":true}'   déplace tout l'itinéraire sur ces dates
   trip.py upload <fichier local>                          dépose dans data/files (→ booking.file, day.photos)
   trip.py backups | restore <nom>
 Collections : days, bookings (hotel|flight|train), tasks, notes, expenses, guides, ideas (liens Reels/TikTok), sleep (nuits Garmin, voir garmin_sleep.py)
@@ -112,6 +113,8 @@ def main(a):
         return out(call("DELETE", a[1]))
     if cmd == "notify":
         return out(call("POST", "push/send", {"title": a[1], "body": a[2] if len(a) > 2 else "", "url": a[3] if len(a) > 3 else "/"}))
+    if cmd == "setup":
+        return out(call("POST", "setup", json.loads(a[1]) if len(a) > 1 else json.load(sys.stdin)))
     if cmd == "upload":
         return out(upload(a[1]))
     if cmd == "backups":

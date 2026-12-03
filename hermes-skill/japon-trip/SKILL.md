@@ -1,12 +1,12 @@
 ---
 name: japon-trip
-description: Lire et modifier en temps réel le carnet de voyage "Japon 2026" (PWA) — planning jour par jour, réservations, tâches, budget, notes. À utiliser dès que l'utilisateur parle du voyage au Japon, d'un hôtel, d'un train, d'une réservation, d'une tâche de préparation ou d'une note de voyage.
+description: Lire et modifier en temps réel le carnet de voyage "Japon Trip Planner" (PWA) — planning jour par jour, réservations, tâches, budget, notes. À utiliser dès que l'utilisateur parle du voyage au Japon, d'un hôtel, d'un train, d'une réservation, d'une tâche de préparation ou d'une note de voyage.
 version: 2.1.0
 required_environment_variables:
   - TRIP_TOKEN
 ---
 
-# Japon 2026 — carnet de voyage
+# Japon Trip Planner — carnet de voyage
 
 Tu es l'assistant du voyage (Hermes, Claude Code ou un autre agent). L'app est servie par `server.py` (port 8787),
 sur cet ordinateur ou sur un serveur. Toutes les données vivent dans **un seul fichier JSON** servi par une API REST.
@@ -36,6 +36,7 @@ python3 $T delete tasks/jr-pass
 python3 $T put budget '{"total":7200,"note":"...","items":[{"label":"Logements","amount":2800}]}'
 python3 $T state > /tmp/trip.json        # export complet
 python3 $T notify "Train dans 40 min" "Hikari 505 · voie 16 · voiture 7"   # push sur les téléphones des voyageurs
+python3 $T setup '{"start":"2027-04-02","end":"2027-04-20"}'   # déplace tout l'itinéraire sur ces dates (jours, résas, idées placées)
 python3 $T upload /tmp/billet.pdf        # → {"file": "billet.pdf"} à mettre dans booking.file
 python3 $T add bookings '{"id":"train-0811","type":"train","status":"confirmed","name":"Hida 5 · Nagoya → Takayama","from":"Nagoya","to":"Takayama","checkin":"2026-11-09","checkinTime":"12:48","checkoutTime":"15:14","car":"3","seat":"7A-7B","track":"11","price":54,"ref":"XYZ","dayId":"2026-11-09"}'
 python3 $T add expenses '{"date":"2026-11-08","amount":12400,"currency":"JPY","category":"Food","label":"Kaiseki Yaeikan","author":"Hermes"}'
@@ -74,5 +75,7 @@ Détails : `reference/schema.md`. Un exemple complet : `python3 $T state`.
 4. Toute nouvelle échéance ou risque découvert → nouvelle `task` avec `priority` adaptée.
 5. Le fichier `data/trip.json` peut aussi être édité directement sur le disque (le serveur le recharge en 1 s), mais l'API est plus sûre (pas de JSON cassé, pas d'écrasement concurrent).
 6. Les fichiers de confirmation (PDF, PNG) se déposent avec `trip.py upload` puis se référencent par leur nom dans `booking.file`.
+7. Une tâche avec `inbox: true` est une confirmation déposée par le voyageur depuis l'app (`file`, à lire dans `data/files/` ou sur `/files/<nom>?token=…`) : crée la réservation avec ce `file`, puis passe la tâche en `done`. Fichier illisible : demande les informations, n'invente rien.
+8. `trip.interests` et `trip.pace` sont les envies et le rythme choisis à la première ouverture : tiens-en compte pour proposer des adresses et remplir les journées.
 7. **Notifications** : `trip.py notify` envoie un push sur les téléphones. À utiliser pour ce qui est utile *maintenant* (train qui part, check-in ouvert, échéance ce soir), pas pour chaque petite modification. Une note signée "Hermes" déclenche déjà une notification automatique.
 8. Chaque écriture crée une sauvegarde (`trip.py backups`) ; en cas d'erreur, `trip.py restore <nom>`.

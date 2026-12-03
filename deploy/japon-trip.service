@@ -1,6 +1,6 @@
 # /etc/systemd/system/japon-trip@.service
 [Unit]
-Description=Japon 2026 — carnet de voyage (PWA + API)
+Description=Japon Trip Planner — carnet de voyage (PWA + API)
 After=network.target
 
 [Service]

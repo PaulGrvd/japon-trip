@@ -1,4 +1,4 @@
-/* Japon 2026 — PWA. Vanilla JS, aucun framework. */
+/* Japon Trip Planner — PWA. Vanilla JS, aucun framework. */
 (() => {
 "use strict";
 
@@ -348,6 +348,97 @@ async function uploadFile(prefix, accept = "image/*") {
   return (await res.json()).file;
 }
 
+// ---------- première ouverture : dates, réservations, envies ----------
+// [clé, libellé, mots cherchés dans le titre et la note des idées (sans accents)]
+const INTERESTS = [
+  ["food", "Bien manger", /ramen|sushi|soba|udon|okonomiyaki|izakaya|restaurant|street food|omakase|yakitori|katsu|wagyu|gyoza|tempura|dejeuner|diner|brunch|food|burger|yatai|curry|nourriture|repas|market|marche (aux|de|couvert)/],
+  ["cafe", "Cafés et douceurs", /cafe|coffee|kissa|matcha|patisserie|torrefacteur|dessert|mochi|glace|salon de the/],
+  ["temple", "Temples et traditions", /temple|sanctuaire|shrine|torii|\bzen\b|jinja|pagode|chateau|traditionnel|geisha|ceremonie/],
+  ["nature", "Nature et marche", /jardin|\bparc\b|montagne|fuji|randonnee|foret|bambou|\blac\b|riviere|plage|momiji|erable|sentier|\bile\b|balade/],
+  ["onsen", "Onsen et ryokan", /onsen|ryokan|\bbains?\b|sento|\bspa\b/],
+  ["pop", "Mangas et jeux vidéo", /manga|anime|pokemon|ghibli|nintendo|arcade|jeux? video|akihabara|figurine|gachapon/],
+  ["shop", "Shopping", /shopping|boutique|acheter|magasin|papeterie|vintage|friperie|souvenir|\bstore\b|\bshop\b|librairie|parfum/],
+  ["art", "Art et architecture", /musee|museum|\bexpos?\b|\bart\b|galerie|teamlab|architecture|design/],
+  ["night", "Bars et vie nocturne", /\bbars?\b|izakaya|cocktail|sake|karaoke|nocturne|listening|\bvin\b|whisky/],
+  ["craft", "Artisanat et ateliers", /atelier|artisan|ceramique|poterie|couteau|baguettes|indigo|workshop|kintsugi/]
+];
+const PACES = [["slow", "Tranquille"], ["balanced", "Équilibré"], ["full", "Bien rempli"]];
+const myInterests = () => (S.data.trip.interests || []).filter(k => INTERESTS.some(x => x[0] === k));
+const ideaForMe = i => { const t = fold((i.title || "") + " " + (i.note || "")); return myInterests().some(k => INTERESTS.find(x => x[0] === k)[2].test(t)); };
+const addDays = (d, n) => { const x = parseISO(d); x.setDate(x.getDate() + n); return iso(x); };
+const obActive = () => !!S.data && (!S.data.trip.onboarded || !!S.ob?.open);
+function obState() {
+  if (!S.ob) { const t = S.data.trip, again = !!t.onboarded; S.ob = { step: again ? 1 : 0, again, open: again, start: again ? t.start : "", end: again ? t.end : "", home: t.home || "", interests: myInterests(), pace: t.pace || "" }; }
+  return S.ob;
+}
+const obFlights = () => S.data.bookings.filter(b => b.type === "flight").sort((a, b) => String(a.checkin).localeCompare(String(b.checkin)));
+const obFiles = () => S.data.tasks.filter(t => t.inbox && t.col !== "done");
+function obDatesHint() {
+  const o = obState(), L = S.data.days.length;
+  if (!o.start) return `L'itinéraire fourni dure ${L} jours. Il se cale sur ta date de départ.`;
+  if (!o.end) return `Sans date de retour, on garde les ${L} jours : retour le ${fmtDay(addDays(o.start, L - 1))}.`;
+  const n = daysBetween(o.start, o.end) + 1;
+  if (n < 1) return "Le retour est avant le départ.";
+  if (n === L) return `${n} jours, comme l'itinéraire fourni.`;
+  return n < L ? `${n} jours. L'itinéraire en compte ${L} : les ${L - n} derniers restent après ton retour, à retirer ou à raccourcir ensuite.`
+    : `${n} jours. L'itinéraire en couvre ${L} : il te reste ${n - L} jour${n - L > 1 ? "s" : ""} libre${n - L > 1 ? "s" : ""} à remplir.`;
+}
+function renderOnboarding() {
+  const o = obState(), t = S.data.trip;
+  document.body.classList.add("is-login"); document.body.classList.remove("is-map");
+  topbar({});
+  const head = (n, title, lead) => `<p class="ob-step">Étape ${n} sur 3</p><div class="ob-bar" aria-hidden="true"><i style="width:${n * 100 / 3}%"></i></div><h1>${esc(title)}</h1><p class="ob-lead">${esc(lead)}</p>`;
+  const foot = (label, skip) => `<div class="ob-foot"><button type="button" class="btn block" data-act="obNext">${esc(label)}</button>${skip ? `<button type="button" class="link" data-act="obSkip">${esc(skip)}</button>` : ""}</div>`;
+  let html;
+  if (o.step === 0) html = `<div class="ob-hero"><div class="ob-mochi" aria-hidden="true"></div><h1>Bienvenue</h1>
+    <p class="ob-lead">Ce carnet contient un vrai voyage de ${S.data.days.length} jours au Japon, avec ses adresses et sa carte. Trois questions pour en faire le tien.</p></div>
+    ${foot("Commencer", "Explorer d'abord l'itinéraire d'origine")}`;
+  else if (o.step === 1) html = `${head(1, "Tes dates", "Tout l'itinéraire se déplace sur ton voyage : journées, logements, idées déjà placées.")}
+    <div class="field"><label for="ob-start">Départ</label><input id="ob-start" name="start" type="date" value="${esc(o.start)}"></div>
+    <div class="field"><label for="ob-end">Retour</label><input id="ob-end" name="end" type="date" value="${esc(o.end)}"></div>
+    <div class="field"><label for="ob-home">Ville de départ</label><input id="ob-home" name="home" type="text" value="${esc(o.home)}" placeholder="Paris" autocomplete="off"></div>
+    <p class="ob-hint" id="obHint">${esc(obDatesHint())}</p>
+    ${foot("Continuer", o.again ? "Ne rien changer" : "Garder les dates d'origine")}`;
+  else if (o.step === 2) {
+    const fl = obFlights(), files = obFiles(), pistes = S.data.bookings.filter(b => b.type !== "flight" && b.status !== "confirmed").length;
+    html = `${head(2, "Tes réservations", "Ajoute ce qui est déjà réservé. Le reste peut attendre.")}
+    <div class="list">
+      ${fl.map(b => row({ lead: icon("plane", 20), title: esc(b.name || "Vol"), sub: esc([fmtDay(b.checkin), b.checkinTime, [b.from, b.to].filter(Boolean).join(" → ")].filter(Boolean).join(" · ")), trail: icon("check", 18) })).join("")}
+      ${row({ act: "obFlight", lead: icon("plane", 20), title: fl.length ? "Ajouter un autre vol" : "Ajouter mes vols", sub: fl.length ? "" : "Aller et retour : le plan anti-décalage horaire se calcule dessus", trail: icon("plus", 20) })}
+      ${row({ act: "obBooking", lead: icon("bed", 20), title: "Ajouter un logement, un train, une activité", sub: "Saisie à la main, avec la confirmation en pièce jointe", trail: icon("plus", 20) })}
+      ${row({ act: "obFile", lead: icon("file", 20), title: "Déposer une confirmation", sub: files.length ? `${files.length} déposée${files.length > 1 ? "s" : ""}, à saisir depuis Préparation ou par ton agent` : "PDF ou capture d'écran : ton agent la lit et crée la réservation", trail: icon("plus", 20) })}
+    </div>
+    ${pistes ? `<p class="ob-hint">Les ${pistes} logements et trains de l'itinéraire restent visibles comme pistes, marqués « à réserver ». Remplace-les par les tiens au fil de l'eau.</p>` : ""}
+    ${foot("Continuer", "")}`;
+  } else if (o.step === 3) html = `${head(3, "Tes envies", "Elles font remonter les bonnes adresses dans les idées, et ton agent s'en sert pour composer les journées.")}
+    <div class="chips ob-chips" role="group" aria-label="Centres d'intérêt">${INTERESTS.map(x => `<button type="button" role="checkbox" aria-checked="${o.interests.includes(x[0])}" class="chip${o.interests.includes(x[0]) ? " on" : ""}" data-act="obInterest" data-v="${x[0]}">${esc(x[1])}</button>`).join("")}</div>
+    <h2 class="ob-sub">Ton rythme</h2>
+    <div class="chips ob-chips" role="radiogroup" aria-label="Rythme">${PACES.map(x => `<button type="button" role="radio" aria-checked="${o.pace === x[0]}" class="chip${o.pace === x[0] ? " on" : ""}" data-act="obPace" data-v="${x[0]}">${esc(x[1])}</button>`).join("")}</div>
+    ${foot("Terminer", "")}`;
+  else {
+    const n = S.data.ideas.filter(i => i.status !== "done" && ideaForMe(i)).length, fl = obFlights().length, files = obFiles().length;
+    const say = "Lis mon carnet de voyage et adapte l'itinéraire à mes dates et à mes envies. Commence par me proposer les étapes à garder.";
+    html = `<div class="ob-hero"><div class="ob-mochi pret" aria-hidden="true"></div><h1>Ton carnet est prêt</h1>
+    <ul class="ob-recap">
+      <li>${icon("calendar", 18)}<span>Du ${fmtDay(t.start)} au ${fmtDay(t.end)} ${parseISO(t.end).getFullYear()}</span></li>
+      <li>${icon("ticket", 18)}<span>${fl ? `${fl} vol${fl > 1 ? "s" : ""} enregistré${fl > 1 ? "s" : ""}` : "Aucun vol pour l'instant"}${files ? `, ${files} confirmation${files > 1 ? "s" : ""} à saisir` : ""}</span></li>
+      <li>${icon("spark", 18)}<span>${myInterests().length ? `${n} idée${n > 1 ? "s" : ""} qui te ressemble${n > 1 ? "nt" : ""}, dans Carnet › Idées › Pour toi` : `${S.data.ideas.length} idées à parcourir dans le Carnet`}</span></li>
+    </ul>
+    <button type="button" class="ob-say" data-act="copy" data-text="${esc(say)}"><span class="s">À dire à ton agent, appuie pour copier</span><span class="t">« ${esc(say)} »</span></button></div>
+    ${foot("Ouvrir le carnet", "")}`;
+  }
+  $("#view").innerHTML = `<div class="ob" data-step="${o.step}">${o.step > 0 && o.step < 4 ? `<button type="button" class="ob-back" data-act="obBack" aria-label="Étape précédente">${icon("back", 22)}</button>` : ""}${html}</div>`;
+  $("#view").querySelectorAll(".ob input").forEach(el => el.oninput = () => { o[el.name] = el.value.trim(); const h = $("#obHint"); if (h) h.textContent = obDatesHint(); });
+}
+function obGo(step) { obState().step = step; transition(render); window.scrollTo(0, 0); }
+async function obFinish() {
+  const o = obState();
+  try { await api("PATCH", "trip", { onboarded: true, interests: o.interests, pace: o.pace }); } catch (e) { return toast(e.message || "Erreur", true); }
+  Object.assign(S.data.trip, { onboarded: true, interests: o.interests, pace: o.pace }); S.ob = null;
+  if (myInterests().length) S.ideaFilter = "foryou";
+  go("#today", { push: false }); refresh();
+}
+
 // ---------- dérivés ----------
 function stages() {
   const out = [];
@@ -402,6 +493,8 @@ function render() {
   if (!S.token) return renderLogin();
   document.body.classList.remove("is-login");
   if (!S.data) { topbar({}); $("#view").innerHTML = skeleton(); return; }
+  if (obActive()) return renderOnboarding();
+  document.body.classList.remove("is-login");
   const r = S.route;
   if (r.view === "notebook") S.lastSub = r.sub;
   document.querySelectorAll("#tabs button").forEach(b => { const on = b.dataset.view === r.view; b.classList.toggle("active", on); b.setAttribute("aria-current", on ? "page" : "false"); });
@@ -431,7 +524,7 @@ const largeTitle = (t, sub) => `<header class="page-head"><h1 class="large-title
 function renderLogin() {
   document.body.classList.add("is-login");
   topbar({});
-  $("#view").innerHTML = `<div class="login"><div class="sun" aria-hidden="true"></div><h1>Japon 2026</h1><p class="muted">Entre ton jeton d'accès pour ouvrir le carnet de voyage.</p>
+  $("#view").innerHTML = `<div class="login"><div class="sun" aria-hidden="true"></div><h1>Japon Trip Planner</h1><p class="muted">Entre ton jeton d'accès pour ouvrir le carnet de voyage.</p>
   <form id="login"><input type="password" name="t" placeholder="Jeton" autocomplete="current-password" aria-label="Jeton"><button class="btn block" type="submit">Ouvrir</button></form></div>`;
   $("#login").onsubmit = e => { e.preventDefault(); S.token = e.target.t.value.trim(); localStorage.setItem("tripToken", S.token); boot(); };
 }
@@ -514,7 +607,7 @@ function renderTasks() {
     + `<div class="progress"><i style="width:${pct}%"></i></div>`
     + (todo.length ? section("À faire", `<div class="list">${todo.map(taskRow).join("")}</div>`) : "")
     + (check.length ? section("À vérifier", `<div class="list">${check.map(taskRow).join("")}</div>`) : "")
-    + (!todo.length && !check.length ? `<div class="empty">${icon("check", 32)}<p>Tout est prêt.</p></div>` : "")
+    + (!todo.length && !check.length ? `<div class="empty m-pret">${icon("check", 32)}<p>Tout est prêt.</p></div>` : "")
     + (done.length ? `<section class="sec"><button type="button" class="disclosure" data-act="toggleDone" aria-expanded="${S.showDone}">${icon("chev", 18)}<span>Terminées (${done.length})</span></button>${S.showDone ? `<div class="list">${done.map(taskRow).join("")}</div>` : ""}</section>` : "");
 }
 
@@ -544,7 +637,7 @@ function dayRow(d, t) {
 }
 function renderDay(id) {
   const d = S.data.days.find(x => x.id === id);
-  if (!d) { topbar({ back: "Itinéraire" }); return `<div class="empty"><p>Journée introuvable</p></div>`; }
+  if (!d) { topbar({ back: "Itinéraire" }); return `<div class="empty m-perdu"><p>Journée introuvable</p></div>`; }
   topbar({ back: "Itinéraire", title: `${fmtDay(d.date)}`, right: tbBtn("dayMenu", "more", "Actions", `data-id="${esc(d.id)}"`) });
   const tr = d.transport || {}, trains = trainsOf(d), tl = timeline(d), lodge = booking(d.lodging?.bookingId);
   const exp = expensesOf(d.date), spent = exp.reduce((s, e) => s + toEur(e), 0);
@@ -587,7 +680,7 @@ function renderBookings() {
 }
 function renderBooking(id) {
   const b = booking(id);
-  if (!b) { topbar({ back: "Résas" }); return `<div class="empty"><p>Réservation introuvable</p></div>`; }
+  if (!b) { topbar({ back: "Résas" }); return `<div class="empty m-perdu"><p>Réservation introuvable</p></div>`; }
   const [kind, ic] = TYPE[b.type] || [b.type, "ticket"];
   topbar({ back: "Résas", title: kind, right: tbBtn("bkMenu", "more", "Actions", `data-id="${esc(b.id)}"`) });
   const hotel = b.type === "hotel";
@@ -624,7 +717,7 @@ const ideaTitle = i => i.title || i.url.replace(/^https?:\/\/(www\.)?/, "").slic
 const fold = s => (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); // sans accents ni casse
 function renderIdeas() {
   const all = sortedIdeas();
-  if (!all.length) return `<div class="empty">${icon("spark", 34)}<h3>Gardez vos envies ici</h3><p>Un Reel ou un TikTok qui vous tente ? Partagez-le vers « Japon 2026 » depuis l'app, ou collez le lien.</p><button class="btn" data-act="pasteIdea">${icon("paste", 18)} Coller un lien</button></div>`;
+  if (!all.length) return `<div class="empty m-idee">${icon("spark", 34)}<h3>Gardez vos envies ici</h3><p>Un Reel ou un TikTok qui vous tente ? Partagez-le vers « Japon Trip Planner » depuis l'app, ou collez le lien.</p><button class="btn" data-act="pasteIdea">${icon("paste", 18)} Coller un lien</button></div>`;
   return `<label class="search">${icon("search", 20)}<input type="search" id="ideaSearch" placeholder="Rechercher une idée par titre" value="${esc(S.ideaQuery || "")}" autocomplete="off" autocorrect="off" enterkeyhint="search" aria-label="Rechercher une idée par titre"></label>
     <div id="ideasBody">${ideasBody(all)}</div>`;
 }
@@ -636,9 +729,9 @@ function ideasBody(all) {
     return hits.length ? `<div class="ideas">${hits.map(ideaCard).join("")}</div>` : `<p class="empty-inline">Aucune idée ne correspond.</p>`;
   }
   const cities = [...new Set(all.map(i => i.city).filter(Boolean))];
-  const f = S.ideaFilter || "all";
-  const list = all.filter(i => f === "all" ? i.status !== "done" : f === "done" ? i.status === "done" : f === "unplaced" ? !i.city && i.status !== "done" : i.city === f && i.status !== "done");
-  return `<div class="chips scroll">${[["all", "À faire"], ["unplaced", "À placer"], ...cities.map(c => [c, c]), ["done", "Faites"]].map(o => `<button type="button" class="chip${f === o[0] ? " on" : ""}" data-ideafilter="${esc(o[0])}">${esc(o[1])}</button>`).join("")}</div>
+  const f = S.ideaFilter === "foryou" && !myInterests().length ? "all" : S.ideaFilter || "all";
+  const list = all.filter(i => f === "foryou" ? i.status !== "done" && ideaForMe(i) : f === "all" ? i.status !== "done" : f === "done" ? i.status === "done" : f === "unplaced" ? !i.city && i.status !== "done" : i.city === f && i.status !== "done");
+  return `<div class="chips scroll">${[...(myInterests().length ? [["foryou", "Pour toi"]] : []), ["all", "À faire"], ["unplaced", "À placer"], ...cities.map(c => [c, c]), ["done", "Faites"]].map(o => `<button type="button" class="chip${f === o[0] ? " on" : ""}" data-ideafilter="${esc(o[0])}">${esc(o[1])}</button>`).join("")}</div>
     ${list.length ? `<div class="ideas">${list.map(ideaCard).join("")}</div>` : `<p class="empty-inline">Rien ici.</p>`}`;
 }
 function ideaCard(i) {
@@ -675,7 +768,7 @@ function renderBudget() {
 const expRow = e => row({ act: "editExpense", attrs: `data-id="${esc(e.id)}"`, title: esc(e.label || e.category || "Dépense"), sub: esc([e.label && e.category, e.author].filter(Boolean).join(" · ")), trail: `<span class="amt">${e.currency === "JPY" ? yen(e.amount) : money(e.amount)}${e.currency === "JPY" ? `<small>${money(toEur(e))}</small>` : ""}</span>` });
 function renderNotes() {
   const notes = (S.data.notes || []).slice().reverse();
-  if (!notes.length) return `<div class="empty">${icon("pen", 34)}<h3>Aucune note</h3><p>Hermes et vous pouvez écrire ici.</p><button class="btn" data-act="addNote">Écrire une note</button></div>`;
+  if (!notes.length) return `<div class="empty m-note">${icon("pen", 34)}<h3>Aucune note</h3><p>Hermes et vous pouvez écrire ici.</p><button class="btn" data-act="addNote">Écrire une note</button></div>`;
   return `<div class="notes">${notes.map(n => `<button type="button" class="note" data-act="editNote" data-id="${esc(n.id)}"><span class="meta">${esc(n.author || "Moi")}${n.via === "partage" ? " (lien partagé)" : ""} · ${fmtWhen(n.createdAt)}${n.dayId ? " · " + fmtDay(n.dayId) : ""}</span><span class="txt">${esc(n.text)}</span></button>`).join("")}</div>`;
 }
 
@@ -743,7 +836,7 @@ function buildGpx(name, stops, track, snapped) { // waypoints sur le tracé quan
   const pt = (tag, p, inner = "") => `<${tag} lat="${p[0].toFixed(6)}" lon="${p[1].toFixed(6)}">${inner}</${tag}>`;
   const wpts = stops.map((s, i) => ({ ...s, latlng: snapped?.[i] || s.latlng })).filter(s => !s.back); // le logement une seule fois
   return `<?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="Japon 2026" xmlns="http://www.topografix.com/GPX/1/1">
+<gpx version="1.1" creator="Japon Trip Planner" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><name>${esc(name)}</name><time>${new Date().toISOString()}</time></metadata>
 ${wpts.map(s => pt("wpt", s.latlng, `<name>${esc(s.title)}</name>`)).join("\n")}
 <trk><name>${esc(name)}</name><trkseg>
@@ -793,7 +886,7 @@ async function mountMap() {
   if (!MAP.el) { MAP.el = document.createElement("div"); MAP.el.className = "map"; }
   slot.appendChild(MAP.el);
   if (!window.L) {
-    try { await loadLeaflet(); } catch (_) { slot.innerHTML = `<div class="empty">${icon("map", 32)}<p>Carte indisponible hors ligne.</p></div>`; return; }
+    try { await loadLeaflet(); } catch (_) { slot.innerHTML = `<div class="empty m-perdu">${icon("map", 32)}<p>Carte indisponible hors ligne.</p></div>`; return; }
     if (!document.contains(slot)) return;
   }
   if (!MAP.map) {
@@ -867,7 +960,7 @@ function popupHtml(pin) {
 function drawMarkers() {
   const ps = mapPlaces(), p = ps.find(x => x.key === S.map.place);
   MAP.layer.clearLayers(); MAP.markers = {}; MAP.places = [];
-  const ink = cssVar("--ink") || "#1d1915";
+  const ink = cssVar("--ink") || "#231a1e";
   // vue d'ensemble : l'itinéraire relie les étapes dans l'ordre, chaque étape porte son nom
   if (!p && ps.length > 1) L.polyline(ps.map(x => x.center), { color: ink, weight: 2, opacity: .55, dashArray: "1 7", lineCap: "round", interactive: false }).addTo(MAP.layer);
   ps.forEach((x, i) => {
@@ -1116,7 +1209,7 @@ function jlEntry() {
 function renderJetlag() {
   topbar({ back: "Aujourd'hui", title: "Décalage horaire", right: tbBtn("editJetlag", "pen", "Mon sommeil") });
   const plans = jlPlans(), now = Date.now();
-  if (!plans.length) return largeTitle("Décalage horaire") + `<div class="empty">${icon("plane", 32)}<h3>Aucun vol</h3><p>Ajoute un vol avec ses heures de départ et d'arrivée pour calculer le plan.</p></div>`;
+  if (!plans.length) return largeTitle("Décalage horaire") + `<div class="empty m-dodo">${icon("plane", 32)}<h3>Aucun vol</h3><p>Ajoute un vol avec ses heures de départ et d'arrivée pour calculer le plan.</p></div>`;
   const key = S.jl || (plans.length > 1 && now >= plans[0].end ? "back" : "out");
   const plan = plans.find(x => x.leg.key === key) || plans[0];
   const L = plan.leg, dest = L.to, home = jlHome(), homeTz = jlHomeTz();
@@ -1173,6 +1266,7 @@ async function renderSettings() {
    <div class="list">
     <div class="row"><span class="body"><span class="t">Notifications</span><span class="s">${esc(pushLine)}</span></span>${canPush ? `<span class="trail"><button type="button" class="switch${subscribed ? " on" : ""}" role="switch" aria-checked="${subscribed}" data-act="${subscribed ? "pushOff" : "pushOn"}" aria-label="Notifications"><i></i></button></span>` : ""}</div>
     <a class="row" href="${withToken("api/calendar.ics")}" download><span class="body"><span class="t">Ajouter au calendrier</span><span class="s">Toutes les réservations confirmées</span></span><span class="trail">${icon("calendar", 20)}</span></a>
+    ${row({ act: "setupAgain", title: "Dates, réservations et envies", sub: "Reprendre la configuration du voyage", trail: icon("chev", 18) })}
    </div>
    <details class="adv"><summary>Avancé</summary><p class="small muted">Une sauvegarde à chaque modification, les 50 dernières sont gardées.</p><div id="backups" class="list">${row({ title: "Chargement…" })}</div></details>
    <div class="list">${row({ act: "logout", title: `<span class="danger-text">Se déconnecter</span>`, sub: S.me?.name ? "Connecté en tant que " + esc(S.me.name) : "" })}</div>
@@ -1255,6 +1349,47 @@ const findDay = id => S.data.days.find(d => d.id === id);
 const actions = {
   back() { goBack(); },
   go(el) { go(el.dataset.href); },
+  // première ouverture
+  async obNext() {
+    const o = obState();
+    if (o.step === 0) {
+      try { await api("POST", "setup", { unconfirm: true }); await refresh(); } catch (e) { return toast(e.message || "Erreur", true); }
+      return obGo(1);
+    }
+    if (o.step === 1) {
+      if (!o.start) return toast("Choisis ta date de départ", true);
+      if (o.end && o.end < o.start) return toast("Le retour est avant le départ", true);
+      const t = S.data.trip;
+      try {
+        if (o.start !== t.start || (o.end && o.end !== t.end)) { const r = await api("POST", "setup", { start: o.start, end: o.end || undefined }); if (r.queued) return toast("Connexion nécessaire pour déplacer l'itinéraire", true); }
+        if (o.home !== (t.home || "")) await api("PATCH", "trip", { home: o.home });
+        await refresh();
+      } catch (e) { return toast(e.message || "Erreur", true); }
+      S.route = parseHash("#today");
+      return obGo(2);
+    }
+    if (o.step === 2) return obGo(3);
+    if (o.step === 3) { try { await api("PATCH", "trip", { interests: o.interests, pace: o.pace }); Object.assign(S.data.trip, { interests: o.interests, pace: o.pace }); } catch (e) { return toast(e.message || "Erreur", true); } return obGo(4); }
+    obFinish();
+  },
+  obSkip() { const o = obState(); if (o.step === 0) return obFinish(); obGo(o.step + 1); },
+  obBack() { const o = obState(); if (o.again && o.step === 1) { S.ob = null; return render(); } obGo(o.step - 1); },
+  obInterest(el) { const o = obState(), k = el.dataset.v; o.interests = o.interests.includes(k) ? o.interests.filter(x => x !== k) : o.interests.concat(k); const on = o.interests.includes(k); el.classList.toggle("on", on); el.setAttribute("aria-checked", on); },
+  obPace(el) { const o = obState(); o.pace = o.pace === el.dataset.v ? "" : el.dataset.v; el.parentNode.querySelectorAll(".chip").forEach(b => { const on = b.dataset.v === o.pace; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); }); },
+  async obFlight() {
+    const t = S.data.trip, back = obFlights().length > 0;
+    const v = await form(back ? "Vol retour" : "Vol aller", BOOKING_FIELDS().filter(f => !["type", "status", "dayId", "address", "cancelBy", "hin", "hout", "city", "geoText"].includes(f.key)),
+      { type: "flight", status: "confirmed", name: back ? "Vol retour" : "Vol aller", checkin: back ? t.end : t.start, checkout: back ? t.end : t.start, from: back ? "Tokyo" : (t.home || ""), to: back ? (t.home || "") : "Tokyo" }, { submit: "Ajouter" });
+    if (v && v.name) mutate(() => api("POST", "bookings", formToBk({ ...v, type: "flight", status: "confirmed" })), "Vol ajouté");
+  },
+  async obBooking() { await actions.addBooking(); },
+  async obFile() {
+    try {
+      const f = await uploadFile("confirmation", "image/*,application/pdf"); if (!f) return;
+      mutate(() => api("POST", "tasks", { title: "Saisir la réservation déposée", desc: "Confirmation déposée à l'installation : " + f, col: "todo", priority: "booking", file: f, inbox: true }), "Confirmation déposée");
+    } catch (e) { toast(e.message, true); }
+  },
+  setupAgain() { closeModal(); S.ob = null; obState(); render(); },
   settings() { renderSettings(); },
   openBk(el) { go("#bk/" + el.dataset.id); },
   toggleClamp(el) { el.classList.toggle("expanded"); },

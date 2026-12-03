@@ -1,7 +1,7 @@
 // Service worker : HTML réseau d'abord, assets cache d'abord, confirmations gardées hors ligne, notifications push.
-const VERSION = "japon-v24";
+const VERSION = "japon-v30";
 const FILES = "japon-files"; // cache des confirmations, conservé entre versions
-const SHELL = ["./", "index.html", "app.css?v=24", "app.js?v=24", "vendor/leaflet/leaflet.js?v=24", "vendor/leaflet/leaflet.css?v=24", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
+const SHELL = ["./", "index.html", "app.css?v=30", "app.js?v=30", "mascot/bonjour.png", "mascot/vide.png", "mascot/note.png", "mascot/idee.png", "mascot/pret.png", "mascot/dodo.png", "mascot/perdu.png", "vendor/leaflet/leaflet.js?v=30", "vendor/leaflet/leaflet.css?v=30", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
   "fonts/dmsans-latin.woff2", "fonts/dmsans-latin-ext.woff2", "fonts/shippori-600-latin.woff2", "fonts/shippori-600-latin-ext.woff2", "fonts/shippori-700-latin.woff2", "fonts/shippori-700-latin-ext.woff2"];
 
 self.addEventListener("install", e => {
@@ -48,7 +48,7 @@ self.addEventListener("message", e => {
 self.addEventListener("push", e => {
   let d = {};
   try { d = e.data ? e.data.json() : {}; } catch (_) { d = { body: e.data && e.data.text() }; }
-  e.waitUntil(self.registration.showNotification(d.title || "Japon 2026", {
+  e.waitUntil(self.registration.showNotification(d.title || "Japon Trip Planner", {
     body: d.body || "", tag: d.tag || "japon", icon: "icons/icon-192.png", badge: "icons/icon-192.png", data: { url: d.url || "/" }, renotify: true
   }));
 });

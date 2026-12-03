@@ -1,4 +1,4 @@
-/* Japon 2026 — thème « washi & vermillon » : papier crème, encre sumi, rouge shu. */
+/* Japon Trip Planner — papier crème, encre sumi, accent framboise. Trois rappels d'un monde rond et étoilé : l'accent rose, de petites étoiles, la mascotte Mochi sur les écrans vides. */
 /* Polices auto-hébergées (latin + latin-ext) : disponibles hors ligne. */
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/dmsans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/dmsans-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
@@ -8,15 +8,16 @@
 @font-face{font-family:'Shippori Mincho';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/shippori-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 
 :root{
-  --bg:#f6f1e7; --surface:#fffdf8; --ink:#1d1915; --muted:#6f665b; --line:#e8dfcf; --soft:#f0e8da;
-  --red:#b8321f; --red-deep:#8f2314; --red-tint:#f7e2dc;
-  --green:#4f6e4c; --green-tint:#e3ebdd;
-  --amber:#946511; --amber-tint:#f5ead3;
-  --blue:#46627f; --blue-tint:#e1e8ef;
-  --shadow:0 1px 2px rgba(60,40,20,.05),0 8px 24px rgba(60,40,20,.06);
+  --bg:#f7f2ea; --surface:#fffdf9; --ink:#231a1e; --muted:#6e6168; --line:#eadfd6; --soft:#f1e8e0;
+  --red:#b7305f; --red-deep:#8c1f45; --red-tint:#f8e1e8;
+  --green:#4a6f52; --green-tint:#e2ecdf;
+  --amber:#8f6410; --amber-tint:#f6ebd2;
+  --blue:#44627f; --blue-tint:#e1e8ef;
+  --star:#e9b949;
+  --shadow:0 1px 2px rgba(50,25,35,.05),0 8px 24px rgba(50,25,35,.06);
   --display:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;
   --body:"DM Sans",system-ui,-apple-system,sans-serif;
-  --accent:var(--red); --r-s:8px; --r-m:14px; --r-l:20px;
+  --accent:var(--red); --r-s:10px; --r-m:16px; --r-l:24px;
   --bar:52px; --tabs:58px;
   --top:calc(var(--bar) + env(safe-area-inset-top));
   color-scheme:light;
@@ -446,3 +447,52 @@ body.is-map .view{max-width:none;padding:0}
 .jl-phase b{display:block;font-weight:600}
 .jl-phase small{display:block;color:var(--muted);font-size:12px;margin-top:1px}
 .row.jl .t{flex-wrap:wrap}
+
+/* ---- touches : accent framboise, traînée d'étoiles, mascotte ---- */
+::selection{background:var(--red-tint);color:var(--ink)}
+input,textarea{caret-color:var(--red)}
+.hero{color:#fff6f1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 120'%3E%3Cpath d='M-10 118C40 96 96 62 150 6' fill='none' stroke='%23fff' stroke-opacity='.22' stroke-width='1' stroke-dasharray='1 7' stroke-linecap='round'/%3E%3Cg fill='%23e9b949'%3E%3Cpath transform='translate(118 6) scale(1.1)' d='M12 2.6l2.7 6 6.5.7-4.9 4.4 1.4 6.4L12 16.8l-5.7 3.3 1.4-6.4L2.8 9.3l6.5-.7z'/%3E%3Cpath opacity='.7' transform='translate(84 52) scale(.55)' d='M12 2.6l2.7 6 6.5.7-4.9 4.4 1.4 6.4L12 16.8l-5.7 3.3 1.4-6.4L2.8 9.3l6.5-.7z'/%3E%3Cpath opacity='.5' transform='translate(46 86) scale(.38)' d='M12 2.6l2.7 6 6.5.7-4.9 4.4 1.4 6.4L12 16.8l-5.7 3.3 1.4-6.4L2.8 9.3l6.5-.7z'/%3E%3C/g%3E%3C/svg%3E") right -6px top 0/168px 126px no-repeat,linear-gradient(165deg,var(--red),var(--red-deep))}
+.hero::after{display:none}
+.hero .bar i{background:#fff3ea}
+.hero.calm{background:var(--surface)}
+.hero.calm .bar i{background:var(--red)}
+.empty>.i:first-child{display:none}
+.empty::before{content:"";width:88px;height:88px;margin-bottom:4px;background:url(mascot/vide.png) center/contain no-repeat}
+.empty.m-note::before{background-image:url(mascot/note.png)}
+.empty.m-idee::before{background-image:url(mascot/idee.png)}
+.empty.m-pret::before{background-image:url(mascot/pret.png)}
+.empty.m-dodo::before{background-image:url(mascot/dodo.png)}
+.empty.m-perdu::before{background-image:url(mascot/perdu.png)}
+.login .sun{width:112px;height:112px;border-radius:0;background:url(mascot/bonjour.png) center/contain no-repeat}
+.btn,.fab,.chip,.tabs button{transition:transform .18s cubic-bezier(.2,.8,.2,1),background-color .18s}
+.btn:active,.fab:active,.chip:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){.btn,.fab,.chip,.tabs button{transition:none}}
+
+/* première ouverture */
+.ob{position:relative;max-width:440px;margin:0 auto;min-height:calc(100dvh - 120px);display:flex;flex-direction:column;padding:8px 4px 24px}
+.ob h1{font-family:var(--display);font-weight:700;font-size:30px;line-height:1.15;letter-spacing:-.01em;margin-top:18px;text-wrap:balance}
+.ob-lead{color:var(--muted);font-size:17px;line-height:1.5;margin:10px 0 26px;text-wrap:pretty}
+.ob-step{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.02em;margin:10px 0 10px 44px;min-height:24px;display:flex;align-items:center}
+.ob-bar{height:3px;border-radius:3px;background:var(--line);overflow:hidden}
+.ob-bar i{display:block;height:100%;border-radius:3px;background:var(--red)}
+.ob-back{position:absolute;left:-6px;top:10px;width:44px;height:44px;display:grid;place-items:center;color:var(--ink);border-radius:50%}
+.ob-hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:4vh}
+.ob-hero h1{font-size:34px;margin-top:22px}
+.ob-hero .ob-lead{max-width:340px;margin-bottom:0}
+.ob-mochi{width:132px;height:132px;background:url(mascot/bonjour.png) center/contain no-repeat}
+.ob-mochi.pret{background-image:url(mascot/pret.png)}
+.ob-hint{color:var(--muted);font-size:14px;line-height:1.5;margin:4px 2px 0;text-wrap:pretty}
+.ob .list+.ob-hint{margin-top:14px}
+.ob .row .lead{color:var(--red-deep)}
+.ob-sub{font-size:15px;font-weight:600;color:var(--muted);margin:26px 2px 10px}
+.ob-chips .chip{min-height:44px;padding:9px 16px}
+.ob-chips .chip.on{background:var(--red-tint);color:var(--red-deep);box-shadow:inset 0 0 0 1.5px var(--red)}
+.ob-recap{list-style:none;margin:26px 0 0;padding:0;width:100%;text-align:left;background:var(--surface);border-radius:var(--r-m);box-shadow:var(--shadow)}
+.ob-recap li{display:flex;gap:12px;align-items:flex-start;padding:13px 16px;line-height:1.4}
+.ob-recap li+li{box-shadow:inset 0 1px 0 var(--line)}
+.ob-recap .i{flex:none;margin-top:2px;color:var(--red-deep)}
+.ob-say{width:100%;margin-top:14px;padding:14px 16px;text-align:left;border-radius:var(--r-m);background:var(--soft);display:flex;flex-direction:column;gap:6px}
+.ob-say .s{font-size:13px;font-weight:600;color:var(--muted)}
+.ob-say .t{font-size:15px;line-height:1.45;color:var(--ink)}
+.ob-foot{margin-top:auto;padding-top:28px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.ob-foot .link{min-height:44px;padding:8px 12px;color:var(--muted);font-size:15px;font-weight:500}

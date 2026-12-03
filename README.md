@@ -1,4 +1,4 @@
-# Japon 2026 — carnet de voyage à compléter avec ton agent
+# Japon Trip Planner — carnet de voyage à compléter avec ton agent
 
 Une app de voyage installable sur le téléphone, livrée avec **un vrai itinéraire de 25 jours au Japon**
 (Tokyo, Hakone, Takayama, Kyoto, Amanohashidate, Osaka, avec Kobe, Hiroshima, Himeji et Kamakura en excursion) :
@@ -36,8 +36,13 @@ Puis écris-lui :
 
 > Installe-moi ce carnet de voyage.
 
-Il te demande une seule chose, **sur ton ordinateur ou sur ton téléphone**, puis il s'occupe du reste. Ensuite tu
-construis ton voyage en lui parlant :
+Il te demande une seule chose, **sur ton ordinateur ou sur ton téléphone**, puis il s'occupe du reste.
+
+À la première ouverture, le carnet te pose trois questions : **tes dates** (tout l'itinéraire se déplace dessus),
+**tes réservations** (vols, logements, ou une confirmation à déposer pour que ton agent la saisisse) et **tes envies**
+(elles font remonter les bonnes adresses parmi les 142 idées). Tu peux y revenir dans Réglages.
+
+Ensuite tu construis ton voyage en lui parlant :
 
 | Tu dis | Il fait |
 |---|---|

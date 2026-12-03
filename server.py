@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Japon 2026 — serveur PWA + API JSON + temps réel (SSE) + push. Stdlib (pywebpush optionnel pour le push).
+"""Japon Trip Planner — serveur PWA + API JSON + temps réel (SSE) + push. Stdlib (pywebpush optionnel pour le push).
 
 Variables d'environnement :
   TRIP_TOKENS  "alice:xxx,bob:yyy,hermes:zzz"  (nom:jeton) — recommandé
@@ -238,6 +238,52 @@ push = None
 UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
 
 
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def shift_dates(obj, delta):
+    """Move every plain YYYY-MM-DD string found in obj by delta days (day ids, check-in, flight legs...)."""
+    if isinstance(obj, dict):
+        return {k: shift_dates(v, delta) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [shift_dates(v, delta) for v in obj]
+    if isinstance(obj, str) and DATE_RE.match(obj):
+        try:
+            return (date.fromisoformat(obj) + timedelta(days=delta)).isoformat()
+        except ValueError:
+            return obj
+    return obj
+
+
+def setup_trip(data, body):
+    """First-run setup: move the itinerary to the traveller's dates, mark the sample bookings as not booked yet."""
+    trip = data.setdefault("trip", {})
+    start, end = body.get("start"), body.get("end")
+    for v in (start, end):
+        if v and not DATE_RE.match(str(v)):
+            raise ValueError("date attendue : AAAA-MM-JJ")
+    delta = 0
+    if start:
+        first = trip.get("start") or min((d.get("date") for d in data.get("days", []) if d.get("date")), default=start)
+        delta = (date.fromisoformat(start) - date.fromisoformat(first)).days
+        if delta:
+            for c in ("days", "bookings", "ideas"):  # expenses, notes and sleep are real events: left alone
+                data[c] = shift_dates(data.get(c, []), delta)
+        trip["start"] = start
+        last = max((d.get("date") for d in data.get("days", []) if d.get("date")), default=start)
+        trip["end"] = end or last
+        if trip["end"] < start:
+            raise ValueError("le retour est avant le départ")
+    elif end:
+        trip["end"] = end
+    n = 0
+    if body.get("unconfirm"):
+        for b in data.get("bookings", []):
+            if b.get("status") == "confirmed" and not (b.get("ref") or b.get("file") or b.get("price")):
+                b["status"] = "todo"; n += 1
+    return {"ok": True, "shiftedDays": delta, "start": trip.get("start"), "end": trip.get("end"), "unconfirmed": n}
+
+
 def http_get(url, timeout=6):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/json;q=0.9,*/*;q=0.8", "Accept-Language": "fr,en;q=0.8"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -289,7 +335,7 @@ def ics_time(d, t):
 
 
 def build_ics(data):
-    out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Japon 2026//FR", "CALSCALE:GREGORIAN", "X-WR-CALNAME:Japon 2026"]
+    out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Japon Trip Planner//FR", "CALSCALE:GREGORIAN", "X-WR-CALNAME:Japon Trip Planner"]
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     for b in data.get("bookings", []):
         if b.get("status") != "confirmed" or not b.get("checkin"):
@@ -567,9 +613,22 @@ class Handler(BaseHTTPRequestHandler):
                 body = self.read_json()
                 if not PUSH_OK:
                     return self.send_json(501, {"error": "pywebpush non installé sur le serveur"})
-                n = push.send(body.get("title") or "Japon 2026", body.get("body") or "", body.get("url") or "/", body.get("tag") or "japon")
+                n = push.send(body.get("title") or "Japon Trip Planner", body.get("body") or "", body.get("url") or "/", body.get("tag") or "japon")
                 return self.send_json(200, {"ok": True, "sent": n})
             return self.send_json(404, {"error": "unknown endpoint"})
+        # --- première installation : POST /api/setup {start, end, unconfirm}
+        if parts == ["setup"] and m == "POST":
+            body = self.read_json()
+            with store.lock:
+                snapshot = json.loads(json.dumps(store.data))
+                try:
+                    res = setup_trip(store.data, body if isinstance(body, dict) else {})
+                except ValueError as e:
+                    store.data = snapshot
+                    return self.send_json(400, {"error": str(e)})
+                store.save("setup:" + who)
+                res["version"] = store.data["version"]
+                return self.send_json(200, res)
         # --- objets simples
         if len(parts) >= 1 and parts[0] in OBJECTS:
             key = parts[0]
@@ -713,7 +772,7 @@ def main():
     store = Store()
     httpd = ThreadingHTTPServer((HOST, PORT), Handler)
     httpd.daemon_threads = True
-    print("Japon 2026 — http://%s:%d  (data: %s, push: %s, jetons: %s)" % (HOST, PORT, DATA_FILE, "oui" if PUSH_OK else "non", ", ".join(sorted(set(TOKENS.values())))), flush=True)
+    print("Japon Trip Planner — http://%s:%d  (data: %s, push: %s, jetons: %s)" % (HOST, PORT, DATA_FILE, "oui" if PUSH_OK else "non", ", ".join(sorted(set(TOKENS.values())))), flush=True)
     try:
         httpd.serve_forever()
     except KeyboardInterrupt:
