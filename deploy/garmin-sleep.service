@@ -1,0 +1,11 @@
+# /etc/systemd/system/garmin-sleep.service (remplacer root par le compte de Hermes si besoin) — sommeil Garmin → carnet (collection sleep)
+[Unit]
+Description=Japon 2026 — import du sommeil Garmin
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+EnvironmentFile=/opt/japon-trip/.env
+EnvironmentFile=-/root/.hermes/.env
+ExecStart=/opt/japon-trip/venv/bin/python /root/.hermes/skills/japon-trip/scripts/garmin_sleep.py --days 2

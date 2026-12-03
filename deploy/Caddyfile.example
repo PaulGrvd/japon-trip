@@ -1,0 +1,8 @@
+# Bloc à ajouter dans /etc/caddy/Caddyfile (deploy.sh le fait tout seul).
+# HTTPS automatique ; flush_interval -1 est indispensable pour le temps réel (SSE).
+# Sans nom de domaine : <ip-avec-tirets>.sslip.io (ex. 203-0-113-10.sslip.io) pointe déjà vers ton serveur.
+japon.exemple.fr {
+    reverse_proxy 127.0.0.1:8787 {
+        flush_interval -1
+    }
+}

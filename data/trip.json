@@ -1,0 +1,3722 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-03T08:56:20+00:00",
+ "trip": {
+  "title": "Japon 2026",
+  "travelers": [
+   "Voyageur 1",
+   "Voyageur 2"
+  ],
+  "start": "2026-11-03",
+  "end": "2026-11-27",
+  "currency": "EUR",
+  "rhythm": "Slow travel + travail + vie locale",
+  "alert": ""
+ },
+ "days": [
+  {
+   "id": "2026-11-03",
+   "date": "2026-11-03",
+   "city": "En vol",
+   "tags": [
+    "move"
+   ],
+   "title": "Voyage",
+   "summary": "",
+   "notes": "",
+   "lodging": {
+    "bookingId": "hotel-tokyo-amanek",
+    "note": ""
+   },
+   "activities": []
+  },
+  {
+   "id": "2026-11-04",
+   "date": "2026-11-04",
+   "city": "Tokyo",
+   "tags": [
+    "move"
+   ],
+   "geo": {
+    "lat": 35.7148,
+    "lng": 139.7967
+   },
+   "title": "Arrivée au Japon",
+   "summary": "",
+   "notes": "",
+   "lodging": {
+    "bookingId": "hotel-tokyo-amanek",
+    "note": ""
+   },
+   "activities": []
+  },
+  {
+   "id": "2026-11-05",
+   "date": "2026-11-05",
+   "city": "Tokyo",
+   "tags": [
+    "book"
+   ],
+   "geo": {
+    "lat": 35.7148,
+    "lng": 139.7967
+   },
+   "title": "Jour de pluie : shopping à Shinjuku",
+   "summary": "Sensō-ji tôt, puis journée couverte à Shinjuku : Uniqlo, chaussures, Don Quijote.",
+   "notes": "",
+   "cost": 160,
+   "lodging": {
+    "bookingId": "hotel-tokyo-amanek",
+    "note": ""
+   },
+   "transport": {
+    "route": "Métro / JR local",
+    "detail": "Asakusa → Akihabara → Bunkyo. Suica / PASMO.",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "a1",
+     "booking": "no",
+     "done": false,
+     "title": "08:00 · Sensō-ji sous la pluie (5 min de l'hôtel, quasi vide)"
+    },
+    {
+     "id": "r1",
+     "booking": "no",
+     "done": false,
+     "title": "10:30 · Shinjuku : Uniqlo / Bicqlo (sortie Est) — passeport pour la détaxe"
+    },
+    {
+     "id": "r2",
+     "booking": "no",
+     "done": false,
+     "title": "Déjeuner Shinjuku : Gyukatsu Motomura ou Oreryu Shio Ramen (déjà dans la liste)"
+    },
+    {
+     "id": "r3",
+     "booking": "no",
+     "done": false,
+     "title": "14:00 · Chaussures : ABC-Mart, Onitsuka Tiger, atmos — tout à Shinjuku"
+    },
+    {
+     "id": "r4",
+     "booking": "no",
+     "done": false,
+     "title": "Pause : grands magasins couverts (Isetan, Lumine) + café"
+    },
+    {
+     "id": "r5",
+     "booking": "no",
+     "done": false,
+     "title": "18:00 · MEGA Don Quijote Shinjuku (ouvert tard) — garder pour la fin, les sacs sont lourds"
+    },
+    {
+     "id": "r6",
+     "booking": "no",
+     "done": false,
+     "title": "Dîner Shinjuku (Omoide Yokocho couvert / liste food) puis retour Asakusa"
+    },
+    {
+     "id": "a2",
+     "booking": "no",
+     "done": false,
+     "title": "Reporté : Akihabara → 6 ou 7 nov si besoin"
+    },
+    {
+     "id": "a3",
+     "booking": "maybe",
+     "done": false,
+     "title": "Kodokan : reporté (à caser un autre jour si les horaires le permettent)"
+    },
+    {
+     "id": "food-46d44618",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.6955705,
+      "lng": 139.6977013
+     },
+     "title": "焼鳥 るい家",
+     "notes": "Adresse: Shinjuku 7 Chome-15-6, Tokyo"
+    },
+    {
+     "id": "food-433e511f",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.6953799,
+      "lng": 139.7017233
+     },
+     "title": "Gyukatsu Motomura Shinjuku Main Store",
+     "notes": "Adresse: 1 Chome-25-3 Kabukicho, Shinjuku, Tokyo"
+    },
+    {
+     "id": "food-221a5721",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.6955705,
+      "lng": 139.6977013
+     },
+     "title": "Takamaru",
+     "notes": "Adresse: 7 Chome-15-1 Nishi-Shinjuku, Tokyo"
+    },
+    {
+     "id": "food-b02d7199",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.7014604,
+      "lng": 139.740964
+     },
+     "title": "Onigiri Shop Manma",
+     "notes": "Adresse: 3 Chome-14-23 Shinjuku, Tokyo"
+    },
+    {
+     "id": "food-566b52de",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.6953799,
+      "lng": 139.7017233
+     },
+     "title": "Dame Na Rinjin Shinjuku Branch",
+     "notes": "Adresse: 1 Chome-27-2 Kabukicho, Shinjuku, Tokyo"
+    },
+    {
+     "id": "food-0891c2c6",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.6938,
+      "lng": 139.7034
+     },
+     "title": "Oreryu Shio Ramen Shinjuku",
+     "notes": "Adresse/quartier: Shinjuku, Tokyo · Recommandation vue dans une vidéo Instagram"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-06",
+   "date": "2026-11-06",
+   "city": "Tokyo",
+   "tags": [
+    "book"
+   ],
+   "geo": {
+    "lat": 35.7148,
+    "lng": 139.7967
+   },
+   "title": "Journée à pied : Yoyogi → Harajuku → Shibuya",
+   "summary": "Café-jardin, parc, sanctuaire en forêt, rues d’Omotesando, puis coucher du soleil à Shibuya Sky.",
+   "notes": "",
+   "cost": 170,
+   "lodging": {
+    "bookingId": "hotel-tokyo-amanek",
+    "note": ""
+   },
+   "transport": {
+    "route": "Métro / JR local",
+    "detail": "Journée par quartiers",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "a4",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.instagram.com/reel/DfGk04SBfe7/",
+     "ideaId": "42cc28d5",
+     "title": "08:30 · Petit-déj café · Nadoya no Katte (Yoyogi-Uehara, jardin, ouvert le vendredi dès 9:00)"
+    },
+    {
+     "id": "h6",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Yoyogi%20Park%20Tokyo",
+     "ideaId": "652cf86c",
+     "title": "09:45 · À pied jusqu’à Yoyogi Park (≈ 20 min) — pique-nique / soleil"
+    },
+    {
+     "id": "a5",
+     "booking": "no",
+     "done": false,
+     "title": "10:45 · Meiji-jingū : grande allée en forêt jusqu’au sanctuaire"
+    },
+    {
+     "id": "a2",
+     "booking": "no",
+     "done": false,
+     "title": "12:00 · Harajuku → Omotesando → Cat Street à pied · déjeuner sur la route"
+    },
+    {
+     "id": "a3",
+     "booking": "no",
+     "done": false,
+     "ideaId": "42cc28d5",
+     "title": "15:00 · Pause matcha · The Matcha Tokyo Omotesando (sans espèces)"
+    },
+    {
+     "id": "a1",
+     "booking": "yes",
+     "done": false,
+     "title": "16:15 · Shibuya Sky — coucher du soleil ≈ 16:40 (billet à prendre si pas déjà fait)"
+    },
+    {
+     "id": "s7",
+     "booking": "no",
+     "done": false,
+     "title": "Soirée · Shibuya Crossing puis Nonbei Yokochō (petits bars) ou dîner à Shibuya"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-07",
+   "date": "2026-11-07",
+   "city": "Tokyo",
+   "tags": [
+    "book"
+   ],
+   "geo": {
+    "lat": 35.7148,
+    "lng": 139.7967
+   },
+   "title": "Food day + maître sushi",
+   "summary": "Tsukiji / cafés puis omakase au comptoir.",
+   "notes": "",
+   "cost": 360,
+   "lodging": {
+    "bookingId": "hotel-tokyo-amanek",
+    "note": ""
+   },
+   "transport": {
+    "route": "Métro local",
+    "detail": "Trajets courts",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "a1",
+     "booking": "yes",
+     "done": false,
+     "title": "Omakase / maître sushi"
+    },
+    {
+     "id": "a2",
+     "booking": "no",
+     "done": false,
+     "geo": {
+      "lat": 35.6654,
+      "lng": 139.7707
+     },
+     "title": "Tsukiji"
+    },
+    {
+     "id": "a3",
+     "booking": "no",
+     "done": false,
+     "title": "Coffee shops"
+    },
+    {
+     "id": "food-dfe28393",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.6702219,
+      "lng": 139.7591641
+     },
+     "title": "Sumiyaki Unafuji Yurakucho",
+     "notes": "Adresse: 1 Chome-7-1 Uchisaiwaicho, Chiyoda, Tokyo"
+    },
+    {
+     "id": "food-7d19ddda",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.672165,
+      "lng": 139.7624403
+     },
+     "title": "Kaitenzushi Nemuro Hanamaru Ginza",
+     "notes": "Adresse: 5 Chome-2-1 Ginza, Chuo, Tokyo"
+    },
+    {
+     "id": "food-f8fe9bc0",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.646684,
+      "lng": 139.786093
+     },
+     "title": "Toyosu Market",
+     "notes": "Adresse: 6 Chome-6-1 Toyosu, Koto, Tokyo"
+    },
+    {
+     "id": "h7",
+     "booking": "maybe",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=teamLab%20Planets%20Toyosu%206-1-16",
+     "ideaId": "4dd87a8f",
+     "title": "Plan pluie : teamLab Planets (Toyosu, près de Tsukiji)"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-08",
+   "date": "2026-11-08",
+   "city": "Hakone",
+   "tags": [
+    "move",
+    "book"
+   ],
+   "geo": {
+    "lat": 35.2323,
+    "lng": 139.1069
+   },
+   "title": "Tokyo → Hakone",
+   "summary": "Transfert, Fuji si météo, ryokan + onsen + kaiseki.",
+   "notes": "",
+   "cost": 465,
+   "lodging": {
+    "bookingId": "hotel-hakone-yaeikan",
+    "note": ""
+   },
+   "transport": {
+    "route": "Asakusa → Ueno → Odawara → Hakone-Yumoto",
+    "detail": "Sans réservation, tout à la Suica : Ginza Line jusqu’à Ueno · JR Ueno-Tokyo / Tōkaidō Line direct jusqu’à Odawara (≈ 1h40) · Hakone Tozan jusqu’à Hakone-Yumoto (15 min). Arriver au ryokan avant 18:30.",
+    "booking": "none",
+    "cost": "≈ 2 000 ¥/pers"
+   },
+   "activities": [
+    {
+     "id": "a1",
+     "booking": "no",
+     "done": false,
+     "geo": {
+      "lat": 35.2047,
+      "lng": 139.0257
+     },
+     "title": "Boucle courte : bus 12h30 Yumoto → Moto-Hakone (torii) · bateau lac Ashi → Togendai · bus retour Togendai → Yumoto (check-in 16:45)"
+    },
+    {
+     "id": "a1b",
+     "booking": "no",
+     "done": false,
+     "geo": {
+      "lat": 35.2047,
+      "lng": 139.0257
+     },
+     "title": "Torii de Hakone-jinja"
+    },
+    {
+     "id": "a2",
+     "booking": "no",
+     "done": false,
+     "title": "Check-in ryokan 16:45 + onsen"
+    },
+    {
+     "id": "a3",
+     "booking": "no",
+     "done": false,
+     "title": "Kaiseki"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-09",
+   "date": "2026-11-09",
+   "city": "Takayama",
+   "tags": [
+    "move",
+    "book"
+   ],
+   "geo": {
+    "lat": 36.1408,
+    "lng": 137.2521
+   },
+   "title": "Hakone → Takayama · arrivée + vieille ville",
+   "summary": "Arrivée 15:20, installation, Sanmachi au crépuscule, bœuf de Hida.",
+   "notes": "",
+   "cost": 400,
+   "lodging": {
+    "bookingId": "hostel-takayama-murasaki",
+    "note": ""
+   },
+   "transport": {
+    "route": "Hakone-Yumoto → Odawara → Nagoya → Takayama",
+    "detail": "Yumoto 09:45 → Odawara 10:01 (Tozan, Suica) · Shinkansen Odawara → Nagoya en voitures non réservées, viser Hikari 637 10:11 → 11:19 · Bus Nohi depuis JR Nagoya Station 12:45 → Takayama 15:20.",
+    "booking": "done",
+    "cost": "Bus ≈ 3 600 ¥/pers + Shinkansen"
+   },
+   "activities": [
+    {
+     "id": "p1",
+     "booking": "no",
+     "done": false,
+     "title": "15:20 · Arrivée bus → Murasaki Hostels à pied (≈ 10 min)"
+    },
+    {
+     "id": "p2",
+     "booking": "no",
+     "done": false,
+     "title": "16:15 · Balade Sanmachi Suji + pont rouge Nakabashi au crépuscule (coucher ≈ 16:45)"
+    },
+    {
+     "id": "p3",
+     "booking": "no",
+     "done": false,
+     "title": "17:00 · Snack : sushi de bœuf de Hida (Sanmachi) — beaucoup de stands ferment vers 17:00"
+    },
+    {
+     "id": "a1",
+     "booking": "maybe",
+     "done": false,
+     "title": "18:30 · Dîner bœuf de Hida (yakiniku ou restaurant) — Maruichi fermé le lundi"
+    },
+    {
+     "id": "p4",
+     "booking": "no",
+     "done": false,
+     "title": "Soir · Réserver le bus 11 nov (Takayama 10:10 → Kyoto 14:32) + préparer les valises à envoyer"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-10",
+   "date": "2026-11-10",
+   "city": "Takayama",
+   "tags": [
+    "slow"
+   ],
+   "geo": {
+    "lat": 36.1408,
+    "lng": 137.2521
+   },
+   "title": "Takayama à pied",
+   "summary": "Valises envoyées, marché, Jinya, Sanmachi + saké, ramen, Hida no Sato, izakaya.",
+   "notes": "",
+   "cost": 180,
+   "lodging": {
+    "bookingId": "hostel-takayama-murasaki",
+    "note": ""
+   },
+   "transport": {
+    "route": "À pied",
+    "detail": "Takayama est compacte",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "h23",
+     "booking": "no",
+     "done": true,
+     "title": "Valises : rien à envoyer (train direct demain)"
+    },
+    {
+     "id": "a1",
+     "booking": "no",
+     "done": true,
+     "title": "08:15 · Marché du matin Miyagawa + mitarashi dango (horaires à vérifier sur place, matinée)"
+    },
+    {
+     "id": "a3",
+     "booking": "no",
+     "done": true,
+     "title": "09:30 · Takayama Jinya · ✅ 8:45–16:30 en novembre · ≈ 440 ¥"
+    },
+    {
+     "id": "a2",
+     "booking": "no",
+     "done": true,
+     "title": "10:30 · Sanmachi Suji + dégustation de saké (sugidama)"
+    },
+    {
+     "id": "h20",
+     "booking": "no",
+     "done": true,
+     "title": "12:00 · Déjeuner à Sanmachi : sushi de bœuf de Hida + street food (⚠️ Kamon fermé lun. & mar.)"
+    },
+    {
+     "id": "p5",
+     "booking": "no",
+     "done": true,
+     "title": "13:00 · Hida no Sato · ✅ 8:30–17:00 tous les jours · ≈ 700 ¥ · bus Sarubobo ≈ 10 min depuis la gare · 210 ¥/trajet en espèces (Suica refusée)"
+    },
+    {
+     "id": "h21",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Fukyuan%2014%20Shimoichinomachi%20Takayama",
+     "ideaId": "2d0a04f9",
+     "title": "15:15 · Goûter · Fukyuan (ferme 16:00)"
+    },
+    {
+     "id": "p6",
+     "booking": "no",
+     "done": false,
+     "title": "16:00 · Takayama Matsuri Yatai Kaikan · ✅ 9:00–17:00 · ≈ 1 000 ¥ · si énergie"
+    },
+    {
+     "id": "h22",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%E3%81%BE%E3%82%8B%E4%B8%80%205-21%20Hanasatomachi%20Takayama",
+     "ideaId": "7243fbed",
+     "title": "17:00 · Dîner · Izakaya Maruichi dès l’ouverture (fermé le lundi)"
+    },
+    {
+     "id": "p7",
+     "booking": "no",
+     "done": false,
+     "title": "Soir · Sacs prêts pour le départ du 11"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-11",
+   "date": "2026-11-11",
+   "city": "Kyoto",
+   "tags": [
+    "move",
+    "book"
+   ],
+   "geo": {
+    "lat": 35.0116,
+    "lng": 135.7681
+   },
+   "title": "Takayama → Kyoto · arrivée le soir",
+   "summary": "Train 15:34 → Kyoto 19:17, taxi jusqu’au HIVE, dîner tout près.",
+   "notes": "",
+   "cost": 310,
+   "lodging": {
+    "bookingId": "hotel-kyoto-hive",
+    "note": ""
+   },
+   "transport": {
+    "route": "Takayama → Kyoto (train direct)",
+    "detail": "Plan B retenu · Hida 36 Takayama 15:34 → Kyoto 19:17, sans changement, valises avec vous · À RÉSERVER. Check-in HIVE jusqu’à 21:00.",
+    "booking": "required",
+    "cost": "≈ 7 790 ¥/pers"
+   },
+   "activities": [
+    {
+     "id": "k0",
+     "booking": "no",
+     "done": false,
+     "title": "15:34 · Hida 36 Takayama → Kyoto 19:17"
+    },
+    {
+     "id": "k1",
+     "booking": "no",
+     "done": false,
+     "title": "19:30 · Taxi sortie Karasuma → HIVE (≈ 15 min) · check-in avant 21:00"
+    },
+    {
+     "id": "k2",
+     "booking": "maybe",
+     "done": false,
+     "title": "20:15 · Dîner simple près du HIVE : Ramen Mugyu, Sugari ou Taishitei (liste ci-dessous)"
+    },
+    {
+     "id": "food-1c4e52f9",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.004838,
+      "lng": 135.770216
+     },
+     "title": "Taishitei Kiyamachi",
+     "notes": "Adresse: 369-2 Kamiyacho, Nakagyo, Kyoto"
+    },
+    {
+     "id": "food-2c93888f",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.006,
+      "lng": 135.766
+     },
+     "title": "Ramen Mugyu Vol. 2 Karasuma Takoyakushi",
+     "notes": "Adresse: 298-13 Ichirenbacho, Nakagyo, Kyoto"
+    },
+    {
+     "id": "food-047b7f0c",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.005,
+      "lng": 135.768
+     },
+     "title": "Sugari",
+     "notes": "Adresse: 178 Chigiryacho, Nakagyo, Kyoto"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-12",
+   "date": "2026-11-12",
+   "city": "Kyoto",
+   "geo": {
+    "lat": 35.0116,
+    "lng": 135.7681
+   },
+   "title": "Kyoto art de vivre : artisans, design, thé",
+   "summary": "Après le matin : zéro temple. Potier Kawai Kanjirō, Kaikado (boîtes à thé), POJ / Graphpaper, Teramachi (encens, papeterie, thé Ippodo), soirée Pontochō.",
+   "notes": "",
+   "cost": 180,
+   "lodging": {
+    "bookingId": "hotel-kyoto-hive",
+    "note": ""
+   },
+   "transport": {
+    "route": "Bus / métro / JR local",
+    "detail": "Commencer très tôt pour Fushimi Inari",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "a1",
+     "booking": "no",
+     "done": true,
+     "title": "07:00 · Fushimi Inari (1 h) — seul sanctuaire du jour · faire demi-tour au point de vue Yotsutsuji · JR Nara Line Kyoto → Inari (5 min)"
+    },
+    {
+     "id": "r1",
+     "booking": "no",
+     "done": true,
+     "title": "08:00 · Train Keihan Fushimi-Inari → Kiyomizu-Gojō (≈ 15 min, Suica) puis montée à pied"
+    },
+    {
+     "id": "a2",
+     "booking": "no",
+     "done": true,
+     "title": "08:40 · Kiyomizu-dera vu de l’extérieur + terrasse/abords, avant la foule (pas d’entrée payante)"
+    },
+    {
+     "id": "r2",
+     "booking": "maybe",
+     "done": false,
+     "ideaId": "5b8f4cea",
+     "title": "09:45 · Mochimochi (snack mochi recommandé par le Reel, ouvre 10:00, ≈ 10 min d’attente) — adresse à confirmer sur place"
+    },
+    {
+     "id": "a3",
+     "booking": "no",
+     "done": true,
+     "title": "10:15 · Sannenzaka → Ninenzaka → pagode Yasaka (photo depuis la pente, Yasaka-dōri)"
+    },
+    {
+     "id": "x1",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Kawai%20Kanjiro%20Memorial%20House%20569%20Gojozaka%20Kyoto",
+     "title": "12:00 · Maison de Kawai Kanjirō — atelier-maison du potier du mouvement mingei, four à bois intact · ✅ fermé le lundi seulement · 1 000 ¥ · 569 Kanekane-chō, Gojōzaka"
+    },
+    {
+     "id": "x2",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Taku%20Sando%20Kiyomizu%20Kyoto",
+     "title": "13:00 · Déjeuner Gojō / Shichijō (katsu sando Taku Sando, ou café ci-dessous)"
+    },
+    {
+     "id": "x3",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Kaikado%20Cafe%20352%20Sumiyoshicho%20Kyoto",
+     "title": "14:00 · Kaikado Café — ancien bureau de tramway, café du fabricant de boîtes à thé en cuivre (1875) · ✅ semaine 8:00–16:00, dernière commande 15:30 · 352 Sumiyoshi-chō, Kawaramachi-Shichijō · jour de fermeture non vérifié"
+    },
+    {
+     "id": "x4",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Kaikado%2084-1%20Umeminato-cho%20Kyoto",
+     "title": "14:45 · Atelier Kaikado (boutique des boîtes à thé) à 5 min — objet souvenir qui se patine toute une vie"
+    },
+    {
+     "id": "h5",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=POJ%20Studio%20528-1%20Shimourokogatacho%20Kyoto",
+     "title": "15:15 · POJ Studio (objets, kintsugi, 10:00–17:00) + café Walden Woods, quartier Gojō",
+     "notes": "Walden Woods à côté : https://www.google.com/maps/search/?api=1&query=Walden%20Woods%20Kyoto"
+    },
+    {
+     "id": "x5",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Graphpaper%20Kyoto%2088-1%20Okurocho",
+     "title": "16:15 · Graphpaper Kyoto (12:00–19:00) — sauter si HASHI LAB"
+    },
+    {
+     "id": "c1",
+     "booking": "yes",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=HASHI%20LAB%20chopsticks%20Kyoto",
+     "ideaId": "641a4293",
+     "title": "🥢 Option 16:00 · HASHI LAB : fabriquer ses baguettes (≈ 5 min à pied de la gare de Kyoto, ≈ 15 min à pied de Kaikado) — réserver par DM Instagram @hashilab_chopsticks, créneau à confirmer"
+    },
+    {
+     "id": "x6",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Ippodo%20Tea%20Kyoto%20Main%20Store%20Teramachi",
+     "title": "17:00 · Teramachi-dōri : Kyūkyodō (papeterie, encens depuis 1663) → Ippodo Tea (maison de thé depuis 1717, matcha à goûter) · horaires à vérifier",
+     "notes": "Kyūkyodō (même rue) : https://www.google.com/maps/search/?api=1&query=Kyukyodo%20Kyoto%20Teramachi"
+    },
+    {
+     "id": "h5b",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Pontocho%20Alley%20Kyoto",
+     "title": "18:00 · Rivière Kamo à la nuit → Pontochō (ruelle de restos) · apéro SUMI Wine",
+     "notes": "Apéro SUMI Wine : https://www.google.com/maps/search/?api=1&query=SUMI%20Wine%20Kyoto"
+    },
+    {
+     "id": "c4",
+     "booking": "maybe",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Ginza%20Music%20Bar%20Kyoto%20Nishi-Kiyamachi",
+     "title": "19:30 · Dîner Pontochō / Kiyamachi, puis Ginza Music Bar (listening bar)"
+    },
+    {
+     "id": "food-ad1cee91",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.003643,
+      "lng": 135.766023
+     },
+     "title": "Katsukura Shijo Teramachi",
+     "notes": "Adresse: 379 Naramonochō, Shimogyo, Kyoto"
+    },
+    {
+     "id": "food-31fed06b",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.005045,
+      "lng": 135.774997
+     },
+     "title": "Gyoza Hohei",
+     "notes": "Adresse: 373-3 Kiyomotocho, Higashiyama, Kyoto"
+    },
+    {
+     "id": "food-0014468e",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.0050244,
+      "lng": 135.7655699
+     },
+     "title": "Nishiki Market",
+     "notes": "Adresse: Higashiuoyacho, Nakagyo, Kyoto"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-13",
+   "date": "2026-11-13",
+   "city": "Kyoto",
+   "tags": [
+    "book"
+   ],
+   "geo": {
+    "lat": 35.0116,
+    "lng": 135.7681
+   },
+   "title": "Kimono, thé et Gion",
+   "summary": "Kimono, Kennin-ji, cérémonie du thé, Le Labo, illumination de Kōdai-ji le soir.",
+   "notes": "",
+   "cost": 280,
+   "lodging": {
+    "bookingId": "hotel-kyoto-hive",
+    "note": ""
+   },
+   "transport": {
+    "route": "Local",
+    "detail": "Idéalement tout dans Higashiyama / Gion",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "a1",
+     "booking": "yes",
+     "done": false,
+     "title": "09:30 · Location kimono à Gion (À RÉSERVER)"
+    },
+    {
+     "id": "h7",
+     "booking": "no",
+     "done": false,
+     "ideaId": "bebdb1f5",
+     "title": "10:30 · Kennin-ji en kimono — seul temple du jour (jardins zen, dragons au plafond)"
+    },
+    {
+     "id": "a3",
+     "booking": "no",
+     "done": false,
+     "title": "11:30 · Photos Gion : Hanamikoji, Yasaka-dōri"
+    },
+    {
+     "id": "n1",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps?q=35.0021442,135.770356",
+     "ideaId": "96ffc50b",
+     "title": "☕ 12:00 · Flow by Nozy Coffee : « coffee flight », dégustation de cafés (Kiyamachi, à 5 min de Kacto) — horaires à vérifier"
+    },
+    {
+     "id": "h8",
+     "booking": "no",
+     "done": false,
+     "ideaId": "544acfc1",
+     "title": "12:30 · Brunch Kacto, terrasse sur la Kamo"
+    },
+    {
+     "id": "a2",
+     "booking": "yes",
+     "done": false,
+     "title": "14:00 · Cérémonie du thé (À RÉSERVER, idéalement en kimono)"
+    },
+    {
+     "id": "c5",
+     "booking": "maybe",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Le%20Labo%20Kyoto%20Machiya",
+     "ideaId": "2419bf6b",
+     "title": "15:30 · Le Labo Kyoto (machiya) : parfum préparé sur place, ≈ 1 h — adresse à vérifier"
+    },
+    {
+     "id": "c6",
+     "booking": "maybe",
+     "done": false,
+     "title": "16:30 · Retour du kimono"
+    },
+    {
+     "id": "c9",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Kodaiji%20Temple%20Kyoto",
+     "ideaId": "2f0488bf",
+     "title": "17:30 · Kōdai-ji : illumination d’automne des jardins (jusqu’au 13 déc) — horaires/prix à vérifier"
+    },
+    {
+     "id": "c7",
+     "booking": "maybe",
+     "done": false,
+     "title": "19:30 · Dîner dans Gion / Pontochō puis bar Beatle Momo"
+    },
+    {
+     "id": "food-02ce23c9",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.005,
+      "lng": 135.77
+     },
+     "title": "music bar Beatle momo",
+     "notes": "Adresse: 204-4 Shimomorikicho, Nakagyo, Kyoto"
+    },
+    {
+     "id": "food-dec5bc73",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 35.006762,
+      "lng": 135.765058
+     },
+     "title": "WEEKENDERS COFFEE TOMINOKOJI",
+     "notes": "Adresse: 560 Honeyanocho, Nakagyo, Kyoto"
+    },
+    {
+     "id": "food-98dd2421",
+     "booking": "maybe",
+     "done": false,
+     "geo": {
+      "lat": 34.994303,
+      "lng": 135.784439
+     },
+     "title": "K36 (The Bar & Rooftop)",
+     "notes": "Adresse: Kiyomizu, Higashiyama, Kyoto"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-14",
+   "date": "2026-11-14",
+   "city": "Kyoto",
+   "tags": [
+    "slow"
+   ],
+   "geo": {
+    "lat": 35.0116,
+    "lng": 135.7681
+   },
+   "title": "Arashiyama tôt + Nijō-jō + cafés & boutiques",
+   "summary": "Bambouseraie avant la foule, café au bord de la rivière, puis après-midi cafés et boutiques en ville. Dernière nuit à Kyoto.",
+   "notes": "",
+   "cost": 170,
+   "lodging": {
+    "bookingId": "hotel-kyoto-hive",
+    "note": ""
+   },
+   "transport": {
+    "route": "JR / Hankyu local",
+    "detail": "Départ tôt",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "a1",
+     "booking": "no",
+     "done": false,
+     "title": "07:30 · Bambouseraie d’Arashiyama avant la foule (JR Sagano Line → Saga-Arashiyama)"
+    },
+    {
+     "id": "a2",
+     "booking": "maybe",
+     "done": false,
+     "title": "08:30 · Pont Togetsukyō + bord de la rivière Katsura · jardin de Tenryū-ji en option (seul temple du jour)"
+    },
+    {
+     "id": "a3",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=%25%20Arabica%20Kyoto%20Arashiyama",
+     "title": "09:30 · Café au bord de l’eau : % Arabica Arashiyama, puis train JR Sagano → Nijō (≈ 15 min)"
+    },
+    {
+     "id": "c10",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Nijo%20Castle%20Kyoto",
+     "ideaId": "b3b1dad0",
+     "title": "11:15 · Nijō-jō, château des shoguns (✅ dernière entrée 16:00) · ≈ 1 h 15 · palais Ninomaru et ses planchers « rossignols »"
+    },
+    {
+     "id": "g2",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps?q=35.007912,135.756393",
+     "ideaId": "2ccc6fa1",
+     "title": "⛳ 12:30 · ROUND CODE KYOTO, select shop golf dans une machiya (12:00–19:00, fermé mar.) · à 10 min à pied de Nijō-jō"
+    },
+    {
+     "id": "h4",
+     "booking": "no",
+     "done": false,
+     "ideaId": "e242d820",
+     "title": "12:45 · Café Walden Woods (Gojō) ou Weekenders Coffee (Tominokōji)"
+    },
+    {
+     "id": "h5",
+     "booking": "no",
+     "done": false,
+     "ideaId": "e9b429bd",
+     "title": "Boutiques : RICOW (POJ Studio et Graphpaper faits le 12)"
+    },
+    {
+     "id": "c8",
+     "booking": "no",
+     "done": false,
+     "title": "Soir · Dîner libre + préparer le départ (check-out HIVE 11:00 le 15)"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-15",
+   "date": "2026-11-15",
+   "city": "Amanohashidate",
+   "tags": [
+    "move",
+    "book",
+    "slow"
+   ],
+   "geo": {
+    "lat": 35.5686,
+    "lng": 135.189
+   },
+   "title": "Kyoto → Amanohashidate",
+   "summary": "Train direct 09:25, View Land, vélo sur la langue de sable, coucher de soleil, nuit au Chitose.",
+   "notes": "",
+   "cost": 345,
+   "lodging": {
+    "bookingId": "hotel-amano-chitose",
+    "note": ""
+   },
+   "transport": {
+    "route": "Kyoto → Amanohashidate (train direct Hashidate)",
+    "detail": "À RÉSERVER · Recommandé : Hashidate 3, Kyoto 09:25 → Amanohashidate 11:31 (direct). Plus tard : Hashidate 7, 12:25 → 14:32 (check-in Chitose dès 15:00). Sièges réservés conseillés (week-end, automne). Réservation : JR-West Online (https://www.westjr.co.jp/global/en/ticket/) ou guichet JR de la gare de Kyoto. ⚠️ Bus Tankai exclu : 1 bagage/pers. max 1 m (L+l+h) et 10 kg, refusé même avec supplément (site officiel tankai.jp) → train obligatoire avec les grosses valises.",
+    "booking": "required",
+    "cost": "≈ 65–75 € pour 2"
+   },
+   "activities": [
+    {
+     "id": "m0",
+     "booking": "no",
+     "done": false,
+     "title": "08:30 · Check-out HIVE (avant 11:00) · métro Tōzai → Karasuma-Oike → ligne Karasuma → gare de Kyoto (≈ 20 min)"
+    },
+    {
+     "id": "m1",
+     "booking": "yes",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=JR+Kyoto+Station+ticket+office",
+     "title": "09:00 · Gare de Kyoto : retirer/acheter les billets au guichet JR (みどりの窓口) si pas encore fait — aussi ceux du 16 (Hashidate 2 + Kounotori 12)"
+    },
+    {
+     "id": "m2",
+     "booking": "yes",
+     "done": false,
+     "title": "09:25 · Train Hashidate 3 · Kyoto → Amanohashidate 11:31 (direct, sièges réservés)"
+    },
+    {
+     "id": "m3",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Chitose%20ryokan%20472%20Monju%20Miyazu",
+     "title": "11:40 · Déposer les valises au ryokan Chitose (472 Monju, ≈ 5 min à pied de la gare) · check-in à 15:00"
+    },
+    {
+     "id": "m4",
+     "booking": "no",
+     "done": false,
+     "title": "12:00 · Déjeuner fruits de mer à Monju, près de la gare (spécialité : bol de riz aux asari / coques)"
+    },
+    {
+     "id": "a2",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.viewland.jp/",
+     "title": "13:00 · Amanohashidate View Land (côté Monju) : télésiège ou monorail, vue « dragon volant » · ✅ 9:00–17:30 (dernière montée télésiège 17:00, monorail 16:40) jusqu’au 15/11"
+    },
+    {
+     "id": "a1",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Amanohashidate%20rental%20bicycle%20Monju",
+     "title": "14:30 · Vélo de location sur la langue de sable (3,6 km de pins) · ≈ 400 ¥ / 2 h · option retour en bateau (12 min)"
+    },
+    {
+     "id": "m5",
+     "booking": "no",
+     "done": false,
+     "title": "16:30 · Coucher de soleil (≈ 16:45) depuis la plage de la langue de sable ou le pont tournant"
+    },
+    {
+     "id": "m6",
+     "booking": "no",
+     "done": false,
+     "title": "17:00 · Check-in Chitose + onsen / repos (repas non inclus)"
+    },
+    {
+     "id": "m7",
+     "booking": "no",
+     "done": false,
+     "url": "https://tabelog.com/en/kyoto/A2609/A260901/26031168/",
+     "title": "18:30 · Dîner : 310 amanohashidate (izakaya, à 1 min de la gare, 18:00–23:00) ou Oda Zushi (sushi, 10 min à pied, dernière commande 19:30) ou dîner au Chitose (sur réservation, dernière commande 19:00)",
+     "notes": "Horaires Tabelog vérifiés le 15/11. La plupart des restos de Monju ferment vers 17:30. Réserver/appeler avant."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-16",
+   "date": "2026-11-16",
+   "city": "Osaka",
+   "tags": [
+    "move",
+    "book"
+   ],
+   "geo": {
+    "lat": 34.6937,
+    "lng": 135.5023
+   },
+   "title": "Amanohashidate → Osaka",
+   "summary": "Bus 16:45 → Umeda 19:28, check-in Forza, première soirée à Dotonbori.",
+   "notes": "",
+   "cost": 250,
+   "lodging": {
+    "bookingId": "hotel-osaka-forza",
+    "note": ""
+   },
+   "transport": {
+    "route": "Amanohashidate → Osaka (bus Tankai direct)",
+    "detail": "Bus 16:45 depuis l’arrêt en diagonale de la gare d’Amanohashidate, devant l’Amanohashidate Hotel (pas l’arrêt juste devant la gare) → Osaka Umeda (Hankyu Sanbangai) 19:28 · horaires officiels tankai.jp · 1 bagage/pers. max 1 m et 10 kg · puis métro Midōsuji Umeda → Yodoyabashi + ≈ 10 min à pied (ou taxi ≈ 1 000 ¥) jusqu’au Forza Kitahama (check-in jusqu’à 00:00).",
+    "booking": "yes",
+    "cost": "≈ 3 000–3 500 ¥ / pers."
+   },
+   "activities": [
+    {
+     "id": "am1",
+     "booking": "no",
+     "done": false,
+     "title": "10:30 · Check-out Chitose · laisser les sacs au ryokan ou en consigne gare"
+    },
+    {
+     "id": "am2",
+     "booking": "no",
+     "done": false,
+     "title": "Matin/après-midi à Amanohashidate : vélo sur le banc de sable, View Land, onsen Chie-no-yu (ticket gratuit valable aujourd’hui, 12:00–20:00)"
+    },
+    {
+     "id": "am3",
+     "booking": "yes",
+     "done": false,
+     "title": "16:30 · Arrêt de bus devant l’Amanohashidate Hotel → bus 16:45 → Osaka Umeda 19:28"
+    },
+    {
+     "id": "o16a",
+     "booking": "no",
+     "done": false,
+     "title": "19:30 · Umeda (Hankyu Sanbangai) → taxi ou métro Midōsuji jusqu’à Yodoyabashi → check-in Forza Kitahama"
+    },
+    {
+     "id": "o16b",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Glico%20sign%20Dotonbori",
+     "title": "20:30 · Métro Midōsuji → Namba (≈ 10 min) · balade Dotonbori de nuit, panneau Glico"
+    },
+    {
+     "id": "o16c",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Chiyomatsu%20Dotonbori",
+     "title": "21:00 · Dîner : Chiyomatsu (okonomiyaki) ou Takotako King (takoyaki) · verre au Bar Whiskey (Higashi-Shinsaibashi)"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-17",
+   "date": "2026-11-17",
+   "city": "Osaka",
+   "tags": [
+    "book"
+   ],
+   "geo": {
+    "lat": 34.6937,
+    "lng": 135.5023
+   },
+   "title": "Osaka local : Kizu Market + Minoh + Tenma",
+   "summary": "Marché aux poissons du matin, cascade de Minoh en couleurs d’automne, soirée izakaya à Tenma.",
+   "notes": "",
+   "cost": 340,
+   "lodging": {
+    "bookingId": "hotel-osaka-forza",
+    "note": ""
+   },
+   "transport": {
+    "route": "Métro + Hankyu (Minoh)",
+    "detail": "Kizu : métro Daikokuchō (Midōsuji) · Minoh : Hankyu Umeda → Ishibashi-Handai-mae → Minoo (≈ 30 min, Suica) · durées estimées",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "k1",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Osaka%20Kizu%20Wholesale%20Market",
+     "title": "08:00 · Kizu Market : petit-déj kaisen-don au marché aux poissons local (7:00–13:00, la plupart des stands ferment vers 10–11 h · fermé dim. et certains mer.)"
+    },
+    {
+     "id": "k2",
+     "booking": "no",
+     "done": true,
+     "title": "10:30 · Retour par Umeda → Hankyu jusqu’à Minoo (≈ 30 min)"
+    },
+    {
+     "id": "k3",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Minoh%20Falls",
+     "title": "11:30 · Balade de la cascade de Minoh (≈ 3 km aller, 45 min, plat et facile) · érables : pic attendu mi-nov → début déc · festival d’automne du 14/11 au 6/12"
+    },
+    {
+     "id": "k4",
+     "booking": "no",
+     "done": true,
+     "title": "12:30 · Déjeuner sur le chemin : momiji tempura (feuilles d’érable frites, spécialité de Minoh)"
+    },
+    {
+     "id": "k5",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Katsuoji%20Temple%20Minoh",
+     "title": "Option · Katsuō-ji, le temple des daruma (bus depuis Minoh, ≈ 1 h aller-retour) — seul temple de la journée"
+    },
+    {
+     "id": "k6",
+     "booking": "no",
+     "done": false,
+     "title": "16:00 · Retour Umeda · fin d’après-midi à l’hôtel"
+    },
+    {
+     "id": "k7",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Tenma%20Osaka%20izakaya",
+     "title": "18:30 · Tenjinbashi-suji (la plus longue galerie couverte du Japon) → Tenma : izakaya et petits bars locaux"
+    },
+    {
+     "id": "k8",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Matsuba%20Sohonten%20Umeda%20kushikatsu",
+     "title": "Option dîner · Matsuba Sōhonten, kushikatsu debout près d’Umeda"
+    },
+    {
+     "id": "food-ae659073",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Minoh%20Falls%202-2%20Minookoen%2C%20Minoh%2C%20Osaka",
+     "title": "Minoh Falls",
+     "notes": "Adresse: 2-2 Minookoen, Minoh, Osaka · Recommandation enregistrée (post Instagram)"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-18",
+   "date": "2026-11-18",
+   "city": "Osaka",
+   "geo": {
+    "lat": 34.6937,
+    "lng": 135.5023
+   },
+   "title": "Osaka : château, Shinsaibashi, Horie, Shinsekai",
+   "summary": "Journée en ville (pluie légère prévue) : château, galerie couverte Shinsaibashi, Horie, Shinsekai, okonomiyaki.",
+   "notes": "",
+   "cost": 210,
+   "lodging": {
+    "bookingId": "hotel-osaka-forza",
+    "note": ""
+   },
+   "transport": {
+    "route": "Métro",
+    "detail": "Tanimachi / Midōsuji / Sakaisuji · Suica",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "c0",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Ourlog%20Coffee%20Honmachi%204-7-5%20Awajimachi%20Osaka",
+     "title": "08:30 · ☕ Ourlog Coffee Honmachi : cinnamon roll + dirty matcha",
+     "notes": "Café de spécialité, déco minimaliste style coréen · cinnamon roll (nature ou pistache) + dirty matcha (matcha latte + shot d’espresso) · 4-7-5 Awajimachi, ≈ 10 min à pied · semaine dès 8:00 (Tabelog)"
+    },
+    {
+     "id": "c1",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Osaka%20Castle%20Main%20Tower",
+     "title": "09:30 · 🏯 Château d’Osaka + parc (≈ 2 h) · métro Chūō Honmachi → Tanimachi 4-chōme",
+     "notes": "Château de Toyotomi Hideyoshi (1583), l’unificateur du Japon · donjon reconstruit en béton en 1931 · musée Hideyoshi (armures, paravents) + terrasse panoramique au 8e étage · parc gratuit : murailles géantes, douves, érables · 9:00–18:00, dernière entrée 17:30, ≈ 1 200 ¥ · venir tôt · 🎟️ Billet en ligne officiel (QR code, évite la file au guichet) : https://ars-osakacastle.triplabo.jp/home?lang=en"
+    },
+    {
+     "id": "c2",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%BE%8E%E6%B4%A5%E3%81%AE%20%E9%81%93%E9%A0%93%E5%A0%801-4-15",
+     "title": "12:00 · 🥞 Déjeuner okonomiyaki chez Mizuno (Bib Gourmand) · arriver tôt",
+     "notes": "Okonomiyaki depuis 1945, Bib Gourmand Michelin · galettes garnies cuites sur la plaque devant vous · prendre le yamaimo-yaki (100 % igname, très léger) · 11:00–22:00, dernière commande 21:00 · sans réservation, file fréquente"
+    },
+    {
+     "id": "c3",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Onitsuka%20Tiger%20Osaka%20Shinsaibashi%201-4-22%20Shinsaibashisuji",
+     "title": "13:30 · 👟 Shinsaibashi-suji (galerie couverte) · Onitsuka Tiger Osaka Shinsaibashi",
+     "notes": "Grande galerie couverte (≈ 600 m), à l’abri de la pluie : marques japonaises, drugstores, mode · Onitsuka Tiger au 1-4-22 (jusqu’à 20:00) : Mexico 66, ligne Nippon Made · passeport pour la détaxe"
+    },
+    {
+     "id": "c4",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=GRANKNOT%20coffee%201-23-4%20Kitahorie%20Osaka",
+     "title": "15:00 · ☕ Granknot Coffee (Kitahorie) puis balade Horie / Amerika-mura",
+     "notes": "Granknot : café de spécialité ouvert en 2013, torréfie à Kitahama (horaires non vérifiés ; sinon LiLo Coffee 11:00–23:00) · Horie = quartier design (déco, mode, vintage indépendants), plus calme · Amerika-mura juste à côté : friperies, streetwear"
+    },
+    {
+     "id": "c5",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Namba%20Yasaka%20Shrine",
+     "title": "17:00 · ⛩️ Namba Yasaka (tête de lion) + 🍡 dango Amato Maeda (Namba Walk, ≈ 90 ¥)",
+     "notes": "Namba Yasaka : scène en forme de tête de lion de 12 m qui « avale » la malchance (10 min, horaires non vérifiés) · Amato Maeda (galerie souterraine Namba Walk) : mitarashi dango grillés au caramel de soja, ≈ 90 ¥"
+    },
+    {
+     "id": "c6",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E7%94%98%E3%80%85%E5%A0%82%20%E6%96%B0%E4%B8%96%E7%95%8C%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%B3%E6%A8%AA%E4%B8%81",
+     "title": "18:00 · 🗼 Shinsekai de nuit : Tsūtenkaku, Janjan Yokochō, mini-castellas Kankandō",
+     "notes": "Quartier rétro (1910–1950) : néons, bars à kushikatsu, tour Tsūtenkaku · Kankandō dans la ruelle Janjan Yokochō : mini-castellas en brochette « gura gura Tsūtenkaku »"
+    },
+    {
+     "id": "c7",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Wagyu%20IDATEN%201-8-20%20Namba%20Osaka",
+     "title": "19:30 · 🥩 Dîner yakiniku Wagyu IDATEN (1-8-20 Namba) · ou sushi Kitaro (Amemura)",
+     "notes": "Yakiniku : bœuf wagyu à griller soi-même à table · 1-8-20 Namba, 1 arrêt de métro depuis Shinsekai (horaires non vérifiés) · option : Kitaro Sushi, 2-9-5 Nishi-Shinsaibashi 2F, 14 places"
+    },
+    {
+     "id": "food-4befbe83",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Wagyu%20IDATEN%201-8-20%20Namba%2C%20Chuo%2C%20Osaka",
+     "title": "Wagyu IDATEN",
+     "notes": "Adresse: 1-8-20 Namba, Chuo, Osaka · Recommandation enregistrée (post Instagram)"
+    },
+    {
+     "id": "food-02a31dc7",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Chiyomatsu%20Dotonbori%20Chiyomatsu%20Dotonbori%20Osaka",
+     "title": "Chiyomatsu Dotonbori",
+     "notes": "Adresse: Chiyomatsu Dotonbori Osaka · Recommandation enregistrée (post Instagram)"
+    },
+    {
+     "id": "food-d0e51166",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Takotako%20King%202-8-28%20Higashishinsaibashi%2C%20Chuo%20Ward%2C%20Osaka",
+     "title": "Takotako King",
+     "notes": "Adresse: 2-8-28 Higashishinsaibashi, Chuo Ward, Osaka · Recommandation enregistrée (post Instagram)"
+    },
+    {
+     "id": "food-efc33600",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Tempura%20Makino%20Namba%20Tempura%20Makino%20Namba%20Osaka",
+     "title": "Tempura Makino Namba",
+     "notes": "Adresse: Tempura Makino Namba Osaka · Recommandation enregistrée (post Instagram)"
+    },
+    {
+     "id": "food-74e0ccb0",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Bar%20Whiskey%201-8-13%20Higashishinsaibashi%2C%20Chuo%20Ward%2C%20Osaka",
+     "title": "Bar Whiskey",
+     "notes": "Adresse: 1-8-13 Higashishinsaibashi, Chuo Ward, Osaka · Recommandation enregistrée (post Instagram)"
+    },
+    {
+     "id": "food-c191c6bf",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Barista%20Map%20Coffee%20Roasters%201-9-11%20Nipponbashi%2C%20Chuo%2C%20Osaka",
+     "title": "Barista Map Coffee Roasters",
+     "notes": "Adresse: 1-9-11 Nipponbashi, Chuo, Osaka · Recommandation enregistrée (post Instagram)"
+    },
+    {
+     "id": "food-26b37526",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Kitaro%20Sushi%20Amerikamura%202-9-5%20Nishishinsaibashi%2C%20Chuo%20Ward%2C%20Osaka",
+     "title": "Kitaro Sushi Amerikamura",
+     "notes": "Adresse: 2-9-5 Nishishinsaibashi, Chuo Ward, Osaka · Recommandation enregistrée (post Instagram)"
+    },
+    {
+     "id": "food-f258c884",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Bar%20Nayuta%201-6-17%20Nishishinsaibashi%2C%20Osaka",
+     "title": "Bar Nayuta",
+     "notes": "Adresse: 1-6-17 Nishishinsaibashi, Osaka · Recommandation enregistrée (post Instagram)"
+    },
+    {
+     "id": "food-eb5392ae",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Granknot%20Coffee%201-23-4%20Kitahorie%2C%20Nishi%20Ward%2C%20Osaka",
+     "title": "Granknot Coffee",
+     "notes": "Adresse: 1-23-4 Kitahorie, Nishi Ward, Osaka · Recommandation enregistrée (post Instagram)"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-19",
+   "date": "2026-11-19",
+   "city": "Osaka",
+   "tags": [
+    "move",
+    "book",
+    "slow"
+   ],
+   "geo": {
+    "lat": 35.3192,
+    "lng": 139.5467
+   },
+   "title": "Kobe",
+   "summary": "Journée Kobe sans courir : cascades de Nunobiki, Kitano, déjeuner bœuf de Kobe, boutiques de Sakaemachi, port au coucher du soleil. Temps sec, 8–14 °C.",
+   "notes": "",
+   "cost": 430,
+   "lodging": {
+    "bookingId": "hotel-osaka-vine",
+    "note": ""
+   },
+   "transport": {
+    "route": "Osaka ⇄ Kobe (JR)",
+    "detail": "JR Osaka → Sannomiya ≈ 25 min, sans changement · Suica",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "kb0",
+     "booking": "no",
+     "done": true,
+     "title": "08:30 · Check-out Forza · valises déposées au Vine Kitahama (à côté), check-in ce soir",
+     "notes": "Petit-déjeuner Forza inclus"
+    },
+    {
+     "id": "kb1",
+     "booking": "no",
+     "done": true,
+     "title": "09:00 · Osaka → Kobe : métro Midōsuji Yodoyabashi → Umeda, puis JR Osaka → Sannomiya (≈ 25 min) · Suica",
+     "notes": "Puis métro Seishin-Yamate 1 arrêt Sannomiya → Shin-Kobe, ou ≈ 15–20 min à pied"
+    },
+    {
+     "id": "kb2",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Nunobiki%20Falls%20Kobe",
+     "title": "10:00 · 🍁 Cascades de Nunobiki : sentier en forêt derrière la gare de Shin-Kobe",
+     "notes": "Montée ≈ 15–20 min jusqu’aux cascades (de mémoire, non vérifié) · érables · chaussures confortables · gratuit"
+    },
+    {
+     "id": "kb3",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Kitano%20Ijinkan%20Street%20Kobe",
+     "title": "11:30 · Kitano-chō : ruelles en pente des anciennes maisons d’étrangers, cafés",
+     "notes": "Se balader dans les ruelles plutôt que payer les maisons-musées · ça redescend vers Sannomiya"
+    },
+    {
+     "id": "kb4",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%E3%83%A9%E3%83%B3%E3%83%89%E7%A5%9E%E6%88%B8%E9%A4%A8%20%E5%8C%97%E9%95%B7%E7%8B%AD%E9%80%9A1-9-17",
+     "title": "12:30 · 🥩 Déjeuner bœuf de Kobe : Steakland Kobe-kan (teppanyaki)",
+     "notes": "1-9-17 Kitanagasa-dōri, Sannomiya Kōgyō Bldg 6F · 3 min de JR Sannomiya (sortie ouest) · déjeuner 11:00–14:00, ouvert tous les jours (Tabelog) · le midi bien moins cher que le soir · 370 places"
+    },
+    {
+     "id": "kb5",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Otsunaka-dori%20Kobe",
+     "title": "14:00 · Tor Road → Sakaemachi / Otsunaka-dōri : boutiques design, déco, vintage, coffee shops",
+     "notes": "Quartier de vieilles bâtisses rénovées, dizaines de petites boutiques indépendantes (monami, Otsunaka Apartment…) · café de spécialité dans le coin (TAOCA Coffee Motomachi, horaires non vérifiés)"
+    },
+    {
+     "id": "kb6",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Meriken%20Park%20Kobe",
+     "title": "16:30 · 🌅 Port au coucher du soleil : Meriken Park → Harborland",
+     "notes": "Coucher de soleil ≈ 16:50 · tour de Kobe illuminée à la nuit tombée"
+    },
+    {
+     "id": "kb7",
+     "booking": "no",
+     "done": true,
+     "title": "18:00 · Retour JR Kobe/Motomachi → Osaka (≈ 25–30 min) · check-in Vine Kitahama",
+     "notes": "Dîner à Osaka ou à Kobe selon l’envie"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20",
+   "date": "2026-11-20",
+   "city": "Osaka",
+   "tags": [
+    "slow"
+   ],
+   "geo": {
+    "lat": 35.3192,
+    "lng": 139.5467
+   },
+   "title": "Excursion Hiroshima + Miyajima",
+   "summary": "La grosse journée : mémorial de la paix, puis l’île de Miyajima et son torii dans la mer.",
+   "notes": "",
+   "cost": 190,
+   "lodging": {
+    "bookingId": "hotel-osaka-vine",
+    "note": ""
+   },
+   "transport": {
+    "route": "Shin-Osaka ⇄ Hiroshima (Shinkansen) + JR + ferry Miyajima",
+    "detail": "Shinkansen ≈ 1 h 25 chaque sens (estimation) · places réservées conseillées · Hiroshima → Miyajimaguchi JR ≈ 30 min, puis ferry JR ≈ 10 min · taxe de visite Miyajima 100 ¥/pers.",
+    "booking": "maybe",
+    "cost": "≈ 21 000–23 000 ¥/pers. aller-retour (estimation)"
+   },
+   "activities": [
+    {
+     "id": "h1",
+     "booking": "maybe",
+     "done": true,
+     "title": "07:30 · Shinkansen Shin-Osaka → Hiroshima (≈ 1 h 25)"
+    },
+    {
+     "id": "h2",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Hiroshima%20Peace%20Memorial%20Park",
+     "title": "09:30 · Parc du mémorial de la paix + Dôme de la bombe A"
+    },
+    {
+     "id": "h3",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Hiroshima%20Peace%20Memorial%20Museum",
+     "title": "10:15 · Musée du mémorial de la paix (≈ 1 h 30, fort émotionnellement)"
+    },
+    {
+     "id": "h4",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Okonomimura%20Hiroshima",
+     "title": "12:00 · Okonomiyaki à la mode d’Hiroshima (avec nouilles), p. ex. Okonomimura"
+    },
+    {
+     "id": "h5",
+     "booking": "no",
+     "done": true,
+     "title": "13:30 · JR → Miyajimaguchi + ferry (≈ 45 min au total)"
+    },
+    {
+     "id": "h6",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Itsukushima%20Shrine%20Miyajima",
+     "title": "14:30 · Miyajima : grand torii dans la mer, ruelle Omotesandō, huîtres grillées, momiji manjū"
+    },
+    {
+     "id": "h7",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=Momijidani%20Park%20Miyajima",
+     "title": "15:30 · Parc Momijidani : érables d’automne (pic souvent mi–fin novembre, à vérifier)"
+    },
+    {
+     "id": "h8",
+     "booking": "no",
+     "done": true,
+     "title": "17:00 · Coucher de soleil sur le torii, puis retour Hiroshima → Shinkansen → Osaka (≈ 21:00)"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-21",
+   "date": "2026-11-21",
+   "city": "Osaka",
+   "tags": [
+    "slow"
+   ],
+   "geo": {
+    "lat": 35.3192,
+    "lng": 139.5467
+   },
+   "title": "Excursion château de Himeji",
+   "summary": "Le plus beau château du Japon (patrimoine UNESCO) + le jardin Kōko-en, puis soirée à Osaka.",
+   "notes": "",
+   "cost": 205,
+   "lodging": {
+    "bookingId": "hotel-osaka-vine",
+    "note": ""
+   },
+   "transport": {
+    "route": "Osaka ⇄ Himeji",
+    "detail": "JR « Special Rapid » ≈ 1 h, Suica, sans réservation (Shinkansen ≈ 30 min depuis Shin-Osaka si pressés) · durées estimées",
+    "booking": "none",
+    "cost": "≈ 1 520 ¥/pers. le trajet (estimation)"
+   },
+   "activities": [
+    {
+     "id": "m1",
+     "booking": "no",
+     "done": false,
+     "title": "08:30 · JR Special Rapid Osaka → Himeji (≈ 1 h, Suica) · arriver tôt : samedi de week-end férié"
+    },
+    {
+     "id": "m2",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Himeji%20Castle",
+     "title": "09:30 · Château de Himeji, « le héron blanc » (≈ 2 h, beaucoup d’escaliers raides, chaussures retirées)"
+    },
+    {
+     "id": "m3",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Kokoen%20Garden%20Himeji",
+     "title": "11:45 · Jardin Kōko-en, juste à côté (jardins japonais, érables) · billet combiné avec le château"
+    },
+    {
+     "id": "m4",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Himeji%20oden%20restaurant",
+     "title": "13:00 · Déjeuner : anago (congre) ou oden au gingembre de Himeji"
+    },
+    {
+     "id": "m5",
+     "booking": "no",
+     "done": false,
+     "title": "15:00 · Retour Osaka · fin d’après-midi libre"
+    },
+    {
+     "id": "m6",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Tenma%20Osaka%20izakaya",
+     "title": "Soir · Tenma : izakaya et petits bars locaux"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-22",
+   "date": "2026-11-22",
+   "city": "Osaka",
+   "tags": [
+    "slow"
+   ],
+   "geo": {
+    "lat": 35.3192,
+    "lng": 139.5467
+   },
+   "title": "Osaka hors des sentiers + golf",
+   "summary": "Dernier jour à Osaka, d’après les Reels du jour : Tenjinbashi-suji, Nakazakichō, Alpen, Tsuruhashi, stamp rally Daimaru, Hozenji Yokocho, illuminations. Sec, 7–12 °C.",
+   "notes": "",
+   "cost": 180,
+   "lodging": {
+    "bookingId": "hotel-osaka-vine",
+    "note": ""
+   },
+   "transport": {
+    "route": "Métro / à pied",
+    "detail": "",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "d22a",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=North%20Shore%20Kitahama%20Osaka",
+     "title": "09:00 · 🥞 Petit-déj pancakes chez North Shore Kitahama (terrasse sur la rivière)",
+     "notes": "1-1-28 Kitahama, Biruma Bldg 2F · 1 min de Kitahama · 8:00–18:00 (guide oct. 2026, non officiel) · banana pancake ≈ 1 400 ¥ · façon hawaïenne (pas soufflé)"
+    },
+    {
+     "id": "d22b",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Tenjinbashisuji%20Shopping%20Street",
+     "title": "10:00 · 🛍️ Tenjinbashi-suji : la plus longue galerie couverte du Japon, commerces de quartier",
+     "notes": "Depuis Minamimorimachi (≈ 10 min à pied de l’hôtel), remonter vers le nord · produits frais, couteaux, vintage · Reel @laurahtravel"
+    },
+    {
+     "id": "d22c",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Nakazakicho%20Osaka",
+     "title": "11:30 · 🏡 Nakazakichō : maisons en bois d’avant-guerre, cafés et friperies indépendants",
+     "notes": "≈ 15 min à pied du nord de Tenjinbashi-suji · Reel @laurahtravel"
+    },
+    {
+     "id": "d22d",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Alpen%20OSAKA%201-32%20Chayamachi",
+     "title": "12:30 · ⛳ Alpen OSAKA (Golf 5 Flagship) : 5 000 clubs d’occasion au B1, fitting au B2",
+     "notes": "1-32 Chayamachi, à 10 min à pied de Nakazakichō · 10:00–21:00 · passeport pour la détaxe"
+    },
+    {
+     "id": "d22e",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Tsuruhashi%20Korea%20Town%20Osaka",
+     "title": "14:00 · 🥩 Déjeuner yakiniku à Tsuruhashi (Korea Town) + marché couvert",
+     "notes": "JR Loop Line Osaka → Tsuruhashi ≈ 15 min (estimation) · menus yakiniku midi < 1 200 ¥ selon le Reel · dimanche : restos ouverts, certains stands du marché fermés"
+    },
+    {
+     "id": "d22f",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Daimaru%20Shinsaibashi",
+     "title": "16:00 · 🎨 Stamp rally ukiyo-e gratuit au Daimaru Shinsaibashi (6 tampons = 1 estampe)",
+     "notes": "Kintetsu Tsuruhashi → Osaka-Namba (≈ 5–10 min, non vérifié) puis 10 min à pied · jusqu’au 26 nov · un poste au 6ᵉ étage, escalators côté ouest · cartes à chaque poste, peuvent manquer en fin de journée · Reel @may_vacation"
+    },
+    {
+     "id": "d22g",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B4%E3%83%AB%E3%83%95%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%20%E5%A0%80%E6%B1%9F%E5%BA%97",
+     "title": "17:30 · Option golf : Golf Partner Horie (clubs) ou CLUBHAUS (vêtements, ferme à 19:00, appeler 06-6585-7434)",
+     "notes": "Golf Partner : 1-22-14 Kitahorie, dim. 10:00–19:00 (site officiel) · CLUBHAUS : 1-15-14 Utsubohonmachi"
+    },
+    {
+     "id": "d22h",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Hozenji%20Yokocho%20Osaka",
+     "title": "19:00 · 🏮 Dîner d’au revoir à Hozenji Yokocho (ruelle pavée aux lanternes)",
+     "notes": "Juste à côté de Dotonbori · lanternes allumées après 19h · statue de Mizukake Fudō couverte de mousse · dessert : Meoto Zenzai · Reel @laurahtravel"
+    },
+    {
+     "id": "d22i",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Midosuji%20Illumination",
+     "title": "21:00 · ✨ Retour par l’illumination de Midōsuji (gratuite) jusqu’à l’hôtel",
+     "notes": "≈ 40 min à pied Namba → Yodoyabashi, ou métro Midōsuji · 17:00 jusqu’à 23:00 ou 1:00 selon les sources"
+    },
+    {
+     "id": "d22j",
+     "booking": "no",
+     "done": false,
+     "title": "22:00 · 🧳 Valises pour Tokyo",
+     "notes": "Shinkansen du 23 à réserver (SmartEX)"
+    },
+    {
+     "id": "food-4918e1fe",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=stand-up%20Sushi%20Maguro%20Ittetsu%20Tenroku%207-2-13%20Tenjinbashi%2C%20Kita%2C%20Osaka",
+     "title": "stand-up Sushi Maguro Ittetsu Tenroku",
+     "notes": "Adresse: 7-2-13 Tenjinbashi, Kita, Osaka · Recommandation enregistrée (post Instagram)"
+    },
+    {
+     "id": "food-d3ad7252",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=9%20Borden%20Coffee%203-7-15%20Chikko%2C%20Minato%2C%20Osaka",
+     "title": "9 Borden Coffee",
+     "notes": "Adresse: 3-7-15 Chikko, Minato, Osaka · Recommandation enregistrée (post Instagram)"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23",
+   "date": "2026-11-23",
+   "city": "Tokyo",
+   "tags": [
+    "slow"
+   ],
+   "geo": {
+    "lat": 35.3192,
+    "lng": 139.5467
+   },
+   "title": "Osaka → Tokyo",
+   "summary": "Shinkansen le matin, check-in AMANEK, soirée tranquille à Asakusa.",
+   "notes": "",
+   "cost": 185,
+   "lodging": {
+    "bookingId": "hotel-tokyo-amanek-2",
+    "note": ""
+   },
+   "transport": {
+    "route": "Shin-Osaka → Tokyo (Shinkansen) → Asakusa",
+    "detail": "Shinkansen ≈ 2 h 30 · lundi 23 = jour férié, fin de week-end de 3 jours → réserver des places · valise > 160 cm (L+l+h) = siège avec espace bagages à réserver · Tokyo → Asakusa : métro Ginza ou taxi",
+    "booking": "required",
+    "cost": "≈ 14 000–15 000 ¥/pers. (estimation)"
+   },
+   "activities": [
+    {
+     "id": "t0",
+     "booking": "no",
+     "done": true,
+     "title": "10:00 · Check-out Vine Kitahama · métro Midōsuji → Shin-Osaka"
+    },
+    {
+     "id": "t1",
+     "booking": "yes",
+     "done": true,
+     "title": "11:00 · Shinkansen Shin-Osaka → Tokyo (≈ 2 h 30) · ekiben à bord"
+    },
+    {
+     "id": "t2",
+     "booking": "no",
+     "done": true,
+     "url": "https://www.google.com/maps/search/?api=1&query=HOTEL%20AMANEK%20Asakusa%20Sakurabashi",
+     "title": "15:00 · Check-in AMANEK Asakusa SAKURABASHI (6-35-8 Asakusa) — pas « Asakusa Ekimae » !"
+    },
+    {
+     "id": "t3",
+     "booking": "no",
+     "done": true,
+     "title": "Soir · Balade Sumida / Asakusa de nuit + dîner du quartier"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-24",
+   "date": "2026-11-24",
+   "city": "Tokyo #2",
+   "tags": [
+    "move",
+    "book"
+   ],
+   "geo": {
+    "lat": 35.6585,
+    "lng": 139.7454
+   },
+   "title": "Tokyo · golf shops + beauté (option Kamakura)",
+   "summary": "Journée chacun de son côté : beauté pour l'une, tech et golf shops pour l'autre.",
+   "notes": "",
+   "cost": 360,
+   "lodging": {
+    "bookingId": "hotel-tokyo-amanek-2",
+    "note": ""
+   },
+   "transport": {
+    "route": "Métro / JR",
+    "detail": "",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "a1",
+     "booking": "yes",
+     "done": false,
+     "title": "Coiffeur"
+    },
+    {
+     "id": "a2",
+     "booking": "maybe",
+     "done": false,
+     "title": "startup / product safari"
+    },
+    {
+     "id": "g1",
+     "booking": "no",
+     "done": false,
+     "geo": {
+      "lat": 35.7081,
+      "lng": 139.7745
+     },
+     "url": "https://www.google.com/maps/search/?api=1&query=Kotobuki%20Golf%20World%20Tokyo",
+     "ideaId": "518e32da",
+     "title": "13:00 Kotobuki Golf World (Ueno/Okachimachi) — matériel neuf/occasion, fitting au sous-sol"
+    },
+    {
+     "id": "g2",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Lost%20Ball%20golf%20Shibuya",
+     "ideaId": "f3be9bf5",
+     "title": "15:00 Shibuya golf fashion : Lost Ball, The Divot (vintage) + Rufflog"
+    },
+    {
+     "id": "g3",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Jumbo%20Golf%20Center%20Adachi%20Tokyo",
+     "ideaId": "3e5ba52d",
+     "title": "18:00 Jumbo Golf Center (Adachi) — All You Can Hit 3 100 ¥/90 min, échauffement avant le parcours"
+    },
+    {
+     "id": "g4",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Tatekawa%20Kasenjiki%20Park%20Golf%20Kameido",
+     "ideaId": "0ad82267",
+     "title": "Option · Tatekawa Kasenjiki Park (Kameido) — 9 trous de putting gratuits, si le temps le permet"
+    },
+    {
+     "id": "h4",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=National%20Art%20Center%20Tokyo%207-22-2%20Roppongi",
+     "ideaId": "35174c3a",
+     "title": "matcha Wasachi (Roppongi) — le National Art Center est fermé le mardi"
+    },
+    {
+     "id": "kmk",
+     "booking": "no",
+     "done": false,
+     "title": "Option · Excursion Kamakura à la journée (JR Yokosuka direct depuis Tokyo, ≈ 1 h, Suica) si envie de mer"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25",
+   "date": "2026-11-25",
+   "city": "Tokyo #2",
+   "tags": [
+    "book"
+   ],
+   "geo": {
+    "lat": 35.6585,
+    "lng": 139.7454
+   },
+   "title": "Kamakura : bambous, sanctuaire, artisanat et érables illuminés",
+   "summary": "",
+   "notes": "",
+   "cost": 500,
+   "lodging": {
+    "bookingId": "hotel-tokyo-amanek-2",
+    "note": ""
+   },
+   "transport": {
+    "route": "Tokyo → parcours de golf",
+    "detail": "Train + navette / taxi selon le parcours · prévoir départ tôt",
+    "booking": "recommended",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "k25a",
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%8E%8C%E5%80%89%E9%A7%85%E6%9D%B1%E5%8F%A3%205%E7%95%AA%E3%81%AE%E3%82%8A%E3%81%B0",
+     "title": "14:10 · 🚌 Bus Kamakura → Jōmyōji (≈ 13 min, 240 ¥)",
+     "notes": "Gare JR Kamakura, sortie Est, arrêt de bus n° 5 · lignes Keikyū 鎌23 / 鎌24 / 鎌36 · descendre à « Jōmyōji » (浄明寺), puis 2–3 min à pied"
+    },
+    {
+     "id": "k25b",
+     "url": "https://www.google.com/maps/search/?api=1&query=%E5%A0%B1%E5%9B%BD%E5%AF%BA%20%E9%8E%8C%E5%80%89",
+     "title": "14:30 · 🎋 Hōkoku-ji (報国寺) — forêt de bambous + matcha",
+     "notes": "Temple zen de 1334 : ≈ 2 000 bambous géants derrière le temple, et les érables sont en pleine saison (≈ 21 nov–10 déc) · on boit un matcha avec un petit gâteau dans le pavillon de thé, face aux bambous · ouvert 8:00–16:00, ticket matcha vendu jusqu’à 15:30 → y être avant 15:15 · ≈ 200 ¥ l’entrée + ≈ 500 ¥ le matcha (tarifs d’un guide, à vérifier)"
+    },
+    {
+     "id": "k25c",
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE",
+     "title": "15:40 · ⛩️ Tsurugaoka Hachimangū (鶴岡八幡宮)",
+     "notes": "Le grand sanctuaire de Kamakura, fondé par les shoguns Minamoto · grand escalier, étangs du parc Genpei · gratuit, ouvert 6:00–20:00 (site officiel) · retour en bus 鎌23/鎌36 vers la gare, ou ≈ 25 min à pied par la rue Kanazawa-kaidō"
+    },
+    {
+     "id": "k25d",
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%8E%8C%E5%80%89%E5%BD%AB%20%E5%8D%9A%E5%8F%A4%E5%A0%82",
+     "title": "16:15 · 🪵 Kamakura-bori Hakkōdō (博古堂) + rue Komachi",
+     "notes": "Artisanat local : laque sculptée de Kamakura (plateaux, bols, boîtes), maison tenue depuis 29 générations, juste à côté du grand torii du sanctuaire · ouvert 9:30–17:30 de nov. à fév., tous les jours (site officiel) · puis descente par Komachi-dōri vers la gare"
+    },
+    {
+     "id": "k25e",
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E8%B0%B7%E9%A7%85%20%E6%B1%9F%E3%83%8E%E9%9B%BB",
+     "title": "17:00 · 🚃 Enoden Kamakura → Hase (≈ 5 min)",
+     "notes": "Petit train côtier Enoden, Suica OK · 5 min à pied de la gare Hase jusqu’au temple"
+    },
+    {
+     "id": "k25f",
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E8%B0%B7%E5%AF%BA%20%E9%8E%8C%E5%80%89",
+     "title": "17:10 · 🍁 Hase-dera (長谷寺) — érables illuminés la nuit",
+     "notes": "Visite nocturne spéciale « érables illuminés » du 21 nov au 6 déc, du coucher du soleil (≈ 16:30) à 19:00 (fermeture des portes), 19:30 (sortie) · 400 ¥ (site officiel) · étangs où se reflètent les érables, terrasse avec vue sur la baie de Yuigahama · pas de trépied · le grand Bouddha (Daibutsu) voisin est volontairement laissé de côté"
+    },
+    {
+     "id": "k25g",
+     "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%97%E3%82%89%E3%81%99%E4%B8%BC%20%E9%95%B7%E8%B0%B7",
+     "title": "18:45 · 🐟 Dîner shirasu (Hase ou gare de Kamakura)",
+     "notes": "Spécialité locale : shirasu-don (bol de riz aux petits alevins blancs, crus ou cuits) · beaucoup de restos autour de Hase et de la gare · ferment souvent tôt → viser avant 19:30"
+    },
+    {
+     "id": "k25h",
+     "url": "https://www.google.com/maps/search/?api=1&query=%E9%8E%8C%E5%80%89%E9%A7%85",
+     "title": "20:00 · 🚆 Retour : JR ligne Yokosuka Kamakura → Tokyo (≈ 1 h), puis Asakusa",
+     "notes": "Train direct, Suica · ≈ 1 h 15–1 h 30 jusqu’à l’AMANEK au total (estimation)"
+    },
+    {
+     "id": "a1",
+     "booking": "yes",
+     "done": false,
+     "title": "Parcours 18 trous (reporté / à revoir — journée Kamakura)"
+    },
+    {
+     "id": "a2",
+     "booking": "yes",
+     "done": false,
+     "title": "Nail art (reporté / à revoir — journée Kamakura)"
+    },
+    {
+     "id": "a3",
+     "booking": "maybe",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Mulligan%20Boys%20Club%20Shibuya",
+     "ideaId": "e094b071",
+     "title": "Whisky bar — ou Mulligan Boys Club (Shibuya, bar golf caché derrière un distributeur de cigares, ouvert jusqu'à 5h)"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-26",
+   "date": "2026-11-26",
+   "city": "Tokyo #2",
+   "geo": {
+    "lat": 35.6585,
+    "lng": 139.7454
+   },
+   "title": "Jindai-ji + Nakameguro + valises",
+   "summary": "Matin au Jindai-ji, côté Japon traditionnel, après-midi café à Nakameguro et derniers achats. Valises le soir.",
+   "notes": "",
+   "cost": 200,
+   "lodging": {
+    "bookingId": "hotel-haneda-mystays",
+    "note": ""
+   },
+   "transport": {
+    "route": "Local",
+    "detail": "",
+    "booking": "none",
+    "cost": ""
+   },
+   "activities": [
+    {
+     "id": "hn0",
+     "booking": "no",
+     "done": false,
+     "title": "11:30 · Check-out AMANEK (12:00 si réservé sur le site officiel) · laisser les valises à la réception"
+    },
+    {
+     "id": "a4",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.instagram.com/reel/DfJtc2Age4h/",
+     "ideaId": "b79954de",
+     "title": "Matin · Jindai-ji (Chōfu) + soba du quartier — Keio Line depuis Shinjuku jusqu’à Chōfu, puis bus ≈ 15 min"
+    },
+    {
+     "id": "a5",
+     "booking": "no",
+     "done": false,
+     "ideaId": "42cc28d5",
+     "title": "Après-midi · Onibus Coffee Nakameguro (9:00–18:00) + balade le long de la Meguro"
+    },
+    {
+     "id": "a1",
+     "booking": "no",
+     "done": false,
+     "title": "Derniers achats (Nakameguro / Daikanyama)"
+    },
+    {
+     "id": "a2",
+     "booking": "maybe",
+     "done": false,
+     "title": "Practice de golf urbain (si énergie)"
+    },
+    {
+     "id": "a3",
+     "booking": "maybe",
+     "done": false,
+     "title": "Dîner d’adieu"
+    },
+    {
+     "id": "h6",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Daikanyama%20T-Site%2016-15%20Sarugakucho%20Shibuya",
+     "ideaId": "2e1dae97",
+     "title": "Daikanyama T-Site / Tsutaya Books (à 10 min à pied de Nakameguro)"
+    },
+    {
+     "id": "h7",
+     "booking": "no",
+     "done": false,
+     "ideaId": "e7f73102",
+     "title": "Option : National Art Center (Roppongi, 10:00–18:00) si temps avant les valises"
+    },
+    {
+     "id": "h30",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=Epulor%20Nakameguro%20Tokyo",
+     "title": "Option café · Epulor Nakameguro (à côté d’Onibus)"
+    },
+    {
+     "id": "hn1",
+     "booking": "no",
+     "done": false,
+     "url": "https://www.google.com/maps/search/?api=1&query=HOTEL+MYSTAYS+Haneda",
+     "title": "Soir · Valises déjà au logement The Space TOGOSHI → depuis Ginza : métro Toei Asakusa à Shinbashi, direct jusqu’à Togoshi (horaires non vérifiés), 5 min à pied",
+     "notes": "3-6-1 Hiratsuka, Shinagawa-ku"
+    },
+    {
+     "id": "hn2",
+     "booking": "no",
+     "done": false,
+     "title": "Soir · valises pesées"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27",
+   "date": "2026-11-27",
+   "city": "Retour",
+   "tags": [
+    "move"
+   ],
+   "geo": {
+    "lat": 35.5494,
+    "lng": 139.7798
+   },
+   "title": "Voyage",
+   "summary": "",
+   "notes": "",
+   "activities": []
+  }
+ ],
+ "bookings": [
+  {
+   "id": "hotel-tokyo-amanek",
+   "type": "hotel",
+   "status": "confirmed",
+   "city": "Tokyo",
+   "checkin": "2026-11-03",
+   "checkout": "2026-11-08",
+   "address": "6-35-8 Asakusa, Taito-ku, Tokyo 111-0032",
+   "geo": {
+    "lat": 35.718,
+    "lng": 139.8016
+   },
+   "name": "HOTEL AMANEK Asakusa Sakurabashi"
+  },
+  {
+   "id": "hotel-hakone-yaeikan",
+   "type": "hotel",
+   "status": "confirmed",
+   "city": "Hakone",
+   "checkin": "2026-11-08",
+   "checkout": "2026-11-09",
+   "address": "Yumoto 484, Hakone 250-0311",
+   "geo": {
+    "lat": 35.2299,
+    "lng": 139.1006
+   },
+   "name": "Hakone Onsen Ryokan Yaeikan"
+  },
+  {
+   "id": "hostel-takayama-murasaki",
+   "type": "hotel",
+   "status": "confirmed",
+   "city": "Takayama",
+   "checkin": "2026-11-09",
+   "checkout": "2026-11-11",
+   "address": "1-chome-47 Honmachi, Takayama, Gifu 506-0011",
+   "geo": {
+    "lat": 36.1418,
+    "lng": 137.2575
+   },
+   "name": "Murasaki Hostels · Two Pillow Dormitory"
+  },
+  {
+   "id": "hotel-kyoto-hive",
+   "type": "hotel",
+   "status": "confirmed",
+   "city": "Kyoto",
+   "checkin": "2026-11-11",
+   "checkout": "2026-11-15",
+   "address": "133-1 Umenokicho, Nakagyo-ku, Kyoto 604-0905",
+   "geo": {
+    "lat": 35.0157,
+    "lng": 135.7679
+   },
+   "name": "Kyoto Guesthouse HIVE"
+  },
+  {
+   "id": "hotel-amano-chitose",
+   "type": "hotel",
+   "status": "confirmed",
+   "city": "Amanohashidate",
+   "checkin": "2026-11-15",
+   "checkout": "2026-11-16",
+   "address": "472 Monju, Miyazu, Kyoto 626-0001 (Amanohashidate)",
+   "geo": {
+    "lat": 35.5575,
+    "lng": 135.1849
+   },
+   "name": "Chitose"
+  },
+  {
+   "id": "hotel-osaka-forza",
+   "type": "hotel",
+   "status": "confirmed",
+   "city": "Osaka",
+   "checkin": "2026-11-16",
+   "checkout": "2026-11-19",
+   "address": "Kitahama, Chuo-ku, Osaka",
+   "geo": {
+    "lat": 34.6908,
+    "lng": 135.5068
+   },
+   "name": "Hotel Forza Osaka Kitahama"
+  },
+  {
+   "id": "bus-nagoya-takayama",
+   "type": "train",
+   "status": "confirmed",
+   "city": "Takayama",
+   "checkin": "2026-11-09",
+   "dayId": "2026-11-09",
+   "from": "JR Nagoya Station (arrêt bus)",
+   "to": "Takayama Nohi Bus Center",
+   "checkinTime": "12:45",
+   "checkoutTime": "15:20",
+   "name": "Bus Nohi · Nagoya → Takayama"
+  },
+  {
+   "id": "shinkansen-odawara-nagoya",
+   "type": "train",
+   "status": "confirmed",
+   "city": "Takayama",
+   "checkin": "2026-11-09",
+   "dayId": "2026-11-09",
+   "from": "Odawara",
+   "to": "Nagoya",
+   "checkinTime": "10:11",
+   "checkoutTime": "11:19",
+   "name": "Shinkansen · Odawara → Nagoya"
+  },
+  {
+   "id": "hotel-osaka-vine",
+   "type": "hotel",
+   "status": "confirmed",
+   "city": "Osaka",
+   "checkin": "2026-11-19",
+   "checkout": "2026-11-23",
+   "address": "Kitahama, Chūō-ku, Osaka (à côté du Forza)",
+   "name": "HOTEL VINE OSAKA KITAHAMA"
+  },
+  {
+   "id": "hotel-tokyo-amanek-2",
+   "type": "hotel",
+   "status": "confirmed",
+   "city": "Tokyo",
+   "checkin": "2026-11-23",
+   "checkout": "2026-11-26",
+   "address": "6-35-8 Asakusa, Taito-ku, Tokyo",
+   "name": "HOTEL AMANEK Asakusa Sakurabashi"
+  },
+  {
+   "id": "hotel-haneda-mystays",
+   "type": "hotel",
+   "status": "confirmed",
+   "city": "Tokyo (Togoshi, Shinagawa)",
+   "checkin": "2026-11-26",
+   "checkout": "2026-11-27",
+   "address": "3-6-1 Hiratsuka, Shinagawa-ku, Tokyo (平塚3-6-1 The Space TOGOSHI)",
+   "name": "The Space TOGOSHI"
+  }
+ ],
+ "tasks": [],
+ "budget": {
+  "note": "",
+  "items": [
+   {
+    "label": "Logements",
+    "amount": 2800
+   },
+   {
+    "label": "Food",
+    "amount": 1500
+   },
+   {
+    "label": "Transports",
+    "amount": 1000
+   },
+   {
+    "label": "Activités",
+    "amount": 700
+   }
+  ],
+  "jpyPerEur": 165,
+  "categories": [
+   "Logements",
+   "Food",
+   "Transports",
+   "Activités",
+   "Shopping",
+   "Autre"
+  ]
+ },
+ "notes": [],
+ "expenses": [],
+ "sleep": [],
+ "guides": [
+  {
+   "id": "g-tokyo",
+   "city": "Tokyo",
+   "title": "Tokyo · repères",
+   "text": "Depuis Haneda : Keikyu Line direction Asakusa (Toei Asakusa Line directe selon le train), ≈ 50 min. Descendre à Asakusa, l'hôtel Amanek Sakurabashi est à 10 min à pied vers le fleuve.\nSuica dans Apple Wallet : recharge en carte étrangère possible. Konbini 7-Eleven pour retirer des yens (ATM 7 Bank).\nPhrase utile : « Sumimasen, ___ wa doko desu ka ? » (Excusez-moi, où est ___ ?)"
+  },
+  {
+   "id": "g-takayama",
+   "city": "Takayama",
+   "title": "Takayama · repères",
+   "text": "Bus de ville (Sarubobo, Nohi) : 210 ¥ par trajet, ESPÈCES uniquement (pas de Suica, CB ni smartphone). Monnaie rendue à bord sur les billets de 1 000 ¥ seulement. Payer en descendant."
+  }
+ ],
+ "ideas": [
+  {
+   "id": "a81e9ee9",
+   "url": "https://www.instagram.com/reel/Dc1FryOsEkB/",
+   "platform": "instagram",
+   "city": "Tokyo",
+   "creator": "Instagram",
+   "title": "Kiloris sur Instagram: \"À faire absolument si tu vas à Tokyo 🇯🇵 #tokyo #japon #japan #voyage #cultureshock\"",
+   "note": "Activité à envisager à Tokyo"
+  },
+  {
+   "id": "1b74ddd5",
+   "url": "https://www.instagram.com/reel/DaB5EyCPXIU/",
+   "platform": "instagram",
+   "creator": "Instagram",
+   "title": "STEVEN W. sur Instagram: \"This is Itoya in Ginza, 12 floors of pens, paper, planners, and tiny objects that somehow all feel necessary.\n\nWhat stationery item gets you every time?\n\nStay tuned 👉 @allstarsteven\n\n#JapanTravel #TokyoTravel #JapanTrip #StationeryAddict #Stationary\"",
+   "note": "Activité à faire pendant le voyage au Japon"
+  },
+  {
+   "id": "d274672b",
+   "url": "https://www.instagram.com/reel/DdyutOzR7ss/",
+   "platform": "instagram",
+   "city": "Tokyo",
+   "status": "idea",
+   "creator": "Instagram",
+   "title": "Jeff Golfs sur Instagram: \"A day in Tokyo: omakase lunch, golf shopping and a baseball game to end off the day! ⛳️ ⚾️ 🍣 🇯🇵 #golfshopping #tokyo #japan #travelvlog #japangolf\"",
+   "note": "Golf et partie de basvall"
+  },
+  {
+   "id": "641a4293",
+   "url": "https://www.instagram.com/reel/DdJudsLh1vg/",
+   "platform": "instagram",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "creator": "Instagram",
+   "title": "HASHI LAB — fabriquer ses baguettes",
+   "note": "Atelier : façonner ses baguettes au rabot japonais · à 5 min à pied de la gare de Kyoto · Instagram @hashilab_chopsticks · réservation conseillée"
+  },
+  {
+   "id": "d13f42b0",
+   "url": "https://www.instagram.com/reel/Dd357CzAKs3/",
+   "platform": "instagram",
+   "city": "Hakone",
+   "creator": "Instagram",
+   "title": "Léanna sur Instagram: \"Voir le Mont Fuji pendant son voyage au Japon c'est un must ! Voici mon itinéraire à 20€ aller retour 🇯🇵 #japon #tokyo #voyagejapon #daytripmontfuji\"",
+   "note": "Trajet Tokyo → Hakone"
+  },
+  {
+   "id": "9a64fade",
+   "url": "https://www.instagram.com/reel/DdywjqUvYOR/",
+   "platform": "instagram",
+   "creator": "Instagram",
+   "title": "ByClairexplore 🌺| Travel planner Japon sur Instagram: \"🧳 L’astuce que tous les voyageurs au Japon devraient connaître !\n\nNe vous encombrez pas avec vos grosses valises dans le Shinkansen, utilisez le service de livraison de bagages (Takkyubin) et retrouvez vos valises directement à votre prochain hébergement ! 🏨\n\n✅ Plus de liberté dans les transports\n✅ Moins de stress dans les gares bondées\n✅ Idéal pour les étapes comme Tokyo → Hakone → Kyoto (par exemple) \n\nC’est l’un de mes meilleurs conseils pour voyager plus confortablement au Japon 🇯🇵\n\n💾 Enregistrez ce post pour votre futur voyage.\n🇯🇵 J’habite à Tokyo et je partage plein d’adresses et de conseils alors n’hésite pas à t’abonner 🫶🏼\n\n#Japon #VoyageJapon #ConseilsJapon #Takkyubin #ohayojapantravel\"",
+   "note": "Note / idée pour le voyage au Japon"
+  },
+  {
+   "id": "976383cd",
+   "url": "https://www.instagram.com/reel/DdvLVkvohS9/",
+   "platform": "instagram",
+   "creator": "Instagram",
+   "title": "Noa Jayet ★ sur Instagram",
+   "note": "Note / idée pour le voyage au Japon"
+  },
+  {
+   "id": "2419bf6b",
+   "url": "https://www.instagram.com/reel/DdWBcrITsME/",
+   "platform": "instagram",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-13",
+   "creator": "Instagram",
+   "title": "Le Labo Kyoto (machiya)",
+   "note": "Parfum de niche préparé et personnalisé sur place, prêt en ≈ 1 h · boutique dans une ancienne machiya · adresse à vérifier"
+  },
+  {
+   "id": "618dc570",
+   "url": "https://www.instagram.com/p/DdyoItwCL26/",
+   "platform": "instagram",
+   "creator": "Instagram",
+   "title": "Japan Travel 🇯🇵| Tips | Food | Experiences sur Instagram: \"Get your custom Japan itinerary by downloading @tripist.app link in bio\n.\n.\n.\n.\n#japan #japantrip #tokyotrip #travelplanner #travelplanning\"",
+   "note": "Nourriture à acheter dans les konbini au Japon"
+  },
+  {
+   "id": "4c1468ae",
+   "url": "https://www.instagram.com/reel/DeKzZG0TFpe/",
+   "platform": "instagram",
+   "creator": "Instagram",
+   "title": "MELBOURNE FOOD | CLAIRE 🇦🇺 sur Instagram: \"Your sign to get a custom engraved everyday kitchen knife from Japan as a souvenir 🇯🇵 \n\nAnd yes you can bring it back home as long as it goes in your checked bag!\n\n🏷️ #zakuknife #kappabashi #tokyosouvenir #japantravel #japaneseknife\"",
+   "note": "À acheter au Japon"
+  },
+  {
+   "id": "9b56ba0d",
+   "url": "https://www.instagram.com/reel/DXjtYd3k9hY/",
+   "platform": "instagram",
+   "creator": "Instagram",
+   "title": "AdrianWidjy sur Instagram: \"The best buy from #japan is this #shupatto #reusablebag #japanfinds #ecobag\"",
+   "note": "À acheter au Japon"
+  },
+  {
+   "id": "3a4b4c9f",
+   "platform": "instagram",
+   "city": "Japan",
+   "status": "idea",
+   "title": "MOS Burger Japan Wide",
+   "note": "Fast-food recommendation; branch unspecified, à choisir selon l’itinéraire."
+  },
+  {
+   "id": "4cc7e78a",
+   "platform": "instagram",
+   "city": "Hiroshima",
+   "status": "idea",
+   "title": "Okonomimura",
+   "note": "Food court / quartier réputé pour l’okonomiyaki."
+  },
+  {
+   "id": "833b9108",
+   "platform": "instagram",
+   "city": "Kii-Katsuura",
+   "status": "idea",
+   "title": "Fish Market",
+   "note": "Marché de poisson et thon très frais, avec vente aux enchères à proximité."
+  },
+  {
+   "id": "fb0aa6f1",
+   "platform": "instagram",
+   "city": "Fukuoka",
+   "status": "idea",
+   "title": "Yatai Street Food Stalls",
+   "note": "Street food nocturne, notamment brochettes de peau de poulet grillée."
+  },
+  {
+   "id": "41acb6b1",
+   "platform": "instagram",
+   "city": "Nonaka / Kumano",
+   "status": "idea",
+   "title": "Guesthouse Hiyodori",
+   "note": "Guesthouse recommandée pour un très bon repas sur le Kumano."
+  },
+  {
+   "id": "604db711",
+   "platform": "instagram",
+   "city": "Tsuwano / Kawaguchiko",
+   "status": "idea",
+   "title": "Tsuwano / restaurant familial de ramen",
+   "note": "Ramen dans un petit restaurant familial; localisation exacte à confirmer."
+  },
+  {
+   "id": "785f578b",
+   "platform": "instagram",
+   "city": "Okinawa",
+   "status": "idea",
+   "title": "Tetsukono Soba",
+   "note": "Restaurant de soba d’Okinawa, repas souvent recommandé."
+  },
+  {
+   "id": "44f76676",
+   "platform": "instagram",
+   "city": "Okinawa",
+   "status": "idea",
+   "title": "Tomari Fish Market",
+   "note": "Marché aux poissons de Tomari; sashimi, huîtres et produits de la mer à acheter sur place. Recommandation vue dans une vidéo Instagram."
+  },
+  {
+   "id": "b79954de",
+   "url": "https://www.instagram.com/reel/DfJtc2Age4h/",
+   "platform": "instagram",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-26",
+   "creator": "Instagram",
+   "title": "🇯🇵Around Japan-Travel Planning sur Instagram: \"Un petit coin de Japon traditionnel à moins d’une heure de Tokyo ! ⛩️ \n💬 Tu connaissais cet endroit ?📍Jindaiji\n\n📌 Enregistre ce post pour ton prochain voyage au Japon !\n\n📩Notre site : AroundJapan.fr\n\n#Japon #Tokyo #Jindaiji #Chofu #VoyageJapon VisiterTokyo JaponAuthentique JapanTravel ConseilsVoyage\"",
+   "note": "Jindai-ji (Chōfu) : petit coin de Japon traditionnel à moins d’1 h de Tokyo. Demi-journée possible à Tokyo #2 (24–26 nov)."
+  },
+  {
+   "id": "42cc28d5",
+   "url": "https://www.instagram.com/reel/DfGk04SBfe7/",
+   "platform": "instagram",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-06",
+   "creator": "Instagram",
+   "title": "Alice - travel & lifestyle sur Instagram: \"- Onibus coffee \n- Nadoya no katte\n- Quaro\n- Higuma donuts\n- The matcha Tokyo \n#tokyoguide #tokyocoffee #tokyocafe #tokyomatcha #tokyotravel\"",
+   "note": "Cafés Tokyo : Nadoya no Katte + The Matcha Tokyo → 6 nov ; Onibus Coffee → 26 nov (fiches adresse ajoutées). Quaro et Higuma Donuts : adresses non trouvées."
+  },
+  {
+   "id": "ba52ce9b",
+   "url": "https://www.instagram.com/p/DfQfQbUjvTC/",
+   "platform": "instagram",
+   "city": "Tokyo",
+   "status": "planned",
+   "creator": "Instagram",
+   "title": "Jeanne Rondeau-Ducharme sur Instagram: \"🇯🇵 3 semaines au Japon — Notre itinéraire\n\nVoici enfin un aperçu de notre itinéraire de trois semaines au Japon avec 👶🏼, en espérant que ce petit guide rempli de bonnes adresses saura vous aider dans la préparation de votre futur voyage!\n\nÀ noter que j’ai rédigé ce guide un peu comme un carnet de voyage, donc pas de grandes lignes directrices… j’y suis plutôt allée au feeling avec mes meilleures adresses, mes quartiers préférés où se promener et quelques conseils généraux. J’ai construit le carrousel en suivant l’ordre de notre itinéraire, de notre arrivée à Tokyo jusqu’à notre dernière étape à Osaka!\n\nJ’ai aussi volontairement laissé de côté plusieurs grands incontournables touristiques et temples puisqu’ils sont déjà très bien documentés dans les guides de voyage et aussi faciles à trouver en ligne. J’ai préféré mettre l’accent sur les endroits, quartiers et adresses que j’ai personnellement le plus aimés. Et ce n’est pas une liste exhaustive mais plutôt une sélection de mes adresses et coups de cœur préférés du voyage. :)\n\nJe vous invite à consulter mes stories à la une pour encore plus d’adresses, de lieux et de photos de ceux-ci et bien sûr à me poser vos questions en commentaires ou en privé! 🤍\"",
+   "note": "Itinéraire 3 semaines de @jeannemap : adresses Tokyo + Kyoto extraites et ajoutées une par une dans les idées et le planning."
+  },
+  {
+   "id": "366089ac",
+   "url": "https://www.google.com/maps/search/?api=1&query=Nadoya%20no%20katte%203-19-3%20Nishihara%20Shibuya%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-06",
+   "title": "Nadoya no Katte",
+   "note": "Café dans une vieille maison avec jardin · 3-19-3 Nishihara, Shibuya (Yoyogi-Uehara) · ven–dim 9:00–18:00"
+  },
+  {
+   "id": "9d2c3419",
+   "url": "https://www.google.com/maps/search/?api=1&query=THE%20MATCHA%20TOKYO%20Omotesando%205-11-13%20Jingumae",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-06",
+   "title": "The Matcha Tokyo Omotesando",
+   "note": "Matcha bio · 5-11-13 Jingūmae, Shibuya (Cat Street) · 11:00–19:00 · sans espèces"
+  },
+  {
+   "id": "c5eb0a39",
+   "url": "https://www.google.com/maps/search/?api=1&query=ONIBUS%20COFFEE%20Nakameguro%202-14-1%20Kamimeguro",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-26",
+   "title": "Onibus Coffee Nakameguro",
+   "note": "Torréfacteur dans une maison ancienne · 2-14-1 Kamimeguro, Meguro · 9:00–18:00"
+  },
+  {
+   "id": "2e1dae97",
+   "url": "https://www.google.com/maps/search/?api=1&query=Daikanyama%20T-Site%2016-15%20Sarugakucho%20Shibuya",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-26",
+   "title": "Daikanyama T-Site (Tsutaya Books)",
+   "note": "Librairie-concept, coup de cœur · 16-15 Sarugakuchō, Shibuya · à 10 min à pied de Nakameguro · Source : post @jeannemap"
+  },
+  {
+   "id": "dc747cc1",
+   "url": "https://www.google.com/maps/search/?api=1&query=Koffee%20Mameya%20Kakeru%20Kiyosumi%20Shirakawa",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-05",
+   "title": "Koffee Mameya Kakeru",
+   "note": "Dégustation de café personnalisée · Kiyosumi-Shirakawa (Kōtō) · réservation conseillée · Source : post @jeannemap"
+  },
+  {
+   "id": "e7f73102",
+   "url": "https://www.google.com/maps/search/?api=1&query=National%20Art%20Center%20Tokyo%207-22-2%20Roppongi",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-26",
+   "title": "National Art Center Tokyo",
+   "note": "Expos + architecture (Kisho Kurokawa) · 7-22-2 Roppongi, Minato · fermé le mardi · Source : post @jeannemap"
+  },
+  {
+   "id": "35174c3a",
+   "url": "https://www.google.com/maps/search/?api=1&query=Wasachi%20matcha%20Roppongi%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "Wasachi (matcha)",
+   "note": "Matcha · 7-11-9 Roppongi, #201, Minato (rue résidentielle calme) · Source : post @jeannemap"
+  },
+  {
+   "id": "4dd87a8f",
+   "url": "https://www.google.com/maps/search/?api=1&query=teamLab%20Planets%20Toyosu%206-1-16",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-07",
+   "title": "teamLab Planets",
+   "note": "Plan pluie · 6-1-16 Toyosu, Kōtō · 8:00–22:00 · billets horodatés à réserver · Source : post @jeannemap"
+  },
+  {
+   "id": "652cf86c",
+   "url": "https://www.google.com/maps/search/?api=1&query=Yoyogi%20Park%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-06",
+   "title": "Yoyogi Park",
+   "note": "Parc à côté de Meiji-jingū / Harajuku · Source : post @jeannemap"
+  },
+  {
+   "id": "9516ec95",
+   "url": "https://www.google.com/maps/search/?api=1&query=Meguro%20River%20Nakameguro",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-26",
+   "title": "Balade Nakameguro · rivière Meguro",
+   "note": "Quartier + canal, cafés et boutiques · Source : post @jeannemap"
+  },
+  {
+   "id": "bebdb1f5",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kennin-ji%20Temple%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-13",
+   "title": "Kennin-ji",
+   "note": "Temple zen, jardins et dragons au plafond · 584 Komatsuchō, Higashiyama (Gion) · Source : post @jeannemap"
+  },
+  {
+   "id": "f15fff2d",
+   "url": "https://www.google.com/maps/search/?api=1&query=SUMI%20Wine%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "title": "SUMI Wine",
+   "note": "Bar à vin pour l’apéro · adresse à vérifier sur Maps · Source : post @jeannemap"
+  },
+  {
+   "id": "7a01ad18",
+   "url": "https://www.google.com/maps/search/?api=1&query=Ginza%20Music%20Bar%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "title": "Ginza Music Bar Kyoto",
+   "note": "Listening bar (vinyles, hi-fi) · Murakamiju Bldg 2F, 194 Sendo-chō, Nishi-Kiyamachi Shijo-sagaru, Shimogyō · +81 75-365-2200 · Source : post @jeannemap"
+  },
+  {
+   "id": "30e4d7f6",
+   "url": "https://www.google.com/maps/search/?api=1&query=Taku%20Sando%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "title": "Taku Sando",
+   "note": "Katsu sando · 2 adresses : Kiyomizu (4-148-3 Kiyomizu, Higashiyama — pratique le 12) ou Sanjō (327 Ebiyachō, Nakagyō) · Source : post @jeannemap"
+  },
+  {
+   "id": "e6b3de7c",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kissa%20Kishin%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "title": "Kissa Kishin",
+   "note": "Déjeuner (kissaten) · près de Kiyomizu / Higashiyama · à vérifier sur Maps · Source : post @jeannemap"
+  },
+  {
+   "id": "544acfc1",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kacto%20Kyoto%20Kamo%20river",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-13",
+   "title": "Kacto",
+   "note": "Brunch / crêpes, terrasse (yuka) sur la rivière Kamo · près de la gare Gion-Shijō · Source : post @jeannemap"
+  },
+  {
+   "id": "136de4c9",
+   "url": "https://www.google.com/maps/search/?api=1&query=Weekenders%20Coffee%20Tominokoji%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-14",
+   "title": "Weekenders Coffee Tominokoji",
+   "note": "Café de spécialité · Tominokōji, Nakagyō (proche HIVE) · Source : post @jeannemap"
+  },
+  {
+   "id": "e242d820",
+   "url": "https://www.google.com/maps/search/?api=1&query=Walden%20Woods%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "title": "Walden Woods Kyoto",
+   "note": "Café tout blanc, torréfacteur · Shimogyō, près de Gojō · Source : post @jeannemap"
+  },
+  {
+   "id": "e9b429bd",
+   "url": "https://www.google.com/maps/search/?api=1&query=POJ%20Studio%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "title": "POJ Studio",
+   "note": "Objets / kintsugi · 528-1 Shimourokogatachō, Shimogyō · 10:00–17:00 · Source : post @jeannemap"
+  },
+  {
+   "id": "12a74c0c",
+   "url": "https://www.google.com/maps/search/?api=1&query=Graphpaper%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "title": "Graphpaper Kyoto",
+   "note": "Boutique vêtements · 88-1 Ōkurochō, Nakagyō · 12:00–19:00, fermé le mercredi · Source : post @jeannemap"
+  },
+  {
+   "id": "e7408d77",
+   "url": "https://www.google.com/maps/search/?api=1&query=RICOW%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-14",
+   "title": "RICOW",
+   "note": "Boutique · adresse à vérifier sur Maps · Source : post @jeannemap"
+  },
+  {
+   "id": "594cd43c",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kamo%20River%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "title": "Balade rivière Kamo",
+   "note": "Balade au bord de l’eau, surtout au coucher du soleil · Source : post @jeannemap"
+  },
+  {
+   "id": "b1d2a8d9",
+   "url": "https://www.instagram.com/reel/DfSSsqVyW1B/",
+   "platform": "instagram",
+   "city": "Tokyo",
+   "creator": "Instagram",
+   "title": "Benizuru Pancake (Asakusa)",
+   "note": "« Pancakes les plus difficiles à réserver du Japon » · 2-1-11 Nishi-Asakusa, Taitō · 10:00–17:00, fermeture irrégulière · TICKETS DISTRIBUÉS SUR PLACE DÈS 8:30 (acompte 1 000 ¥) → y aller à 8:15 · Bacon & œuf ≈ 2 500 ¥ · CB acceptée · à 5 min de l’hôtel Amanek. Autre Reel : https://www.instagram.com/reel/Dc-m9C5z4DL/ · Maps : https://www.google.com/maps/search/?api=1&query=Benizuru+2-1-11+Nishiasakusa"
+  },
+  {
+   "id": "c37c4b9e",
+   "url": "https://www.instagram.com/reel/Dd1dQ2sh8Tg/",
+   "platform": "instagram",
+   "title": "",
+   "note": "À tester si possible"
+  },
+  {
+   "id": "ad5d3c02",
+   "url": "https://www.instagram.com/reel/DeuTLR9R0_x/",
+   "platform": "instagram",
+   "title": "",
+   "note": "À faire"
+  },
+  {
+   "id": "cfb184d1",
+   "url": "https://www.instagram.com/reel/Dd1WpW1TUqq/",
+   "platform": "instagram",
+   "title": "",
+   "note": ""
+  },
+  {
+   "id": "b01977ba",
+   "url": "https://www.instagram.com/reel/DfTxJSJs936/",
+   "platform": "instagram",
+   "title": "",
+   "note": ""
+  },
+  {
+   "id": "75cf7801",
+   "url": "https://www.instagram.com/reel/DdhhwyZx2Hd/",
+   "platform": "instagram",
+   "title": "",
+   "note": ""
+  },
+  {
+   "id": "7260b0a4",
+   "url": "https://www.instagram.com/reel/Defg87ntA_P/",
+   "platform": "instagram",
+   "title": "",
+   "note": ""
+  },
+  {
+   "id": "87916f7d",
+   "url": "https://www.instagram.com/reel/DYmcSwdT6S8/",
+   "platform": "instagram",
+   "title": "",
+   "note": ""
+  },
+  {
+   "id": "e094b071",
+   "url": "https://www.google.com/maps/search/?api=1&query=Mulligan%20Boys%20Club%20Shibuya",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-25",
+   "title": "Mulligan Boys Club Shibuya",
+   "note": "⛳ Bar caché golf (entrée par un distributeur de cigares), simulateur, arcade, dessin d'Oda. Ouvert jusqu'à 5h. (Journal du Golf S3E1)"
+  },
+  {
+   "id": "3e5ba52d",
+   "url": "https://www.google.com/maps/search/?api=1&query=Jumbo%20Golf%20Center%20Adachi%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "Jumbo Golf Center",
+   "note": "⛳ Practice géant 4 étages, ~300 tapis, Toptracer, 230 m. Formule All You Can Hit 3 100 ¥ / 90 min. Quasi 24h/24. (Journal du Golf S3E1)"
+  },
+  {
+   "id": "0ad82267",
+   "url": "https://www.google.com/maps/search/?api=1&query=Tatekawa%20Kasenjiki%20Park%20Golf%20Kameido",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "Tatekawa Kasenjiki Park Golf Kameido",
+   "note": "⛳ 9 trous de putting synthétiques gratuits sous la voie rapide, putters et carte de score offerts. (Journal du Golf S3E1)"
+  },
+  {
+   "id": "518e32da",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kotobuki%20Golf%20World%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "Kotobuki Golf World",
+   "note": "⛳ LE magasin matériel : 5 étages neuf/occasion, simulateurs de fitting au sous-sol. (Journal du Golf S3E1)"
+  },
+  {
+   "id": "f3be9bf5",
+   "url": "https://www.google.com/maps/search/?api=1&query=Lost%20Ball%20golf%20Shibuya",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "Lost Ball golf Shibuya",
+   "note": "⛳ Boutique de Michel Pigneul : fashion golf japonaise (mock necks), simulateurs, goodies. (Journal du Golf S3E1)"
+  },
+  {
+   "id": "1d2230bd",
+   "url": "https://www.google.com/maps/search/?api=1&query=Rufflog%20golf%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "Rufflog golf",
+   "note": "⛳ Recommandée par Michel Pigneul pour plonger dans la fashion golf japonaise. (Journal du Golf S3E1)"
+  },
+  {
+   "id": "7bc27e29",
+   "url": "https://www.google.com/maps/search/?api=1&query=The%20Divot%20golf%20Shibuya",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "The Divot golf Shibuya",
+   "note": "⛳ Fashion golf + corner vintage (Masters, figurines Tiger Woods). (Journal du Golf S3E1)"
+  },
+  {
+   "id": "10e82a5a",
+   "url": "https://www.google.com/maps?q=35.674789,139.706329",
+   "platform": "maps",
+   "city": "Tokyo",
+   "geo": {
+    "lat": 35.674789,
+    "lng": 139.706329
+   },
+   "title": "the Divot STORE × Metalwood Tokyo (golf)",
+   "note": "Boutique golf · NOUVELLE ADRESSE : 3-51-3 Sendagaya, Shibuya-ku (渋谷区千駄ヶ谷3-51-3) · 12:00–19:00 · grande ouverture le 7 nov 2026 · Instagram @thedivotstore · proche Harajuku / Kita-sandō"
+  },
+  {
+   "id": "bf8b81cf",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kamon%20ramen%202-19%20Honmachi%20Takayama",
+   "platform": "maps",
+   "city": "Takayama",
+   "status": "planned",
+   "dayId": "2026-11-10",
+   "title": "Kamon (ramen)",
+   "note": "Ramen Takayama · 4,9★ (1,1k) · 1 000–2 000 ¥ · 2-19 Honmachi · midi jusqu’à 14:30, soir dès 17:30 · pas de réservation · plats végétaliens"
+  },
+  {
+   "id": "2d0a04f9",
+   "url": "https://www.google.com/maps?q=36.144173,137.259918",
+   "platform": "maps",
+   "city": "Takayama",
+   "status": "planned",
+   "dayId": "2026-11-10",
+   "geo": {
+    "lat": 36.144173,
+    "lng": 137.259918
+   },
+   "title": "Fukyuan (desserts / café)",
+   "note": "Salon de thé 茶房 布久庵 · 17 Shimoichinomachi (〒506-0843), ≈ 15 min à pied de la gare · ☎ 0577-34-0126 · mer.–dim. 11:00–17:00 (dernière commande 16:30) · lun. 11:00–16:30 (DC 16:00) · FERMÉ LE MARDI · source : site officiel fukyuan.com"
+  },
+  {
+   "id": "7243fbed",
+   "url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%E3%81%BE%E3%82%8B%E4%B8%80%205-21%20Hanasatomachi%20Takayama",
+   "platform": "maps",
+   "city": "Takayama",
+   "status": "planned",
+   "dayId": "2026-11-10",
+   "title": "Izakaya Maruichi (居酒屋まる一)",
+   "note": "Izakaya · 4,9★ (206) · 1 000–3 000 ¥ · 5-21 Hanasatomachi, à côté de la gare · ouvre à 17:00, fermé le lundi · y aller dès l’ouverture"
+  },
+  {
+   "id": "8d40efab",
+   "url": "https://www.instagram.com/p/DfeoNu5F5eE/",
+   "platform": "instagram",
+   "city": "Tokyo",
+   "creator": "Instagram",
+   "title": "Tokyo, Japan🇯🇵 东京 Travel | Hotels | Food | Tips 🗼 sur Instagram: \"@shaniagabriella takes us on a mini coffee shop tour and we’re definitely saving this for our next trip ☕️🎌\n\n💡Coffee shops mentioned:\n\n1. Bongen Coffee Ginza\n2. Glitch Coffee & Roasters\n3. Epulor Nakameguro\n4. Onibus Coffee Nakameguro\n\nShare with a coffee lover in Tokyo and let them know 🤩\n\n📍Tokyo, Japan\"",
+   "note": "Tour des coffee shops de Tokyo : Bongen Coffee (Ginza), Glitch Coffee & Roasters, Epulor (Nakameguro), Onibus Coffee (Nakameguro, déjà enregistré)."
+  },
+  {
+   "id": "660c1ffb",
+   "url": "https://www.google.com/maps/search/?api=1&query=Bongen%20Coffee%20Ginza%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "title": "Bongen Coffee Ginza",
+   "note": "Coffee shop de spécialité à Ginza · adresse exacte à vérifier sur Maps · Source : post Instagram « coffee shop tour Tokyo »"
+  },
+  {
+   "id": "e6a7e11b",
+   "url": "https://www.google.com/maps/search/?api=1&query=Glitch%20Coffee%20Roasters%20Jimbocho%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "title": "Glitch Coffee & Roasters (Jimbōchō)",
+   "note": "Torréfacteur réputé, cafés filtres légers · Jimbōchō (près de la rue du golf de Kanda) · adresse à vérifier sur Maps · Source : post Instagram « coffee shop tour Tokyo »"
+  },
+  {
+   "id": "cc57aafe",
+   "url": "https://www.google.com/maps/search/?api=1&query=Epulor%20Nakameguro%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "title": "Epulor Nakameguro",
+   "note": "Coffee shop à Nakameguro · adresse à vérifier sur Maps · Source : post Instagram « coffee shop tour Tokyo »"
+  },
+  {
+   "id": "8346feac",
+   "url": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%81%82%E9%BA%BA%20%E7%87%A6%20SAN%20%E9%AB%98%E5%B1%B1",
+   "platform": "maps",
+   "city": "Takayama",
+   "geo": {
+    "lat": 36.143005,
+    "lng": 137.256012
+   },
+   "title": "Ramen San (らあ麺 燦)",
+   "note": "Ramen au bœuf de Hida et poulet Hida Jidori, bouillon blanc d’os de bœuf · n°4 du classement « World’s 100 Best Ramen Shops 2026 » (Worth a Journey) · 4,9★ · 1 000–2 000 ¥ · 53-6 Asahimachi · 11:00–15:00 + 17:00–21:00 (jeu.–dim.), fermé mar. & mer. selon RamenDays — Google Maps indique pourtant « Ouvre à 17:30 » le mardi : vérifier."
+  },
+  {
+   "id": "77ec7e89",
+   "url": "https://www.instagram.com/reel/DeM0C41M1ie/",
+   "platform": "instagram",
+   "title": "",
+   "note": ""
+  },
+  {
+   "id": "9e5bcf57",
+   "url": "https://www.instagram.com/reel/Dd_JagOOpIe/",
+   "platform": "instagram",
+   "title": "",
+   "note": ""
+  },
+  {
+   "id": "21142c8a",
+   "url": "https://www.instagram.com/reel/DfjrnQ-zXZc/",
+   "platform": "instagram",
+   "title": "",
+   "note": "À faire"
+  },
+  {
+   "id": "39eec2ba",
+   "url": "https://www.instagram.com/reel/Dfea9e5Ajps/",
+   "platform": "instagram",
+   "title": "",
+   "note": ""
+  },
+  {
+   "id": "d5d88700",
+   "url": "https://www.instagram.com/reel/DfPFrAASMHU/",
+   "platform": "instagram",
+   "title": "",
+   "note": ""
+  },
+  {
+   "id": "d9b5e9f0",
+   "url": "https://www.instagram.com/reel/DcB_LDDPi71/",
+   "platform": "instagram",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "creator": "Instagram",
+   "title": "Isabelle Archer Burdick sur Instagram: \"And you get to drink your latte by the water! \n#kyoto #coffeeshop #matcha #japan\"",
+   "note": "Coffee shop à Kyoto où l’on boit son latte au bord de l’eau (matcha / café). Nom du café non indiqué dans la légende — probablement au bord de la Kamo ou d’un canal."
+  },
+  {
+   "id": "b3b1dad0",
+   "url": "https://www.google.com/maps/search/?api=1&query=Nijo%20Castle%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-14",
+   "title": "Nijō-jō (château des shoguns)",
+   "note": "Château des shoguns Tokugawa (1603), palais Ninomaru et ses « planchers rossignols » qui grincent pour trahir les intrus · ✅ 8:45–16:00 (dernière entrée), fermeture 17:00 · ≈ 15 min à pied / 1 station de métro Tōzai depuis le HIVE · site officiel"
+  },
+  {
+   "id": "2f0488bf",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kodaiji%20Temple%20Kyoto",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-13",
+   "title": "Kōdai-ji, illumination d’automne",
+   "note": "Temple fondé par l’épouse de Toyotomi Hideyoshi · jardins + bambouseraie illuminés le soir · ✅ « Illumination d’automne » du 23 oct au 13 déc 2026 (site officiel) · horaires du soir et prix à vérifier · près de Ninenzaka / Gion"
+  },
+  {
+   "id": "2ccc6fa1",
+   "url": "https://www.google.com/maps?q=35.007912,135.756393",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-14",
+   "geo": {
+    "lat": 35.007912,
+    "lng": 135.756393
+   },
+   "title": "ROUND CODE KYOTO (golf, machiya)",
+   "note": "⛳ Select shop golf dans une machiya, marques rares (Jean Vintage, Emma & Noah, Backspin…), café offert pendant l’essayage · 343-1 Sanjō-chō, Shinmachi-Rokkaku, Nakagyō · ≈ 5 min à pied de Karasuma-Oike · ✅ 12:00–19:00, fermé le mardi (site officiel) · ☎ 075-320-5447 · Source : guide golfwear Kyoto 2026 (reonard.com)"
+  },
+  {
+   "id": "68179388",
+   "url": "https://www.google.com/maps/search/?api=1&query=Takashimaya%20Kyoto%20%E2%80%94%20%C3%A9tage%20golf%20%2B%20BEAMS%20GOLF",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "title": "Takashimaya Kyoto — étage golf + BEAMS GOLF",
+   "note": "⛳ 5e étage golf (Pearly Gates, Castelbajac, Muta Marine, Archivio…) + Ariga-en Golf THE CLUB (clubs, essais, green de putting) · annexe T8 : BEAMS GOLF (3F), Obsidian (2F) · Shijō-Kawaramachi · 10:00–20:00 · ☎ 075-221-8811 · Source : guide golfwear Kyoto 2026 (reonard.com)"
+  },
+  {
+   "id": "735db448",
+   "url": "https://www.google.com/maps?q=35.003681,135.761841",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "geo": {
+    "lat": 35.003681,
+    "lng": 135.761841
+   },
+   "title": "Daimaru Kyoto — golfwear (5F)",
+   "note": "⛳ 5e étage : Pearly Gates, Munsingwear, Lanvin Sport, Heal Creek, Rosasen… · Shijō-Takakura · 3F–7F 10:00–19:00 · ☎ 050-1790-3000 · Source : guide golfwear Kyoto 2026 (reonard.com)"
+  },
+  {
+   "id": "2778c293",
+   "url": "https://www.google.com/maps?q=34.987183,135.758743",
+   "platform": "maps",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-15",
+   "geo": {
+    "lat": 34.987183,
+    "lng": 135.758743
+   },
+   "title": "Isetan Kyoto (gare) — golfwear 6F & 9F",
+   "note": "⛳ 6F : J.Lindeberg, Cherbo, Boss Green · 9F : Adabat, Polo Golf, 23-ku Golf, Munsingwear · dans la gare de Kyoto · 10:00–20:00 · ☎ 075-352-1111 · pratique le 15 avant le train · Source : guide golfwear Kyoto 2026 (reonard.com)"
+  },
+  {
+   "id": "2435aa1c",
+   "url": "https://www.google.com/maps/search/?api=1&query=Round1%20Stadium%20Sennichimae%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-18",
+   "title": "Round1 Stadium Sennichimae (batting / Spocha)",
+   "note": "⚾ Taper des balles de baseball : zone Spocha (forfait multi-sports) avec batting, à Namba / Sennichimae · infos de mémoire, NON vérifiées : confirmer sur place que la zone batting est ouverte, horaires et prix (site round1.co.jp)"
+  },
+  {
+   "id": "845642e8",
+   "url": "https://www.google.com/maps?q=34.609915,135.469865",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "geo": {
+    "lat": 34.609915,
+    "lng": 135.469865
+   },
+   "title": "Golf Suminoe Range (practice, Osaka)",
+   "note": "⛳ Practice de golf (ゴルフスミノエレンジ) · 1-82 Izumi, Suminoe-ku, Osaka · repéré sur OpenStreetMap · ≈ 10 km au sud de l’hôtel, ≈ 35–40 min en métro (Yotsubashi Line → Suminoekōen) puis à pied/taxi · horaires, prix et location de clubs NON vérifiés"
+  },
+  {
+   "id": "5b8f4cea",
+   "url": "https://www.instagram.com/reel/Dewvi0HTzap/",
+   "platform": "instagram",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-12",
+   "creator": "Instagram",
+   "title": "Reel « Kyoto time budget » (Yuma / Japan with Me)",
+   "note": "Ordre conseillé : Fushimi Inari 7:00 → Keihan vers Kiyomizu → Mochimochi (10:00) → Sannenzaka/Ninenzaka/Yasaka → Kinkaku-ji → Arashiyama. Repris le 12 nov sans Kinkaku-ji ni Arashiyama."
+  },
+  {
+   "id": "96ffc50b",
+   "url": "https://www.instagram.com/reel/DfAF3IzJcnp/",
+   "platform": "instagram",
+   "city": "Kyoto",
+   "status": "planned",
+   "dayId": "2026-11-13",
+   "geo": {
+    "lat": 35.0021442,
+    "lng": 135.770356
+   },
+   "creator": "Instagram",
+   "title": "Flow by Nozy Coffee (coffee flight)",
+   "note": "☕ « Best coffee flight in Kyoto » : dégustation de plusieurs cafés de spécialité · Kiyamachi-dōri, Hashimoto-chō, Shimogyō (près de Shijō, bord de la Takase) · Maps : https://www.google.com/maps?q=35.0021442,135.770356 · horaires non vérifiés"
+  },
+  {
+   "id": "8c2ef16e",
+   "url": "https://omakaseje.com/restaurants/cg674524",
+   "platform": "web",
+   "city": "Kyoto",
+   "title": "🍣 Sushi Rakumi (omakase · 1★ Michelin)",
+   "note": "1★ Michelin 2022→2026 · supervisé par Gion Sasaki, chef Kazuya Nomura (formé chez Sushi Yoshitake, Ginza) · edomae + dashi kyotoïte · 8 places, comptoir en « く » · dîner Course A 45 000 ¥ / B 52 000 ¥ par pers. · 332-6 Miyoshi-chō, Higashiyama (Sanjō) · fermé dim. · dispo vérifiée le 12/11 : ven. 13 à 17:00 · PARFUM INTERDIT · réservation : https://omakaseje.com/restaurants/cg674524"
+  },
+  {
+   "id": "ca181eda",
+   "url": "https://omakaseje.com/restaurants/zl278625",
+   "platform": "web",
+   "city": "Kyoto",
+   "title": "🍣 Gion Sushi Tadayasu (omakase · ex-1★)",
+   "note": "1★ Michelin 2019–2022, Bronze & Best 100 Tabelog (Japan Restaurant Awards) · poisson de Tsukiji maturé, 2 riz vinaigrés · 12 places · dîner 38 500 ¥ par pers. · 572-9 Gionmachi Minamigawa (Gion) · boissons sur place en espèces · dispo vérifiée le 12/11 : sam. 14 à 18:00 · réservation : https://omakaseje.com/restaurants/zl278625"
+  },
+  {
+   "id": "014d1fa7",
+   "url": "https://omakaseje.com/restaurants/gg411430",
+   "platform": "web",
+   "city": "Kyoto",
+   "title": "🍣 Sushi Imagine (omakase · machiya Meiji)",
+   "note": "Michelin Selected 2025–2026 · ouvert en 2025 dans une machiya de l’ère Meiji, vue sur jardin depuis chaque place · riz au vinaigre rouge · 10 places · dîner 28 000 ¥ par pers. · 442 Tachibana-chō (Gokomachi-Bukkōji, Kawaramachi) · dispo vérifiée le 12/11 : ven. 13 à 17:30 / 18:30 / 19:30 · réservation : https://omakaseje.com/restaurants/gg411430"
+  },
+  {
+   "id": "486933d2",
+   "url": "https://improve-hyrox.com/",
+   "platform": "web",
+   "city": "Kyoto",
+   "geo": {
+    "lat": 35.005135,
+    "lng": 135.757401
+   },
+   "title": "🏋️ Improve KYOTO — HYROX Training Club",
+   "note": "Club HYROX officiel (affilié) · 280 Tenjinyama-chō B1F, Nakagyō (Shijō-Karasuma, ≈ 15 min à pied du HIVE) · ☎ 075-251-2026 · Maps : https://www.google.com/maps?q=35.005135,135.757401 · Visiteur 4 400 ¥ / essai 3 300 ¥ / classe Aki Yoshida (Elite 15) 6 600 ¥ · réservation obligatoire via hacomono ou LINE (visiteurs : 7 jours avant, places restantes) · Classes : ven. 8:30 (Yoshida, 4 pl.) · sam. 19:30 · dim. 9:00 et 18:00 (Yoshida) · douches et vestiaires · source : improve-hyrox.com"
+  },
+  {
+   "id": "90f2c0f4",
+   "url": "https://www.instagram.com/reel/Dfm-_5UyaeP/",
+   "platform": "instagram",
+   "title": "",
+   "note": "À tester demain (13 nov)"
+  },
+  {
+   "id": "cce8d607",
+   "url": "https://www.instagram.com/p/Dfm4F9bDBdq/",
+   "platform": "instagram",
+   "city": "Osaka",
+   "creator": "Instagram",
+   "title": "Osaka City Guide (post Instagram)",
+   "note": "Lieux du post : Dotonbori, Shinsaibashi-suji, château d’Osaka, Namba Yasaka Shrine, Katsuō-ji, Nakazakichō, Tenma, Round1 Stadium Sennichimae. Pages restaurants non lisibles (Instagram)."
+  },
+  {
+   "id": "904aef23",
+   "url": "https://www.google.com/maps/search/?api=1&query=Namba%20Yasaka%20Shrine%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-18",
+   "title": "Namba Yasaka Shrine (tête de lion géante)",
+   "note": "Sanctuaire avec une scène en forme de tête de lion géante (12 m), à ≈ 10 min à pied de Namba · gratuit · Source : post Instagram « Osaka City Guide » (Dfm4F9bDBdq)"
+  },
+  {
+   "id": "4c4c8bf9",
+   "url": "https://www.google.com/maps/search/?api=1&query=Nakazakicho%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "title": "Nakazakichō",
+   "note": "Quartier rétro de maisons anciennes reconverties en cafés, friperies et galeries, juste derrière Umeda · ambiance art de vivre, loin des circuits · Source : post Instagram « Osaka City Guide » (Dfm4F9bDBdq)"
+  },
+  {
+   "id": "2794f2a3",
+   "url": "https://www.google.com/maps/search/?api=1&query=Tenma%20Osaka%20izakaya",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-17",
+   "title": "Tenma (Temma)",
+   "note": "Quartier des izakaya et petits bars locaux, très animé le soir, autour de la gare JR Tenma et de la galerie Tenjinbashi-suji (la plus longue du Japon) · Source : post Instagram « Osaka City Guide » (Dfm4F9bDBdq)"
+  },
+  {
+   "id": "57d76b12",
+   "url": "https://www.google.com/maps/search/?api=1&query=Katsuoji%20Temple%20Minoh",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-17",
+   "title": "Katsuō-ji (temple des daruma)",
+   "note": "Temple couvert de milliers de daruma rouges, dans les collines de Minoh (≈ 1 h de Namba, bus depuis Minoh-Kayano) · se combine avec les chutes de Minoh déjà prévues · 1 temple · Source : post Instagram « Osaka City Guide » (Dfm4F9bDBdq)"
+  },
+  {
+   "id": "38efda1f",
+   "url": "https://www.google.com/maps/search/?api=1&query=Shinsaibashi-suji%20shopping%20street",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-16",
+   "title": "Shinsaibashi-suji",
+   "note": "Grande galerie commerçante couverte qui relie Shinsaibashi à Dotonbori · shopping mode · Source : post Instagram « Osaka City Guide » (Dfm4F9bDBdq)"
+  },
+  {
+   "id": "84262da1",
+   "url": "https://www.google.com/maps/search/?api=1&query=Osaka%20Castle",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-18",
+   "title": "Château d’Osaka",
+   "note": "Château et grand parc · beaux érables fin novembre · Source : post Instagram « Osaka City Guide » (Dfm4F9bDBdq)"
+  },
+  {
+   "id": "19a12cf9",
+   "url": "https://www.instagram.com/reel/DeSUXWvv74i/",
+   "platform": "instagram",
+   "city": "Osaka",
+   "creator": "Instagram",
+   "title": "Osaka « Tourists → Locals » (Reel)",
+   "note": "Tenma (nuit) au lieu de Dotonbori · Kizu Market au lieu de Kuromon · Tenjinbashi-suji au lieu de Shinsaibashi-suji · Aizuya Honten au lieu de Takoya Kukuru · Matsuba Sōhonten au lieu de Kushikatsu Daruma."
+  },
+  {
+   "id": "1b44a99b",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kizu%20Market%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-17",
+   "title": "Kizu Market (marché local)",
+   "note": "Marché aux poissons local, alternative à Kuromon (trop touristique) · près de Daikokuchō / Namba · y aller le matin, beaucoup de stands ferment tôt et certains le mercredi · Alternative locale (Reel @minatotravels « Tourists → Locals »)"
+  },
+  {
+   "id": "bd829350",
+   "url": "https://www.google.com/maps/search/?api=1&query=Tenjinbashisuji%20Shopping%20Street",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-17",
+   "title": "Tenjinbashi-suji (galerie commerçante)",
+   "note": "La plus longue galerie couverte du Japon (≈ 2,6 km), commerces de quartier et street food · alternative à Shinsaibashi-suji · Alternative locale (Reel @minatotravels « Tourists → Locals »)"
+  },
+  {
+   "id": "39457fa3",
+   "url": "https://www.google.com/maps/search/?api=1&query=Aizuya%20Honten%20Tamade%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-18",
+   "title": "Aizuya Honten (takoyaki)",
+   "note": "La maison qui aurait inventé le takoyaki (1933), version sans sauce, à goûter nature · alternative à Kukuru Dotonbori · adresse/horaires à vérifier · Alternative locale (Reel @minatotravels « Tourists → Locals »)"
+  },
+  {
+   "id": "779a70c5",
+   "url": "https://www.google.com/maps/search/?api=1&query=Matsuba%20Sohonten%20Umeda%20kushikatsu",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-17",
+   "title": "Matsuba Sōhonten (kushikatsu)",
+   "note": "Kushikatsu debout, institution locale près de la gare d’Umeda · alternative à Daruma Dotonbori · une brochette = un trempage dans la sauce commune · Alternative locale (Reel @minatotravels « Tourists → Locals »)"
+  },
+  {
+   "id": "beed6736",
+   "url": "https://www.google.com/maps/search/?api=1&query=Rikuro+Ojisan+no+Mise+Namba+Main+Store",
+   "platform": "instagram",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-18",
+   "creator": "Instagram",
+   "title": "Rikuro Ojisan no Mise (cheesecake soufflé)",
+   "note": "Cheesecake japonais soufflé ultra léger (cream cheese danois, lait d’Hokkaido, raisins au fond), cuit par fournées de 12, cloche à chaque sortie du four · boutique principale à Namba (près de Dotonbori) · file d’attente fréquente, à emporter · Reel @swatiandprateek"
+  },
+  {
+   "id": "97572599",
+   "url": "https://www.google.com/maps/search/?api=1&query=Dekasan+3-5-17+Kawarayamachi+Osaka",
+   "platform": "instagram",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "creator": "Instagram",
+   "title": "Dekasan (sando géant aux 5 œufs)",
+   "note": "Sando aux œufs « nuage » façon soufflé (≈ 5 œufs), énorme : 1 pour 2 · ≈ 1 160 ¥ · aussi un sando steak harami ≈ 2 400 ¥ · 3-5-17 Kawarayamachi, Chūō-ku (près de Nipponbashi / Namba) · ≈ 11:00–18:00 · file d’attente : venir 10–20 min avant l’ouverture · sources : Reel + Facebook/Instagram (non vérifié sur site officiel)"
+  },
+  {
+   "id": "f7540da9",
+   "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%B3%E3%81%A8%E3%82%A8%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%82%BD%E3%81%A8%E7%8F%88%E7%90%B2%E8%A3%BD%E4%BD%9C%E6%89%80",
+   "platform": "instagram",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "creator": "Instagram",
+   "title": "Pan to Espresso to Kōhī Seisakusho (torréfacteur)",
+   "note": "☕ « Bread, Espresso & Roastery » : l’atelier de torréfaction de Pan to Espresso to (la boulangerie-café d’Omotesandō), qui torréfie le café de toutes leurs boutiques · bâtiment plein de petites pièces, étage calme pour travailler · affogato servi dans un cornet gaufre · ✅ 8:00–18:00, fermeture irrégulière, pas de réservation (site officiel) · 5-3-2 Nishitenma, Kita-ku · ≈ 5 min à pied de Minamimorimachi, ≈ 15 min de l’hôtel Forza Kitahama · ☎ 06-6940-4890 · Reel @spencerocean"
+  },
+  {
+   "id": "46433111",
+   "url": "https://www.google.com/maps/search/?api=1&query=Ourlog+Coffee+Honmachi+4-7-5+Awajimachi+Osaka",
+   "platform": "instagram",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-19",
+   "creator": "Instagram",
+   "title": "Ourlog Coffee (cinnamon rolls · dirty matcha)",
+   "note": "☕ Café de spécialité style coréen minimaliste · cinnamon rolls (classique + pistache), dirty matcha, salt bread · Boutique Honmachi : 4-7-5 Awajimachi, Chūō-ku (≈ 10 min à pied de l’hôtel Forza Kitahama) · lun–ven 8:00–19:00, sam–dim 10:00–19:00 (Tabelog) · Autre boutique : Ourlog Coffee Roasters, 1-24-7 Honjō-higashi, Kita-ku (près de Nakazakichō / Tenjinbashi 6), 11:00–18:30, lun. dès 10:00 · Reel @pepperioniexplores"
+  },
+  {
+   "id": "3bb59d8e",
+   "url": "https://www.instagram.com/reel/DfYsvSlsFQS/",
+   "platform": "instagram",
+   "city": "Osaka",
+   "creator": "Instagram",
+   "title": "Osaka Sweets TOP 5 (Reel)",
+   "note": "5 Rikuro (cheesecake, déjà dans l’app) · 4 Sakimoto Bakery (honey toast) · 3 Waka (anmaki-dango) · 2 Kankandō (baby castella Tsūtenkaku) · 1 Amato Maeda (mitarashi dango, Namba)"
+  },
+  {
+   "id": "b47f086b",
+   "url": "https://www.google.com/maps/search/?api=1&query=Amato%20Maeda%20Namba%20mitarashi%20dango",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-18",
+   "title": "Amato Maeda (mitarashi dango, Namba)",
+   "note": "N°1 du top : mitarashi dango (boulettes de riz glacées sucré-salé) dès ≈ 90 ¥ · institution de Namba depuis des décennies · Reel « Osaka Sweets TOP 5 » (@tokyospots) · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "214b0873",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kankando%20Shinsekai%20baby%20castella",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-18",
+   "title": "Kankandō (baby castella, Shinsekai)",
+   "note": "N°2 : petits gâteaux castella en forme de tour Tsūtenkaku, servis en tour de ≈ 50 cm · à Shinsekai, au pied de la tour · Reel « Osaka Sweets TOP 5 » (@tokyospots) · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "01017ce6",
+   "url": "https://www.google.com/maps/search/?api=1&query=Waka%20anmaki%20mitarashi%20dango%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-18",
+   "title": "Waka (anmaki au mitarashi dango)",
+   "note": "N°3 : anmaki (crêpe roulée) avec un mitarashi dango à l’intérieur · emplacement exact à vérifier · Reel « Osaka Sweets TOP 5 » (@tokyospots) · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "26cd4ced",
+   "url": "https://www.google.com/maps/search/?api=1&query=Sakimoto%20bakery%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-17",
+   "title": "Sakimoto Bakery (honey toast)",
+   "note": "N°4 : pain de mie (« shokupan ») de luxe, connu pour son honey toast croustillant dehors, moelleux dedans · emplacement exact à vérifier · Reel « Osaka Sweets TOP 5 » (@tokyospots) · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "be35442e",
+   "url": "https://www.google.com/maps/search/?api=1&query=Ura+Tenma+JR+Tenma+Station+north+exit",
+   "platform": "instagram",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-17",
+   "creator": "Instagram",
+   "title": "Ura-Tenma : ruelles d’izakaya (Reel)",
+   "note": "🏮 Ura-Tenma (裏天満) : les ruelles au nord de la gare JR Tenma, des centaines de bars à lanternes, comptoirs debout (tachinomi), yakitori et yakiniku · prix très bas (highball à ≈ 100 ¥ dans certains bars debout) · faire un « izakaya hopping » : un plat + un verre par adresse · Accès : JR Loop Line Osaka → Tenma (1 arrêt, ≈ 3 min), sortie nord, ruelles juste à côté · depuis l’hôtel : métro Sakaisuji Kitahama → Ōgimachi (≈ 5 min) · Reel @osakaonpurpose"
+  },
+  {
+   "id": "5415fcc4",
+   "url": "https://www.google.com/maps/search/?api=1&query=%E7%BE%8E%E6%B4%A5%E3%81%AE+%E9%81%93%E9%A0%93%E5%A0%801-4-15",
+   "platform": "instagram",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-18",
+   "creator": "Instagram",
+   "title": "Okonomiyaki Mizuno (美津の) — Michelin Bib Gourmand",
+   "note": "🥞 Okonomiyaki depuis 1945, Michelin Bib Gourmand · à commander : « Yamaimo-yaki » (100 % igname, sans farine, n°1) et le « Mizuno-yaki » · cuit devant vous sur la plaque · ✅ 11:00–22:00 (dernière commande 21:00), tous les jours, pas de réservation (site officiel) · 1-4-15 Dōtonbori · file d’attente : viser l’ouverture ou après 14:00 · Reel @saralouie"
+  },
+  {
+   "id": "f8543b5b",
+   "url": "https://www.google.com/maps/search/?api=1&query=CLUBHAUS+1-15-14+Utsubohonmachi+Osaka",
+   "platform": "instagram",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "creator": "Instagram",
+   "title": "CLUBHAUS (select shop golf, Utsubo)",
+   "note": "⛳ Select shop golf lifestyle (apparel + accessoires, collabs exclusives, stock qui change chaque semaine, pièces vite sold-out) · ✅ 1-15-14 Utsubohonmachi, Nishii Bldg 1F, Nishi-ku · 12:00–19:00, fermetures irrégulières · ☎ 06-6585-7434 (site officiel clubhaus.jp) · ≈ 3 min de Hommachi sortie 28, ≈ 15 min à pied du Forza/Vine · atelier club-fitting « CLUBHAUS LABORATORY » à côté (1-18-16) · Reel @seanhosaka"
+  },
+  {
+   "id": "13d925a4",
+   "url": "https://www.google.com/maps/search/?api=1&query=Alpen+OSAKA+1-32+Chayamachi+Kita-ku+Osaka",
+   "platform": "instagram",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "creator": "Instagram",
+   "title": "Alpen OSAKA — Golf 5 Flagship (Umeda)",
+   "note": "⛳ Nouveau flagship Alpen (ouvert le 7/08/2026), le plus grand magasin de sport du Kansai · B2 : clubs neufs + fitting, section haut de gamme « Golf 5 Prestige », box de test · B1 : ≈ 5 000 clubs d’occasion tous essayables + chaussures et sacs de golf · 1F running · ✅ 1-32 Chayamachi, Kita-ku (Yanmar Flying-Y Building) · 10:00–21:00 · détaxe (passeport), staff anglais · 4 min de Hankyu Osaka-Umeda, 7 min de JR Osaka · Reel @sebasgolfs"
+  },
+  {
+   "id": "832edfed",
+   "url": "https://www.instagram.com/p/DftOI3piJbf/",
+   "platform": "instagram",
+   "city": "Osaka",
+   "creator": "Instagram",
+   "title": "Osaka specialty coffee guide (FLTR Magazine)",
+   "note": "Takamura · ULT (Boram Um) · Coffee Long Season · nocri · ue. · Taiga · LiLo … — 17 adresses (guide complet en commentant « OSAKA » sur le post) · nocri : introuvable"
+  },
+  {
+   "id": "077c6a20",
+   "url": "https://www.google.com/maps/search/?api=1&query=ULT%20Coffee%20Roasters%201-11-6%20Kyomachibori%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "title": "ULT. Coffee Roasters (Boram Um, champion du monde barista 2023)",
+   "note": "☕ 1-11-6 Kyomachibori, Nishi-ku · ≈ 5 min de Higobashi · ≈ 10–15 min à pied du Vine/Forza · horaires non vérifiés · Post FLTR Magazine « 17 best specialty coffee shops in Osaka »"
+  },
+  {
+   "id": "3f483a86",
+   "url": "https://www.google.com/maps/search/?api=1&query=TAKAMURA%20Wine%20%26%20Coffee%20Roasters%202-2-18%20Edobori%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "title": "TAKAMURA Wine & Coffee Roasters",
+   "note": "☕ 2-2-18 Edobori, Nishi-ku · ≈ 10 min de Higobashi (sortie 2) · énorme choix de cafés + cave à vin · ≈ 11:00–19:00 (Yelp, à vérifier) · ☎ 06-6443-3519 (site officiel) · Post FLTR Magazine « 17 best specialty coffee shops in Osaka »"
+  },
+  {
+   "id": "3ccb8f0a",
+   "url": "https://www.google.com/maps/search/?api=1&query=LiLo%20Coffee%20Roasters%201-10-28%20Nishishinsaibashi%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-18",
+   "title": "LiLo Coffee Roasters",
+   "note": "☕ 1-10-28 Nishishinsaibashi · ≈ 3 min de Shinsaibashi · 20+ origines · ✅ tous les jours 11:00–23:00 (site officiel) · Post FLTR Magazine « 17 best specialty coffee shops in Osaka »"
+  },
+  {
+   "id": "8a05364e",
+   "url": "https://www.google.com/maps/search/?api=1&query=ue.%20coffee%20Nishinagahori%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "title": "ue. (coffee stand, dorayaki maison)",
+   "note": "☕ Petit coffee stand de quartier à Nishi-Nagahori, quelques places · dorayaki maison · horaires non vérifiés · Post FLTR Magazine « 17 best specialty coffee shops in Osaka »"
+  },
+  {
+   "id": "43ec61e7",
+   "url": "https://www.google.com/maps/search/?api=1&query=COFFEE%20LONG%20SEASON%20Nishitanabe%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "title": "Coffee Long Season (vinyles + hand-drip)",
+   "note": "☕ Abeno / Nishi-Tanabe (sud d’Osaka, loin du centre) · vinyles et café filtre à la main · ≈ 11:00–19:00, jours d’ouverture limités (Facebook) — vérifier avant · Post FLTR Magazine « 17 best specialty coffee shops in Osaka »"
+  },
+  {
+   "id": "d1962212",
+   "url": "https://www.google.com/maps/search/?api=1&query=Coffee%20Taiga%20Tsuruhashi%20Osaka",
+   "platform": "maps",
+   "city": "Osaka",
+   "title": "Coffee Taiga (torréfaction foncée, Kalita)",
+   "note": "☕ Près de Tsuruhashi (Koreatown) · café torréfaction foncée en filtre Kalita Wave · horaires non vérifiés · Post FLTR Magazine « 17 best specialty coffee shops in Osaka »"
+  },
+  {
+   "id": "1252e12e",
+   "url": "https://www.instagram.com/reel/Df2EepJTN7l/",
+   "platform": "instagram",
+   "city": "Tokyo",
+   "creator": "Instagram",
+   "title": "Tokyo shopping : marques japonaises & design (Reel)",
+   "note": "12 adresses : Momotaro, Japan Blue Jeans, TNF Purple Label, OAO HAUS, Brooch, Dulton, PUBLIC TOKYO, Mont-bell, Loft Ginza, Kappabashi, Lion Rugs, BEAMS Shinjuku — toutes ajoutées individuellement"
+  },
+  {
+   "id": "9e1e16dd",
+   "url": "https://www.google.com/maps/search/?api=1&query=Momotaro%20Jeans%20Aoyama%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "Momotaro Jeans (Aoyama)",
+   "note": "🛍️ Denim japonais haut de gamme d’Okayama (Kojima), toile tissée à l’ancienne · coupes « selvedge » · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "b4e11129",
+   "url": "https://www.google.com/maps/search/?api=1&query=Japan%20Blue%20Jeans%20Asakusa",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-23",
+   "title": "Japan Blue Jeans (Asakusa)",
+   "note": "🛍️ Marque de denim de Kojima, prix plus accessibles que Momotaro · à 10 min de l’AMANEK · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "b46e0ba0",
+   "url": "https://www.google.com/maps/search/?api=1&query=The%20North%20Face%20Purple%20Label%20Daikanyama",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-26",
+   "title": "The North Face Purple Label (Daikanyama)",
+   "note": "🛍️ Ligne japonaise de TNF (nanamica), introuvable en Europe · style outdoor-urbain · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "fe2db86b",
+   "url": "https://www.google.com/maps/search/?api=1&query=OAO%20HAUS%20Daikanyama",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-26",
+   "title": "OAO HAUS (Daikanyama)",
+   "note": "🛍️ Concept store outdoor / sneakers japonais · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "441cc83d",
+   "url": "https://www.google.com/maps/search/?api=1&query=Brooch%20Asakusa%20shop",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-23",
+   "title": "Brooch (Asakusa)",
+   "note": "🛍️ Petite boutique d’objets / accessoires à Asakusa · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "e0245c92",
+   "url": "https://www.google.com/maps/search/?api=1&query=Dulton%20Jiyugaoka",
+   "platform": "maps",
+   "city": "Tokyo",
+   "title": "Dulton (Jiyugaoka)",
+   "note": "🛍️ Objets déco et maison style industriel-vintage, très design · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "88b94b29",
+   "url": "https://www.google.com/maps/search/?api=1&query=PUBLIC%20TOKYO%20Shibuya",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "PUBLIC TOKYO (Shibuya)",
+   "note": "🛍️ Marque de vêtements japonaise minimaliste, bonne qualité/prix · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "e61360d2",
+   "url": "https://www.google.com/maps/search/?api=1&query=mont-bell%20Kyobashi%20Tokyo",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "Mont-bell (Kyobashi)",
+   "note": "🛍️ Marque outdoor japonaise, beaucoup moins chère qu’en Europe · flagship près de Ginza · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "42fc68fe",
+   "url": "https://www.google.com/maps/search/?api=1&query=Loft%20Ginza",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "title": "Loft Ginza",
+   "note": "🛍️ Grand magasin de papeterie, gadgets, beauté et objets du quotidien japonais · idéal souvenirs · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "e6b50f62",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kappabashi%20Dougu%20Street",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-23",
+   "title": "Kappabashi (rue des ustensiles de cuisine)",
+   "note": "🛍️ Rue des ustensiles de cuisine : couteaux, céramique, faux plats en cire · à 10–15 min à pied de l’AMANEK · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "e358e446",
+   "url": "https://www.google.com/maps/search/?api=1&query=Lion%20Rugs%20Asakusa",
+   "platform": "maps",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-23",
+   "title": "Lion Rugs (Asakusa)",
+   "note": "🛍️ Tapis tuftés à la main au design graphique, atelier-boutique · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "fbb91673",
+   "url": "https://www.google.com/maps/search/?api=1&query=BEAMS%20Japan%20Shinjuku",
+   "platform": "maps",
+   "city": "Tokyo",
+   "title": "BEAMS Shinjuku",
+   "note": "🛍️ BEAMS Japan : 6 étages de mode, artisanat et souvenirs « made in Japan » sélectionnés · Reel @chubandween « favourite spots in Tokyo » · adresse/horaires non vérifiés"
+  },
+  {
+   "id": "af90d66a",
+   "url": "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E9%87%8E%E5%AE%B6",
+   "platform": "maps",
+   "city": "Partout",
+   "title": "Yoshinoya (吉野家) — gyūdon, resto de secours partout",
+   "note": "chaîne de gyūdon (bol de riz + bœuf mijoté), présente partout au Japon, ouverte tard voire 24h/24 · rapide et pas cher · le lien Maps cherche le Yoshinoya le plus proche · prix et horaires non vérifiés"
+  },
+  {
+   "id": "31efca39",
+   "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD",
+   "platform": "maps",
+   "city": "Partout",
+   "title": "Ichiran (一蘭) — ramen tonkotsu en cabine individuelle",
+   "note": "chaîne de ramen tonkotsu de Fukuoka · on commande au distributeur de tickets, on remplit une fiche de personnalisation (force du bouillon, richesse, ail, oignon, piment, cuisson des nouilles), puis on mange seul dans un box séparé par des cloisons, le serveur passe derrière un petit rideau en bambou · souvent ouvert tard voire 24h/24 · file fréquente dans les quartiers touristiques · le lien Maps cherche l’Ichiran le plus proche · prix et horaires non vérifiés"
+  },
+  {
+   "id": "84533fdf",
+   "url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E3%81%AE%E6%B1%A0%E7%94%B0%E3%82%84+%E5%B0%8F%E7%94%B0%E6%80%A5%E3%82%A8%E3%83%BC%E3%82%B9%E5%8D%97%E9%A4%A8",
+   "city": "Tokyo",
+   "title": "Cha no Ikedaya (茶の池田や) — matcha Marukyu Koyamaen possible",
+   "note": "🍵 Vieux marchand de thé (1945) dans la galerie souterraine de la gare de Shinjuku, Odakyu Ace Sud (sortie ouest) · vend souvent du matcha Marukyu Koyamaen selon des voyageurs (stock non garanti) · ≈ 10:00–21:00 · célèbre soft-serve matcha · demander : 「丸久小山園の青嵐はありますか？」"
+  },
+  {
+   "id": "7c67aa2e",
+   "url": "https://www.instagram.com/reel/Dcz000GxnkF/",
+   "platform": "instagram",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "creator": "Instagram",
+   "title": "Osaka hors des sentiers (Reel @laurahtravel)",
+   "note": "Hozenji Yokocho (après 19h) · Nakazakichō · Tsuruhashi (Korea Town, yakiniku lunch < 1 200 ¥, marché couvert) · Tenjinbashisuji (plus longue galerie du Japon) · Sumiyoshi Taisha à l’aube (30 min de Namba) · non vérifié"
+  },
+  {
+   "id": "b87b7433",
+   "url": "https://www.google.com/maps/search/?api=1&query=Daimaru+Shinsaibashi",
+   "platform": "instagram",
+   "city": "Osaka",
+   "status": "planned",
+   "dayId": "2026-11-22",
+   "creator": "Instagram",
+   "title": "Stamp rally ukiyo-e gratuit — Daimaru Shinsaibashi (300 ans)",
+   "note": "Souvenir gratuit : 6 tampons superposés qui forment une estampe ukiyo-e · « Hitomasu Museum – Okawari » pour les 300 ans du magasin · jusqu’au 26 nov · départ près des escalators côté ouest du 6ᵉ étage (bâtiment principal), carton à chaque poste · 1-7-1 Shinsaibashi-suji · horaires du magasin non vérifiés"
+  },
+  {
+   "id": "501da4f3",
+   "url": "https://www.google.com/maps/search/?api=1&query=DOUBLE+EAGLE+GINZA+%E6%96%87%E7%A5%A5%E5%A0%82%E3%83%93%E3%83%AB",
+   "platform": "instagram",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-24",
+   "creator": "Instagram",
+   "title": "DOUBLE EAGLE Ginza (golf premium, putters)",
+   "note": "⛳ Select shop golf haut de gamme : marques pointues, putters, accessoires, mode golf lux · 3-4-12 Ginza, Bunshōdō Bldg 2F · 1 min de Ginza (sortie C8/A13) · ☎ 03-3538-3363 · 11:00–20:00 (site officiel, 2025 — à revérifier) · fitting sur RDV · Reel @kw_golfs"
+  },
+  {
+   "id": "34111921",
+   "url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89+%E5%A4%A9%E5%BD%A9+%E6%B5%85%E8%8D%891-20-7",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-23",
+   "title": "Asakusa Amairo (天彩) — tempura / tendon",
+   "note": "tempura et tendon frits minute, aussi poisson · 1-20-7 Asakusa, ≈ 3 min des stations Asakusa, près de Kaminarimon (grande lanterne) · ≈ 11:30–14:30 (15:00 week-end et jours fériés) / 17:30–21:00, sans jour de fermeture fixe · tendon midi ≈ 1 300 ¥ (avis) · souvent la queue · Google ≈ 4.4"
+  },
+  {
+   "id": "01d9f604",
+   "url": "https://www.google.com/maps/search/?api=1&query=Dandelion+Chocolate+Factory+Cafe+Kuramae",
+   "city": "Tokyo",
+   "status": "planned",
+   "dayId": "2026-11-23",
+   "title": "Dandelion Chocolate Kuramae (goûter)",
+   "note": "goûter · chocolaterie « bean to bar » de San Francisco, chocolat fabriqué sur place (atelier vitré au RDC), café à l’étage · à prendre : chocolat chaud, brownie, s’mores · 4-14-6 Kuramae, ≈ 3 min de la station Kuramae, ≈ 15 min à pied de l’AMANEK · ≈ 10:00–19:00 (guide local, non officiel) · souvent la queue le week-end et les jours fériés"
+  }
+ ]
+}

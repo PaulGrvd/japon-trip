@@ -1,0 +1,10 @@
+.DS_Store
+.env
+__pycache__/
+venv/
+data/backups/
+data/push.json
+data/vapid/
+data/files/*
+!data/files/.gitkeep
+.env.serveur

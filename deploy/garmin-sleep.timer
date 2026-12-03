@@ -1,0 +1,11 @@
+# /etc/systemd/system/garmin-sleep.timer — trois passages par jour (réveil en Europe comme au Japon)
+[Unit]
+Description=Japon 2026 — import du sommeil Garmin (3×/jour)
+
+[Timer]
+OnCalendar=*-*-* 00,06,12:00:00
+Persistent=true
+RandomizedDelaySec=10min
+
+[Install]
+WantedBy=timers.target

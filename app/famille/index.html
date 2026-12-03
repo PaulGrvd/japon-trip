@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Japon 2026 · itinéraire et vols</title>
+<meta name="theme-color" content="#f6f1e7">
+<meta property="og:title" content="Japon 2026 · carnet de voyage">
+<meta property="og:description" content="Notre itinéraire, nos vols et où nous dormons.">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css?v=24">
+<script src="/vendor/leaflet/leaflet.js?v=24"></script>
+<style>
+/* Page famille — même thème « washi & vermillon » que l'app ; itinéraire, vols et hôtels seulement, lecture seule. */
+@font-face{font-family:'DM Sans';font-weight:400 700;font-display:swap;src:url(/fonts/dmsans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'DM Sans';font-weight:400 700;font-display:swap;src:url(/fonts/dmsans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Shippori Mincho';font-weight:700;font-display:swap;src:url(/fonts/shippori-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Shippori Mincho';font-weight:700;font-display:swap;src:url(/fonts/shippori-700-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{
+  --bg:#f6f1e7; --surface:#fffdf8; --ink:#1d1915; --muted:#6f665b; --line:#e8dfcf; --soft:#f0e8da;
+  --red:#b8321f; --red-tint:#f7e2dc; --shadow:0 1px 2px rgba(60,40,20,.05),0 8px 24px rgba(60,40,20,.06);
+  --display:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;
+  --body:"DM Sans",system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,h3,h4{font-family:var(--display);font-weight:700;margin:0;line-height:1.2}
+a{color:var(--red)}
+main{max-width:680px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px calc(32px + env(safe-area-inset-bottom))}
+@media (min-width:700px){main{padding:40px 24px 64px}}
+
+.eyebrow{color:var(--red);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.head h1{font-size:30px;margin-top:2px}
+.head .dates{color:var(--muted);margin-top:2px}
+.hello{margin:12px 0 0;padding:0 0 0 12px;border-left:3px solid var(--red)}
+
+section.block{margin-top:30px}
+section.block>h2{font-size:22px;margin-bottom:12px}
+
+.flight{padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);margin-bottom:12px}
+.flight .fh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin-bottom:10px}
+.flight .fh h3{font-family:var(--body);font-size:16px}
+.flight .fh .when{color:var(--muted);font-size:13px;margin-left:auto;white-space:nowrap}
+.flight .carrier{color:var(--muted);font-size:13px;margin:-6px 0 10px}
+.flight .home{display:flex;flex-wrap:wrap;gap:4px 14px;margin:10px 0 0;padding:8px 10px;border-radius:10px;background:var(--soft);font-size:13px;color:var(--muted)}
+.flight .home b{color:var(--ink);font-weight:600}
+.flight .route{color:var(--muted);font-size:13px;margin:8px 0 0}
+
+.mapwrap{position:relative;height:min(46dvh,360px);border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--soft);box-shadow:var(--shadow)}
+#map{position:absolute;inset:0}
+.maphint{position:absolute;left:10px;bottom:10px;z-index:500;padding:4px 10px;border-radius:999px;background:rgba(29,25,21,.72);color:#fff;font-size:12px;pointer-events:none}
+.pin{width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;border:2px solid #fff;font:700 12px/22px var(--body);text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.pin.hotel{width:22px;height:22px;border-radius:6px;background:#1d1915;font-size:12px;line-height:18px}
+.leaflet-tooltip{font:600 13px var(--body)}
+.leg{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;padding:8px 0;border-top:1px solid var(--line)}
+.leg .no{font-weight:700;font-size:13px;letter-spacing:.04em;color:var(--red);padding-top:2px;min-width:64px}
+.leg .path{font-weight:600}
+.leg .path .arrow{color:var(--muted);font-weight:400;margin:0 .3em}
+.leg .dur{grid-column:2;color:var(--muted);font-size:13px}
+.layover{padding:6px 0 6px 76px;color:var(--muted);font-size:13px;border-top:1px dashed var(--line)}
+.layover b{color:var(--ink);font-weight:600}
+.flight .note{color:var(--muted);font-size:12px;margin:10px 0 0}
+
+.stage{margin:0 0 22px}
+.stage-h{display:flex;gap:10px;align-items:baseline;margin:0 0 6px}
+.stage-h .num{flex:none;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font:700 13px/26px var(--body);text-align:center;align-self:center}
+.stage-h h3{font-size:20px}
+.stage-h .when{color:var(--muted);font-size:13px;margin-left:auto;white-space:nowrap}
+.stage .lodging{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;color:var(--muted);font-size:14px;margin:0 0 10px 36px}
+.stage .lodging b{color:var(--ink);font-weight:600}
+.stage .lodging a{white-space:nowrap;text-decoration:none;font-weight:600}
+.stage .lodging .todo{font-style:italic}
+
+.day{display:block;margin:0 0 8px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.day .dow{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--red)}
+.day h4{font-family:var(--body);font-size:15px;font-weight:700}
+.day .sum{color:var(--muted);font-size:14px;margin:4px 0 0}
+.day.move{background:none;border-style:dashed}
+
+.empty{color:var(--muted);text-align:center;padding:24px 0}
+.foot{color:var(--muted);font-size:12px;text-align:center;margin-top:28px}
+.fatal{padding:40px 20px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<main id="main" aria-live="polite"><p class="empty">Chargement…</p></main>
+<script>
+"use strict";
+const KEY = new URLSearchParams(location.search).get("k") || "";
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const D = iso => new Date(iso + "T12:00:00");
+const fmt = (iso, o) => D(iso).toLocaleDateString("fr-FR", o);
+const dayLabel = iso => fmt(iso, { weekday: "short", day: "numeric", month: "short" });
+const cityLabel = c => String(c || "").replace(/\s*#\d+$/, ""); // « Tokyo #2 » → « Tokyo »
+const MOVE = ["En vol", "Retour"]; // jours de vol : pas d'en-tête d'étape
+const hasGeo = o => !!(o && o.geo && isFinite(+o.geo.lat) && isFinite(+o.geo.lng));
+const ll = o => [+o.geo.lat, +o.geo.lng];
+let HOME_TZ = "Europe/Paris", HOME = "France"; // heure « de la maison » pour la famille (trip.homeTz / trip.home si renseignés)
+
+// heures locales → instant UTC, pour calculer durées et escales entre fuseaux
+const tzOff = (ms, tz) => { // NaN si le fuseau est inconnu : mieux vaut aucune durée qu'une durée fausse
+  try {
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric" }).formatToParts(new Date(ms)).map(x => [x.type, x.value]));
+    return Date.UTC(+p.year, p.month - 1, +p.day, +p.hour, +p.minute) - Math.floor(ms / 60000) * 60000;
+  } catch (_) { return NaN; }
+};
+const zoned = (date, time, tz) => {
+  if (!date || !time || !tz) return NaN;
+  const [y, m, d] = date.split("-").map(Number), [h, mi] = time.split(":").map(Number);
+  const g = Date.UTC(y, m - 1, d, h, mi);
+  return g - tzOff(g, tz);
+};
+const dur = ms => { if (!isFinite(ms) || ms < 0) return ""; const m = Math.round(ms / 60000), h = Math.floor(m / 60); return h ? `${h} h${m % 60 ? " " + String(m % 60).padStart(2, "0") : ""}` : `${m} min`; };
+// un instant, vu à l'heure de la maison : « lun. 3 nov. 11:55 »
+const atHome = ms => isFinite(ms) ? new Date(ms).toLocaleString("fr-FR", { timeZone: HOME_TZ, weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).replace(",", "") : "";
+
+// étapes = jours consécutifs dans la même ville ; le premier logement rencontré vaut pour l'étape
+function stagesOf(days) {
+  const out = [];
+  for (const d of days) {
+    let s = out[out.length - 1];
+    if (!s || s.city !== d.city) { s = { city: d.city, days: [], lodging: null }; out.push(s); }
+    s.days.push(d);
+    if (!s.lodging && d.lodging) s.lodging = d.lodging;
+  }
+  for (const s of out) { const g = s.days.find(hasGeo); s.center = g ? ll(g) : hasGeo(s.lodging) ? ll(s.lodging) : null; }
+  return out;
+}
+
+function renderFlight(f, i, all) {
+  const legs = f.legs || [];
+  const first = legs[0], last = legs[legs.length - 1];
+  const total = first && last ? dur(zoned(last.arr, last.arrTime, last.arrTz) - zoned(first.dep, first.depTime, first.depTz)) : "";
+  const day0 = first ? first.dep : f.checkin;
+  const plus = iso => { const n = iso && day0 ? Math.round((D(iso) - D(day0)) / 864e5) : 0; return n ? ` (+${n} j)` : ""; }; // jours après le départ du vol
+  const rows = legs.map((l, k) => {
+    const d = dur(zoned(l.arr, l.arrTime, l.arrTz) - zoned(l.dep, l.depTime, l.depTz));
+    const prev = legs[k - 1];
+    const lay = prev ? dur(zoned(l.dep, l.depTime, l.depTz) - zoned(prev.arr, prev.arrTime, prev.arrTz)) : "";
+    return `${prev ? `<div class="layover">Escale à <b>${esc(prev.to)}</b>${lay ? ` · ${lay}` : ""}</div>` : ""}
+      <div class="leg"><span class="no">${esc(l.flight || "Vol")}</span><span class="path">${esc(l.from)} ${esc(l.depTime)}${plus(l.dep)}<span class="arrow">→</span>${esc(l.to)} ${esc(l.arrTime)}${plus(l.arr)}</span>${d ? `<span class="dur">${d} de vol</span>` : ""}</div>`;
+  }).join("");
+  const dep = f.checkin ? dayLabel(f.checkin) : "";
+  const carrier = [f.platform || (f.name || "").split("·")[0].trim(), f.room].filter(Boolean).join(" · "); // compagnie · classe / passagers
+  const label = i === 0 ? "Aller" : i === all.length - 1 ? "Retour" : "Vol";
+  const depHome = first ? atHome(zoned(first.dep, first.depTime, first.depTz)) : "", arrHome = last ? atHome(zoned(last.arr, last.arrTime, last.arrTz)) : "";
+  return `<article class="flight"><div class="fh"><h3>${label} · ${esc(f.from)} → ${esc(f.to)}</h3><span class="when">${esc(dep)}${total ? ` · ${total}` : ""}</span></div>
+    ${carrier ? `<p class="carrier">${esc(carrier)}</p>` : ""}
+    ${rows || `<p class="sum">${esc(f.checkinTime)} → ${esc(f.checkoutTime)}</p>`}
+    ${f.address ? `<p class="route">${esc(f.address)}</p>` : ""}
+    ${depHome && arrHome ? `<div class="home"><span>À l'heure de ${esc(HOME)} :</span><span>décollage <b>${esc(depHome)}</b></span><span>atterrissage <b>${esc(arrHome)}</b></span></div>` : ""}
+    <p class="note">Heures locales de chaque aéroport${legs.length > 1 ? ` · ${legs.length - 1} escale${legs.length > 2 ? "s" : ""}` : ""}.</p></article>`;
+}
+
+function renderStages(stages) {
+  let n = 0;
+  return stages.map(s => {
+    const days = s.days.map(d => `<article class="day${MOVE.includes(d.city) ? " move" : ""}"><span class="dow">${esc(dayLabel(d.date))}</span><h4>${esc(d.title)}</h4>${d.summary ? `<p class="sum">${esc(d.summary)}</p>` : ""}</article>`).join("");
+    if (MOVE.includes(s.city)) return `<section class="stage">${days}</section>`;
+    const first = s.days[0].date, last = s.days[s.days.length - 1].date;
+    const when = first === last ? dayLabel(first) : `${fmt(first, { day: "numeric" })} – ${fmt(last, { day: "numeric", month: "short" })} · ${s.days.length} jours`;
+    const L = s.lodging;
+    const lodging = !L ? "" : L.todo ? `<div class="lodging"><span class="todo">Logement à confirmer</span></div>`
+      : `<div class="lodging"><b>${esc(L.name)}</b>${L.phone ? `<a href="tel:${esc(L.phone.replace(/[^+\d]/g, ""))}">${esc(L.phone)}</a>` : ""}</div>`;
+    return `<section class="stage"><div class="stage-h"><span class="num">${++n}</span><h3>${esc(cityLabel(s.city))}</h3><span class="when">${when}</span></div>${lodging}${days}</section>`;
+  }).join("");
+}
+
+function render(data) {
+  const t = data.trip || {}, who = (t.travelers || []).join(" & ");
+  if (t.homeTz) HOME_TZ = t.homeTz;
+  if (t.home) HOME = t.home;
+  const stages = stagesOf(data.days || []);
+  $("#main").innerHTML = `<header class="head"><div class="eyebrow">Carnet de voyage</div><h1>${esc(t.title || "Japon")}</h1>
+    <div class="dates">${esc(who)} · ${fmt(t.start, { day: "numeric", month: "long" })} – ${fmt(t.end, { day: "numeric", month: "long", year: "numeric" })}</div></header>
+    <p class="hello">Voici nos vols, notre itinéraire et les hôtels où nous dormons, avec leur téléphone.</p>
+    <section class="block"><h2>Vols</h2>${(data.flights || []).map(renderFlight).join("") || `<p class="empty">Pas encore de vol.</p>`}</section>
+    ${window.L && stages.some(s => s.center) ? `<section class="block"><h2>Carte</h2><div class="mapwrap" id="mapwrap"><div id="map" role="img" aria-label="Carte des étapes"></div><span class="maphint" id="maphint" hidden></span></div></section>` : ""}
+    <section class="block"><h2>Itinéraire</h2>${renderStages(stages)}</section>
+    <p class="foot">Page privée : merci de ne pas partager ce lien.</p>`;
+  if ($("#map")) drawMap(stages);
+}
+
+// --- carte : une pastille numérotée par étape, les hôtels, et le fil du voyage ---
+const pin = (cls, html, size) => L.divIcon({ className: "", html: `<div class="pin ${cls}">${html}</div>`, iconSize: [size, size], iconAnchor: [size / 2, size / 2] });
+function drawMap(stages) {
+  const map = L.map("map", { zoomControl: !matchMedia("(pointer:coarse)").matches, attributionControl: false, zoomSnap: .25 });
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", { maxZoom: 18 }).addTo(map);
+  L.control.attribution({ position: "bottomright", prefix: false }).addAttribution('Tiles © <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a>').addTo(map);
+  const pts = stages.filter(s => s.center && !MOVE.includes(s.city));
+  L.polyline(pts.map(s => s.center), { color: "#b8321f", weight: 2.5, opacity: .7, dashArray: "6 7" }).addTo(map);
+  pts.forEach((s, i) => {
+    L.marker(s.center, { icon: pin("", i + 1, 26), title: cityLabel(s.city) }).addTo(map).bindTooltip(`${i + 1}. ${esc(cityLabel(s.city))}`, { direction: "top", offset: [0, -12] });
+    if (hasGeo(s.lodging)) L.marker(ll(s.lodging), { icon: pin("hotel", "⌂", 22), title: s.lodging.name, zIndexOffset: -10 }).addTo(map).bindTooltip(esc(s.lodging.name), { direction: "top", offset: [0, -10] });
+  });
+  if (pts.length) map.fitBounds(L.latLngBounds(pts.map(s => s.center)), { padding: [30, 30] });
+  if (matchMedia("(pointer:coarse)").matches) { // sur téléphone, la carte ne capture le geste qu'après un appui
+    const hint = $("#maphint"), lock = on => { on ? map.dragging.disable() : map.dragging.enable(); hint.hidden = !on; };
+    hint.textContent = "Touche la carte pour l'explorer";
+    lock(true);
+    map.on("click", () => lock(false));
+    new IntersectionObserver(([e]) => { if (!e.isIntersecting) lock(true); }).observe($("#mapwrap"));
+  }
+}
+
+(async () => {
+  try {
+    const r = await fetch("/api/family?k=" + encodeURIComponent(KEY), { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    render(await r.json());
+  } catch (_) {
+    $("#main").innerHTML = `<div class="fatal"><h1>Lien invalide</h1><p>Ce lien n'est pas (ou plus) valide.</p></div>`;
+  }
+})();
+</script>
+</body>
+</html>
